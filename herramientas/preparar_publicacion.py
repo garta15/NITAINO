@@ -83,7 +83,7 @@ def pagina(titulo,desc,canon,cuerpo,raiz,noindex=False):
 <meta name="description" content="{e(desc)}">
 {'<meta name="robots" content="noindex">' if noindex else f'<link rel="canonical" href="{canon}">'}
 <meta property="og:type" content="article"><meta property="og:site_name" content="{NOMBRE}"><meta property="og:title" content="{e(titulo)}"><meta property="og:description" content="{e(desc)}"><meta property="og:url" content="{canon}"><meta property="og:image" content="{BASE}og.jpg"><meta property="og:locale" content="es_PR"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="{raiz}favicon.ico" sizes="any"><link rel="icon" href="{raiz}favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="{raiz}apple-touch-icon.png">
+<link rel="icon" href="{raiz}favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="{raiz}icon-192.png"><link rel="apple-touch-icon" href="{raiz}apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>{CSS}</style>
