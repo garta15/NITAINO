@@ -1,0 +1,390 @@
+{
+ "id": "juan-oscar-morales-rodriguez",
+ "nombre": "Juan Oscar Morales Rodríguez",
+ "partido": "PNP",
+ "cargo": "Senador",
+ "grupo": "senado",
+ "escano": "Distrito I (San Juan)",
+ "orden": "Morales Rodríguez, Juan Oscar",
+ "medidor": {
+  "autor": 59,
+  "ps": 35,
+  "otras": 24,
+  "coautor": 14,
+  "aprob": 23,
+  "leyes": 8,
+  "dias": 155,
+  "presente": 148,
+  "ausente": 7,
+  "asist": 95.5,
+  "pct_aprob": 39,
+  "pctl": {
+   "asist": 55.6,
+   "ps": 40.7,
+   "aprob": 63,
+   "leyes": 79.6
+  },
+  "punt": 59.7,
+  "rcs": 10,
+  "rs": 14,
+  "informe": 29,
+  "f": {
+   "autor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=906&include_autor=true",
+   "coautor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=906&include_co_autor=true",
+   "ps": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=906&include_autor=true&tipo_medida=5",
+   "aprob": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=906&include_autor=true&evento=163",
+   "leyes": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=906&include_autor=true&evento=210",
+   "asist": "http://senado.pr.gov/document_vault/asistencia_senadores/",
+   "rcs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=906&include_autor=true&tipo_medida=8",
+   "rs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=906&include_autor=true&tipo_medida=11"
+  },
+  "f_asist_txt": "senado.pr.gov, 4 PDF de asistencia de las sesiones ordinarias",
+  "corte": "2026-12-15"
+ },
+ "asistencia": [
+  {
+   "sesion": "1ra Ordinaria",
+   "desde": "2025-01-13",
+   "hasta": "2025-06-30",
+   "dias": 48,
+   "presente": 46,
+   "ausente": 2,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Primera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "2da Ordinaria",
+   "desde": "2025-08-18",
+   "hasta": "2025-11-18",
+   "dias": 27,
+   "presente": 26,
+   "ausente": 1,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Segunda-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "3ra Ordinaria",
+   "desde": "2026-01-12",
+   "hasta": "2026-06-30",
+   "dias": 52,
+   "presente": 48,
+   "ausente": 4,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Tercera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "4ta Ordinaria",
+   "desde": "2026-08-17",
+   "hasta": "2026-11-17",
+   "dias": 28,
+   "presente": 28,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Cuarta-Sesin-Ordinaria.pdf"
+  }
+ ],
+ "beneficiarios": {
+  "leyes": 8,
+  "cats": {
+   "Individuos y familias": 3,
+   "Pequeños negocios": 1,
+   "Grandes empresas o inversionistas": 0,
+   "Gobierno y administración": 4,
+   "Mixto o no claro": 0
+  },
+  "fuente": "SUTRA, títulos de leyes PS 2025-2028; clasificación de prueba",
+  "corte": "2026-12-16"
+ },
+ "leyes": [
+  {
+   "medida": "PS0253",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/153070",
+   "cat": "Gobierno y administración",
+   "razon": "Deroga leyes viejas de drogas y alinea con la ley federal"
+  },
+  {
+   "medida": "PS0255",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/153086",
+   "cat": "Individuos y familias",
+   "razon": "Prohíbe reportar deudas médicas a las agencias de crédito"
+  },
+  {
+   "medida": "PS0277",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/153339",
+   "cat": "Pequeños negocios",
+   "razon": "Cooperativas de ahorro pueden ser miembros del banco federal de préstamos de vivienda"
+  },
+  {
+   "medida": "PS0318",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/153729",
+   "cat": "Individuos y familias",
+   "razon": "Licencias provisionales a médicos durante emergencias"
+  },
+  {
+   "medida": "PS0331",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/153837",
+   "cat": "Individuos y familias",
+   "razon": "Confidencialidad de los certificados del Registro Demográfico"
+  },
+  {
+   "medida": "PS0796",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159114",
+   "cat": "Gobierno y administración",
+   "razon": "Declara el Mes de Concientización sobre Leptospirosis"
+  },
+  {
+   "medida": "PS0833",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159303",
+   "cat": "Gobierno y administración",
+   "razon": "Declara el Mes de la Ortopedia y Traumatología"
+  },
+  {
+   "medida": "PS1171",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/160856",
+   "cat": "Gobierno y administración",
+   "razon": "Declara la Semana de Concienciación sobre la Demencia Frontotemporal"
+  },
+  {
+   "medida": "PS0531",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155138",
+   "cat": "Individuos y familias",
+   "razon": "Protege el acceso del paciente a su expediente de salud"
+  },
+  {
+   "medida": "PS0573",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155221",
+   "cat": "Individuos y familias",
+   "razon": "Derecho a adaptar baños para adultos con diversidad funcional"
+  },
+  {
+   "medida": "PS0582",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155514",
+   "cat": "Individuos y familias",
+   "razon": "Plan de salud del Gobierno para vigilantes del DRNA y sus familias"
+  }
+ ],
+ "donativos": {
+  "comite": "Amigos de Juan Oscar Morales Rodríguez",
+  "n19": 28,
+  "m19": 36300,
+  "n23": 28,
+  "m23": 36300,
+  "n25": 1,
+  "m25": 1500,
+  "nEnt": 0,
+  "mEnt": 0,
+  "nota": "Hay además un comité de antes de la transferencia de candidatura que no se sumó. Solo donativos al comité de candidato con $1,000 o más, incluidas aportaciones y préstamos del propio candidato; no incluye patronos de donantes. Sin relación de causa.",
+  "fuente": "OCE, Consulta de donantes (serviciosenlinea.oce.pr.gov/PublishedDonor/Search), pestaña 2019 en adelante, donativos de $1,000 o más",
+  "corte": "2026-12-16",
+  "entidades": []
+ },
+ "apellidos": {
+  "mismo": 0,
+  "mismo_m": 0,
+  "dos": 0,
+  "dos_m": 0,
+  "uno": 4,
+  "uno_m": 7000,
+  "resto": 24,
+  "resto_m": 29300,
+  "lista": "completa",
+  "corte": "2026-12-18"
+ },
+ "negocios": [
+  {
+   "grupo": "Sin hallazgo",
+   "base": "No se halló negocio ni ingreso propio en las fuentes revisadas, así que no hay nada que cruzar.",
+   "politico": "Morales Rodríguez, Juan Oscar",
+   "ids": [
+    "juan-oscar-morales-rodriguez"
+   ],
+   "partido": "PNP",
+   "negocio": "Ninguno encontrado",
+   "tipo": "sin hallazgo",
+   "rol": null,
+   "fuente_tipo": "prensa (CPI / Metro); OEG; Registro de Corporaciones (bloqueado)",
+   "fuentes": [
+    "https://periodismoinvestigativo.com/2026/05/senadores-ingresos-adicionales-puerto-rico/",
+    "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra/"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "No aplica",
+   "donativo": "No aplica",
+   "abst": "Ninguna con razón de interés encontrada (prensa 2025-2026 y 2 actas leídas).",
+   "nota": "CPI (19-may-2026) dice que 7 de 28 senadores reportaron ingresos extra en 2025; este(a) senador(a) no está entre los 7.",
+   "corte": "2026-12-17"
+  }
+ ],
+ "cruces": [],
+ "vinculos": [],
+ "noticias": [
+  {
+   "id": "juan-oscar-morales-rodriguez",
+   "p": "Juan Oscar Morales Rodríguez",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2026-06-03",
+   "m": "NotiUno",
+   "tm": "local",
+   "t": "Firma nuevas leyes para pacientes y servicios de salud",
+   "h": "La gobernadora firmó la Ley 98-2026 (P. del S. 255), de su autoría, que prohíbe informar a las agencias de crédito las deudas médicas de los consumidores y limita a las agencias de cobro en la gestión de esas deudas.",
+   "pq": "Ley firmada que salió de su medida; la nota describe un efecto en beneficio de los consumidores.",
+   "l": "Artículo leído",
+   "u": "https://www.notiuno.com/noticias/gobierno-y-politica/firma-nuevas-leyes-para-pacientes-acceso-a-justicia-y-servicios-de-salud/article_ef2335a8-5e56-4d27-8b93-ea5f045367a8.html",
+   "q": "Q5"
+  },
+  {
+   "id": "juan-oscar-morales-rodriguez",
+   "p": "Juan Oscar Morales Rodríguez",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2026-06-22",
+   "m": "Primera Hora",
+   "tm": "local",
+   "t": "¿Qué cambió? Las nuevas medidas que firmó la gobernadora y que ya son ley",
+   "h": "La gobernadora convirtió en ley el P. del S. 318, de su autoría (coautor Rafael Santos Ortiz), que permite al secretario de Salud ordenar licencias provisionales para profesionales de la salud y médicos durante una emergencia de salud pública declarada.",
+   "pq": "Ley firmada que salió de su medida; la nota describe un efecto en beneficio del acceso a servicios de salud en emergencias.",
+   "l": "Artículo leído",
+   "u": "https://www.primerahora.com/noticias/gobierno-politica/notas/que-cambio-las-nuevas-medidas-que-firmo-la-gobernadora-y-que-ya-son-ley/",
+   "q": "Q5"
+  },
+  {
+   "id": "juan-oscar-morales-rodriguez",
+   "p": "Juan Oscar Morales Rodríguez",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-03-03",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Senador Juan Oscar Morales dice que no le dará su voto a Janet Parra para ser confirmada",
+   "h": "Anunció que no votaría por la confirmación de la designada secretaria de Justicia.",
+   "pq": "Anuncio de voto; sin resultado descrito en el titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.noticel.com/legislatura/ahora/top-stories/20250303/senador-juan-oscar-morales-dice-que-no-le-dara-su-voto-a-janet-parra-para-ser-confirmada/",
+   "q": "Q2"
+  },
+  {
+   "id": "juan-oscar-morales-rodriguez",
+   "p": "Juan Oscar Morales Rodríguez",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2025-12-15",
+   "m": "Primera Hora",
+   "tm": "local",
+   "t": "Juan Oscar Morales somete nuevo proyecto para eliminar escoltas a exgobernadores",
+   "h": "Radicó un proyecto que limitaría a 12 meses la escolta de exgobernadores y la eliminaría si son convictos, tras el veto de su proyecto anterior.",
+   "pq": "Radicación de proyecto sin aprobación ni efecto reportado.",
+   "l": "Artículo leído",
+   "u": "https://www.primerahora.com/noticias/gobierno-politica/notas/juan-oscar-morales-somete-nuevo-proyecto-para-eliminar-escoltas-a-exgobernadores/",
+   "q": "Q2"
+  },
+  {
+   "id": "juan-oscar-morales-rodriguez",
+   "p": "Juan Oscar Morales Rodríguez",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-12-18",
+   "m": "Primera Hora",
+   "tm": "local",
+   "t": "Senador Juan Oscar Morales denuncia represalias de Fortaleza: “Así no se puede, señora gobernadora”",
+   "h": "El senador dice que la administración retiró destaques de empleados de su oficina como represalia por su proyecto sobre escoltas; Fortaleza lo atribuye a necesidades operacionales.",
+   "pq": "Disputa y declaraciones entre el senador y el Ejecutivo; sin resultado para el pueblo.",
+   "l": "Artículo leído",
+   "u": "https://www.primerahora.com/noticias/gobierno-politica/notas/senador-juan-oscar-morales-denuncia-represalias-de-fortaleza-asi-no-se-puede-senora-gobernadora/",
+   "q": "Q1"
+  },
+  {
+   "id": "juan-oscar-morales-rodriguez",
+   "p": "Juan Oscar Morales Rodríguez",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-01-21",
+   "m": "Univision",
+   "tm": "internacional",
+   "t": "Cuando Jenniffer González regrese de España no podrá quitarle las escoltas a Wanda Vázquez, a quien Trump perdonó",
+   "h": "La nota menciona que el senador presentó el P. del S. 880 para limitar a 12 meses las escoltas de exgobernadores, que la gobernadora vetó.",
+   "pq": "Proyecto vetado; sin efecto para el pueblo.",
+   "l": "Artículo leído",
+   "u": "https://www.univision.com/local/puerto-rico-wlii/politica-puerto-rico/jenniffer-gonzalez-espana-no-podra-quitarle-escoltas-wanda-vazquez-trump-perdono",
+   "q": "Q4"
+  },
+  {
+   "id": "juan-oscar-morales-rodriguez",
+   "p": "Juan Oscar Morales Rodríguez",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-04-12",
+   "m": "El Nuevo Día",
+   "tm": "local",
+   "t": "Juan Oscar Morales propone mayores controles para el registro de cabilderos en el gobierno",
+   "h": "Presentó una medida para reforzar las reglas del cabildeo en el gobierno; dijo que responde en parte a lo que surgió en la Comisión Total sobre Francisco Domenech (antiguo dueño de Politank).",
+   "pq": "Medida radicada sin resultado reportado.",
+   "l": "Artículo leído",
+   "u": "https://www.elnuevodia.com/noticias/legislatura/notas/juan-oscar-morales-propone-mayores-controles-para-el-registro-de-cabilderos-en-el-gobierno/",
+   "q": "Q5"
+  },
+  {
+   "id": "juan-oscar-morales-rodriguez",
+   "p": "Juan Oscar Morales Rodríguez",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-04-16",
+   "m": "El Nuevo Día",
+   "tm": "local",
+   "t": "Juan Oscar Morales sobre veto a medidas de su autoría: “No quisiera pensar que aquí hay cosas ajenas a la razón verdadera”",
+   "h": "La gobernadora vetó dos medidas de su autoría; el senador rechazó los argumentos del veto.",
+   "pq": "Reacción a un veto; las medidas no llegaron a tener efecto.",
+   "l": "Artículo leído",
+   "u": "https://www.elnuevodia.com/noticias/legislatura/notas/juan-oscar-morales-sobre-veto-a-medidas-de-su-autoria-no-quisiera-pensar-que-aqui-hay-cosas-ajenas-a-la-razon-verdadera/",
+   "q": "Q1"
+  },
+  {
+   "id": "juan-oscar-morales-rodriguez",
+   "p": "Juan Oscar Morales Rodríguez",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-06-02",
+   "m": "Metro Puerto Rico",
+   "tm": "local",
+   "t": "“No me invitaron”: dice Juan Oscar sobre actividad de la gobernadora en Vivo Beach Club",
+   "h": "Declaración sobre una actividad de la gobernadora.",
+   "pq": "Declaración; asunto de partido.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.metro.pr/noticias/2026/06/02/no-me-invitaron-dice-juan-oscar-sobre-actividad-de-la-gobernadora-en-vivo-beach-club/",
+   "q": "Q1"
+  },
+  {
+   "id": "juan-oscar-morales-rodriguez",
+   "p": "Juan Oscar Morales Rodríguez",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-12-01",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Juan Oscar Morales anticipa que referido contra Suzanne Roig Fuertes sería engavetado",
+   "h": "El senador presentó referidos (Contralor, Inspector General, OEG, Justicia y la agencia federal ACF) sobre un viaje oficial de la secretaria de la Familia a Luisiana; la secretaria renunció con efecto al 31-dic-2026; él critica el informe parcial del Senado.",
+   "pq": "Radicó referidos (acto documentado), pero ninguna agencia ha emitido determinación y el informe del Senado no confirma el problema; no hay resultado ya reportado.",
+   "l": "Artículo leído",
+   "u": "https://www.elvocero.com/gobierno/agencias/juan-oscar-morales-anticipa-que-referido-contra-suzanne-roig-fuertes-ser-a-engavetado/article_c45b5553-9923-4314-b1c4-cae58142a9d7.html",
+   "q": "Q1"
+  }
+ ],
+ "rn": {
+  "g": 10,
+  "neg": 0,
+  "negof": 0,
+  "pos": 2,
+  "inf": 8,
+  "loc": 9,
+  "intl": 1
+ },
+ "candidato": null,
+ "sutra_id": "906"
+}

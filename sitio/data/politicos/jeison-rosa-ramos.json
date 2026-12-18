@@ -1,0 +1,441 @@
+{
+ "id": "jeison-rosa-ramos",
+ "nombre": "Jeison Rosa Ramos",
+ "partido": "PNP",
+ "cargo": "Senador",
+ "grupo": "senado",
+ "escano": "Distrito IV (Aguadilla)",
+ "orden": "Rosa Ramos, Jeison",
+ "medidor": {
+  "autor": 94,
+  "ps": 62,
+  "otras": 32,
+  "coautor": 276,
+  "aprob": 30,
+  "leyes": 8,
+  "dias": 155,
+  "presente": 147,
+  "ausente": 8,
+  "asist": 94.8,
+  "pct_aprob": 31.9,
+  "pctl": {
+   "asist": 48.1,
+   "ps": 72.2,
+   "aprob": 81.5,
+   "leyes": 79.6
+  },
+  "punt": 70.3,
+  "rcs": 12,
+  "rs": 20,
+  "informe": 42,
+  "f": {
+   "autor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=911&include_autor=true",
+   "coautor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=911&include_co_autor=true",
+   "ps": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=911&include_autor=true&tipo_medida=5",
+   "aprob": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=911&include_autor=true&evento=163",
+   "leyes": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=911&include_autor=true&evento=210",
+   "asist": "http://senado.pr.gov/document_vault/asistencia_senadores/",
+   "rcs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=911&include_autor=true&tipo_medida=8",
+   "rs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=911&include_autor=true&tipo_medida=11"
+  },
+  "f_asist_txt": "senado.pr.gov, 4 PDF de asistencia de las sesiones ordinarias",
+  "corte": "2026-12-15"
+ },
+ "asistencia": [
+  {
+   "sesion": "1ra Ordinaria",
+   "desde": "2025-01-13",
+   "hasta": "2025-06-30",
+   "dias": 48,
+   "presente": 47,
+   "ausente": 1,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Primera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "2da Ordinaria",
+   "desde": "2025-08-18",
+   "hasta": "2025-11-18",
+   "dias": 27,
+   "presente": 27,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Segunda-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "3ra Ordinaria",
+   "desde": "2026-01-12",
+   "hasta": "2026-06-30",
+   "dias": 52,
+   "presente": 45,
+   "ausente": 7,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Tercera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "4ta Ordinaria",
+   "desde": "2026-08-17",
+   "hasta": "2026-11-17",
+   "dias": 28,
+   "presente": 28,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Cuarta-Sesin-Ordinaria.pdf"
+  }
+ ],
+ "beneficiarios": {
+  "leyes": 8,
+  "cats": {
+   "Individuos y familias": 4,
+   "Pequeños negocios": 1,
+   "Grandes empresas o inversionistas": 0,
+   "Gobierno y administración": 2,
+   "Mixto o no claro": 1
+  },
+  "fuente": "SUTRA, títulos de leyes PS 2025-2028; clasificación de prueba",
+  "corte": "2026-12-16"
+ },
+ "leyes": [
+  {
+   "medida": "PS0357",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/153906",
+   "cat": "Mixto o no claro",
+   "razon": "Mercadeo de Puerto Rico como destino accesible e inclusivo"
+  },
+  {
+   "medida": "PS0460",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154665",
+   "cat": "Individuos y familias",
+   "razon": "Licencia de conducir virtual vale como identificación"
+  },
+  {
+   "medida": "PS0484",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154967",
+   "cat": "Gobierno y administración",
+   "razon": "Declara el Día de la Mujer Líder en la Industria Agrícola"
+  },
+  {
+   "medida": "PS0605",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/155601",
+   "cat": "Gobierno y administración",
+   "razon": "Declara la Semana de los FFA"
+  },
+  {
+   "medida": "PS0716",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/158327",
+   "cat": "Individuos y familias",
+   "razon": "Sube la multa por no ceder el paso a vehículos de emergencia"
+  },
+  {
+   "medida": "PS0879",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159530",
+   "cat": "Individuos y familias",
+   "razon": "Integra la agricultura al programa educativo Contacto Verde"
+  },
+  {
+   "medida": "PS0975",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/160052",
+   "cat": "Individuos y familias",
+   "razon": "Exención de cristales oscuros para pacientes con autismo e hipersensibilidad sensorial"
+  },
+  {
+   "medida": "PS1185",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/160909",
+   "cat": "Pequeños negocios",
+   "razon": "Transfiere la certificación de agricultor bona fide al cónyuge superviviente"
+  },
+  {
+   "medida": "PS0523",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155100",
+   "cat": "Individuos y familias",
+   "razon": "WiFi y educación tecnológica en residenciales públicos"
+  },
+  {
+   "medida": "PS0524",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155128",
+   "cat": "Individuos y familias",
+   "razon": "Más opciones de servicio comunitario para estudiantes"
+  },
+  {
+   "medida": "PS0525",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155129",
+   "cat": "Pequeños negocios",
+   "razon": "Orienta inversión cooperativa hacia veteranos, ex confinados y jóvenes"
+  },
+  {
+   "medida": "PS0583",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155515",
+   "cat": "Individuos y familias",
+   "razon": "Registro de personas con enfermedades cerebrovasculares"
+  },
+  {
+   "medida": "PS0584",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155516",
+   "cat": "Gobierno y administración",
+   "razon": "Modifica cantidades y penas de un artículo del Código Penal"
+  },
+  {
+   "medida": "PS0621",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155709",
+   "cat": "Gobierno y administración",
+   "razon": "Declara el Día Nacional del Mundillo"
+  }
+ ],
+ "donativos": {
+  "comite": "Comité Jeison Rosa Ramos",
+  "n19": 17,
+  "m19": 20150,
+  "n23": 17,
+  "m23": 20150,
+  "n25": 14,
+  "m25": 16850,
+  "nEnt": 0,
+  "mEnt": 0,
+  "nota": "Solo donativos al comité de candidato con $1,000 o más, incluidas aportaciones y préstamos del propio candidato; no incluye patronos de donantes. Sin relación de causa.",
+  "fuente": "OCE, Consulta de donantes (serviciosenlinea.oce.pr.gov/PublishedDonor/Search), pestaña 2019 en adelante, donativos de $1,000 o más",
+  "corte": "2026-12-16",
+  "entidades": []
+ },
+ "apellidos": {
+  "mismo": 1,
+  "mismo_m": 1000,
+  "dos": 1,
+  "dos_m": 1300,
+  "uno": 3,
+  "uno_m": 3500,
+  "resto": 12,
+  "resto_m": 14350,
+  "lista": "completa",
+  "corte": "2026-12-18"
+ },
+ "negocios": [
+  {
+   "grupo": "Sin hallazgo",
+   "base": "No se halló negocio ni ingreso propio en las fuentes revisadas, así que no hay nada que cruzar.",
+   "politico": "Rosa Ramos, Jeison",
+   "ids": [
+    "jeison-rosa-ramos"
+   ],
+   "partido": "PNP",
+   "negocio": "Ninguno encontrado",
+   "tipo": "sin hallazgo",
+   "rol": null,
+   "fuente_tipo": "prensa (CPI / Metro); OEG; Registro de Corporaciones (bloqueado)",
+   "fuentes": [
+    "https://periodismoinvestigativo.com/2026/05/senadores-ingresos-adicionales-puerto-rico/",
+    "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra/"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "No aplica",
+   "donativo": "No aplica",
+   "abst": "Acta del 10-nov-2025: pidió abstenerse en P. de la C. 247 y 248 (el acta no da razón; lectura automática, cotejar). Ninguna abstención por interés encontrada en prensa.",
+   "nota": "CPI (19-may-2026) dice que 7 de 28 senadores reportaron ingresos extra en 2025; este(a) senador(a) no está entre los 7.",
+   "corte": "2026-12-17"
+  }
+ ],
+ "cruces": [],
+ "vinculos": [],
+ "noticias": [
+  {
+   "id": "jeison-rosa-ramos",
+   "p": "Jeison Rosa Ramos",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2025-11-26",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Ya es ley que se pueda usar la licencia virtual como identificación",
+   "h": "La gobernadora firmó la Ley 131-2025, presentada por él y otros tres senadores, que hace válida la licencia de conducir virtual como identificación en Puerto Rico, salvo donde la ley federal exija otra.",
+   "pq": "Ley firmada que salió de una medida que presentó; la nota describe un efecto práctico para residentes.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/noticias/gobierno/20251126/ya-es-ley-que-se-pueda-usar-la-licencia-virtual-como-identificacion/",
+   "q": "Q5"
+  },
+  {
+   "id": "jeison-rosa-ramos",
+   "p": "Jeison Rosa Ramos",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2026-03-31",
+   "m": "Primera Hora",
+   "tm": "local",
+   "t": "Refuerzan por ley representatividad en cooperativa",
+   "h": "La gobernadora firmó la Ley 50-2026 (P. del S. 834, autor el presidente del Senado), de la que es coautor, que ordena a la Junta de Libertad Bajo Palabra reconsiderar en un año las solicitudes denegadas.",
+   "pq": "Ley firmada que salió de una medida de la que es coautor; la nota describe un efecto concreto (plazo para reconsiderar solicitudes).",
+   "l": "Artículo leído",
+   "u": "https://www.primerahora.com/noticias/gobierno-politica/notas/refuerzan-por-ley-representatividad-en-cooperativa/",
+   "q": "Q5"
+  },
+  {
+   "id": "jeison-rosa-ramos",
+   "p": "Jeison Rosa Ramos",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2026-12-17",
+   "m": "Metro",
+   "tm": "local",
+   "t": "Firman ley para que universitarios ofrezcan tutorías en escuelas públicas",
+   "h": "La gobernadora firmó la Ley 252-2026 (P. del S. 196, autor Ángel Toledo López), de la que es coautor, para que estudiantes y profesores de Educación de la UPR den tutorías y mentorías contra el rezago académico en escuelas públicas.",
+   "pq": "Ley firmada que salió de una medida de la que es coautor; la nota describe un efecto en beneficio de estudiantes de escuelas públicas.",
+   "l": "Artículo leído",
+   "u": "https://www.metro.pr/noticias/2026/12/17/firman-ley-para-que-universitarios-ofrezcan-tutorias-en-escuelas-publicas",
+   "q": "Q5"
+  },
+  {
+   "id": "jeison-rosa-ramos",
+   "p": "Jeison Rosa Ramos",
+   "c": "Informativa",
+   "np": "Hallazgo oficial",
+   "f": "2025-01-17",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Derrotan las intenciones de los populares para el recuento de votos del Distrito Mayagüez- Aguadilla",
+   "h": "La delegación del PPD presentó la R. del S. 16 para impugnar su juramentación y la de Karen Román y pedir un recuento del distrito Mayagüez-Aguadilla, a petición de la candidata del PPD que impugnó las certificaciones; el pleno del Senado la derrotó (17 en contra, 5 a favor).",
+   "pq": "Proceso contra su escaño resuelto a su favor por votación del Senado; no es un acto suyo con beneficio al pueblo.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/ultima-hora/20250117/derrotan-las-intenciones-de-los-populares-para-el-recuento-de-votos-del-distrito-mayaguez-aguadilla/",
+   "q": "Q6"
+  },
+  {
+   "id": "jeison-rosa-ramos",
+   "p": "Jeison Rosa Ramos",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2025-04-14",
+   "m": "Metro",
+   "tm": "local",
+   "t": "Declaran a la gobernadora “enemiga de la equidad” tras firma del proyecto de libertad religiosa",
+   "h": "La gobernadora firmó la Ley 14-2025 (P. del S. 1, autor el presidente del Senado), de la que es coautor; la Federación LGBTQ+ de Puerto Rico dijo que la ley permite negar servicios por convicción religiosa.",
+   "pq": "Ley firmada de la que es coautor, pero la nota recoge objeciones sobre su efecto; no describe un beneficio claro al pueblo.",
+   "l": "Artículo leído",
+   "u": "https://www.metro.pr/noticias/2025/04/14/declaran-a-la-gobernadora-enemiga-de-la-equidad-tras-firma-del-proyecto-de-libertad-religiosa/",
+   "q": "Q6"
+  },
+  {
+   "id": "jeison-rosa-ramos",
+   "p": "Jeison Rosa Ramos",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2025-06-11",
+   "m": "News is My Business",
+   "tm": "local",
+   "t": "Puerto Rico Senate passes bills to expand internet access, support local agriculture",
+   "h": "El Senado aprobó tres medidas de su autoría (P. del S. 523, P. del S. 291 y R. del S. 163) sobre acceso a internet y agricultura local.",
+   "pq": "Aprobadas solo en el Senado; sin ley firmada ni efecto reportado.",
+   "l": "Artículo leído",
+   "u": "https://newsismybusiness.com/puerto-rico-senate-passes-bills-to-expand-internet-access-support-local-agriculture/",
+   "q": "Q1"
+  },
+  {
+   "id": "jeison-rosa-ramos",
+   "p": "Jeison Rosa Ramos",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-06-17",
+   "m": "Primera Hora",
+   "tm": "local",
+   "t": "Medida aumentaría la multa por no ceder paso a ambulancias y vehículos de emergencia",
+   "h": "El P. del S. 716 (coautor con el senador Héctor Joaquín Sánchez) subiría de $100 a $500 la multa por no ceder paso a vehículos de emergencia; aprobado por ambas cámaras, a la espera de la gobernadora.",
+   "pq": "Aprobado en la Legislatura pero sin firma ni efecto reportado al cierre de la nota.",
+   "l": "Artículo leído",
+   "u": "https://www.primerahora.com/noticias/gobierno-politica/notas/medida-aumentaria-la-multa-por-no-ceder-paso-a-ambulancias-y-vehiculos-de-emergencia/",
+   "q": "Q1"
+  },
+  {
+   "id": "jeison-rosa-ramos",
+   "p": "Jeison Rosa Ramos",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-08-01",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Nueva ley mueve al tribunal controversias sobre propiedad horizontal",
+   "h": "La gobernadora convirtió en la Ley 157-2026 una medida de la que es coautor (con Héctor Joaquín Sánchez y otros), que pasa del DACO al Tribunal de Primera Instancia las controversias de condominios; un grupo de profesionales de condominios advirtió que podría encarecer y complicar los casos.",
+   "pq": "Ley firmada de la que es coautor, pero la nota recoge críticas sobre su efecto; no describe un beneficio claro al pueblo.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/ultima-hora/20260801/nueva-ley-mueve-al-tribunal-controversias-sobre-propiedad-horizontal/",
+   "q": "Q6"
+  },
+  {
+   "id": "jeison-rosa-ramos",
+   "p": "Jeison Rosa Ramos",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-10-01",
+   "m": "Notiuno",
+   "tm": "local",
+   "t": "Senador Jeison Rosa propone prohibir consumo de cannabis medicinal en presencia de menores",
+   "h": "Radicó el Proyecto del Senado 1498 para prohibir el consumo, venta y distribución de cannabis medicinal en presencia de menores.",
+   "pq": "Proyecto radicado sin resultado.",
+   "l": "Artículo leído",
+   "u": "https://www.notiuno.com/noticias/gobierno-y-politica/senador-jeison-rosa-propone-prohibir-consumo-de-cannabis-medicinal-en-presencia-de-menores/article_364fed22-c11f-45a1-8569-1b2e1b427438.html",
+   "q": "Q1"
+  },
+  {
+   "id": "jeison-rosa-ramos",
+   "p": "Jeison Rosa Ramos",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-11-17",
+   "m": "News is My Business",
+   "tm": "local",
+   "t": "Puerto Rico Senate passes bill to broaden loan reviews for young founders",
+   "h": "El Senado aprobó 28-0 (11-nov-2026) un proyecto que él patrocinó para ampliar la evaluación de préstamos a emprendedores jóvenes; pasó a comisión en la Cámara.",
+   "pq": "Aprobado solo en el Senado; no es ley.",
+   "l": "Artículo leído",
+   "u": "https://newsismybusiness.com/puerto-rico-senate-passes-bill-to-broaden-loan-reviews-for-young-founders/",
+   "q": "Q1"
+  },
+  {
+   "id": "jeison-rosa-ramos",
+   "p": "Jeison Rosa Ramos",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": null,
+   "m": "Notiuno",
+   "tm": "local",
+   "t": "Jeison Rosa Ramos es electo presidente del PNP en Moca",
+   "h": "Fue electo presidente del PNP en Moca.",
+   "pq": "Asunto de partido; clasificado por titular.",
+   "l": "No abrió; clasificada por el titular",
+   "u": "https://www.notiuno.com/noticias/gobierno-y-politica/jeison-rosa-ramos-es-electo-presidente-del-pnp-en-moca/article_ec9e8de8-5655-4d3b-803c-6411a0bbdd74.html",
+   "q": "Q1"
+  },
+  {
+   "id": "jeison-rosa-ramos",
+   "p": "Jeison Rosa Ramos",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": null,
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Proponen certificación especializada en autismo para maestros de Educación Especial",
+   "h": "Propuesta de certificación en autismo para maestros de Educación Especial.",
+   "pq": "Propuesta sin resultado; clasificado por titular.",
+   "l": "No abrió; clasificada por el titular",
+   "u": "https://www.elvocero.com/actualidad/otros/proponen-certificaci-n-especializada-en-autismo-para-maestros-de-educaci-n-especial/article_c80c5048-534e-4325-b260-e15a116c1ba1.html",
+   "q": "Q1"
+  }
+ ],
+ "rn": {
+  "g": 12,
+  "neg": 0,
+  "negof": 0,
+  "pos": 3,
+  "inf": 9,
+  "loc": 12,
+  "intl": 0
+ },
+ "candidato": null,
+ "sutra_id": "911"
+}

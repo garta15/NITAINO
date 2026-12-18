@@ -1,0 +1,360 @@
+{
+ "id": "wanda-soto-tolentino",
+ "nombre": "Wanda Soto Tolentino",
+ "partido": "PNP",
+ "cargo": "Senadora",
+ "grupo": "senado",
+ "escano": "Distrito VII (Humacao)",
+ "orden": "Soto Tolentino, Wanda",
+ "medidor": {
+  "autor": 62,
+  "ps": 42,
+  "otras": 20,
+  "coautor": 52,
+  "aprob": 24,
+  "leyes": 10,
+  "dias": 155,
+  "presente": 150,
+  "ausente": 5,
+  "asist": 96.8,
+  "pct_aprob": 38.7,
+  "pctl": {
+   "asist": 74.1,
+   "ps": 55.6,
+   "aprob": 68.5,
+   "leyes": 88.9
+  },
+  "punt": 71.8,
+  "rcs": 5,
+  "rs": 15,
+  "informe": 31,
+  "f": {
+   "autor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=917&include_autor=true",
+   "coautor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=917&include_co_autor=true",
+   "ps": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=917&include_autor=true&tipo_medida=5",
+   "aprob": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=917&include_autor=true&evento=163",
+   "leyes": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=917&include_autor=true&evento=210",
+   "asist": "http://senado.pr.gov/document_vault/asistencia_senadores/",
+   "rcs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=917&include_autor=true&tipo_medida=8",
+   "rs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=917&include_autor=true&tipo_medida=11"
+  },
+  "f_asist_txt": "senado.pr.gov, 4 PDF de asistencia de las sesiones ordinarias",
+  "corte": "2026-12-15"
+ },
+ "asistencia": [
+  {
+   "sesion": "1ra Ordinaria",
+   "desde": "2025-01-13",
+   "hasta": "2025-06-30",
+   "dias": 48,
+   "presente": 45,
+   "ausente": 3,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Primera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "2da Ordinaria",
+   "desde": "2025-08-18",
+   "hasta": "2025-11-18",
+   "dias": 27,
+   "presente": 27,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Segunda-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "3ra Ordinaria",
+   "desde": "2026-01-12",
+   "hasta": "2026-06-30",
+   "dias": 52,
+   "presente": 51,
+   "ausente": 1,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Tercera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "4ta Ordinaria",
+   "desde": "2026-08-17",
+   "hasta": "2026-11-17",
+   "dias": 28,
+   "presente": 27,
+   "ausente": 1,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Cuarta-Sesin-Ordinaria.pdf"
+  }
+ ],
+ "beneficiarios": {
+  "leyes": 10,
+  "cats": {
+   "Individuos y familias": 8,
+   "Pequeños negocios": 1,
+   "Grandes empresas o inversionistas": 0,
+   "Gobierno y administración": 0,
+   "Mixto o no claro": 1
+  },
+  "fuente": "SUTRA, títulos de leyes PS 2025-2028; clasificación de prueba",
+  "corte": "2026-12-16"
+ },
+ "leyes": [
+  {
+   "medida": "PS0144",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152679",
+   "cat": "Individuos y familias",
+   "razon": "Alertas de emergencia en rótulos por al menos 72 horas"
+  },
+  {
+   "medida": "PS0145",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152680",
+   "cat": "Individuos y familias",
+   "razon": "Examen oral al ingresar a hogares de cuido y revisión anual"
+  },
+  {
+   "medida": "PS0146",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152681",
+   "cat": "Individuos y familias",
+   "razon": "Orientación escolar sobre condiciones de salud que afectan el aprendizaje"
+  },
+  {
+   "medida": "PS0149",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152684",
+   "cat": "Individuos y familias",
+   "razon": "Hogares de adultos mayores deben rendir planes para huracanes"
+  },
+  {
+   "medida": "PS0648",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/156274",
+   "cat": "Individuos y familias",
+   "razon": "Capacitación en geriatría para atender a adultos mayores"
+  },
+  {
+   "medida": "PS0649",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/156275",
+   "cat": "Mixto o no claro",
+   "razon": "Alianzas público privadas para vivienda de adultos mayores"
+  },
+  {
+   "medida": "PS0651",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/156277",
+   "cat": "Pequeños negocios",
+   "razon": "Política de desarrollo empresarial intergeneracional"
+  },
+  {
+   "medida": "PS0652",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/156278",
+   "cat": "Individuos y familias",
+   "razon": "Amplía apoyo a cuidadores informales"
+  },
+  {
+   "medida": "PS0812",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159130",
+   "cat": "Individuos y familias",
+   "razon": "Refuerza la prevención del acoso sexual en el deporte"
+  },
+  {
+   "medida": "PS0851",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159395",
+   "cat": "Individuos y familias",
+   "razon": "Delito por no informar sospechas de abuso sexual infantil"
+  },
+  {
+   "medida": "PS0627",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155878",
+   "cat": "Mixto o no claro",
+   "razon": "Crea el destino turístico Paraíso del Este"
+  }
+ ],
+ "donativos": {
+  "comite": "Wanda \"Wandy\" Soto Tolentino",
+  "n19": 24,
+  "m19": 52822.76,
+  "n23": 21,
+  "m23": 49482.76,
+  "n25": 2,
+  "m25": 2050,
+  "nEnt": 0,
+  "mEnt": 0,
+  "nota": "Solo donativos al comité de candidato con $1,000 o más, incluidas aportaciones y préstamos del propio candidato; no incluye patronos de donantes. Sin relación de causa.",
+  "fuente": "OCE, Consulta de donantes (serviciosenlinea.oce.pr.gov/PublishedDonor/Search), pestaña 2019 en adelante, donativos de $1,000 o más",
+  "corte": "2026-12-16",
+  "entidades": []
+ },
+ "apellidos": {
+  "mismo": 2,
+  "mismo_m": 7232.76,
+  "dos": 0,
+  "dos_m": 0,
+  "uno": 1,
+  "uno_m": 1200,
+  "resto": 21,
+  "resto_m": 44390,
+  "lista": "completa",
+  "corte": "2026-12-18"
+ },
+ "negocios": [
+  {
+   "grupo": "Sin hallazgo",
+   "base": "No se halló negocio ni ingreso propio en las fuentes revisadas, así que no hay nada que cruzar.",
+   "politico": "Soto Tolentino, Wanda",
+   "ids": [
+    "wanda-soto-tolentino"
+   ],
+   "partido": "PNP",
+   "negocio": "Ninguno encontrado",
+   "tipo": "sin hallazgo",
+   "rol": null,
+   "fuente_tipo": "prensa (CPI / Metro); OEG; Registro de Corporaciones (bloqueado)",
+   "fuentes": [
+    "https://periodismoinvestigativo.com/2026/05/senadores-ingresos-adicionales-puerto-rico/",
+    "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra/"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "No aplica",
+   "donativo": "No aplica",
+   "abst": "Acta del 10-nov-2025: pidió abstenerse en P. de la C. 680, 773 y P. del S. 711 (el acta no da razón; lectura automática, cotejar). Ninguna abstención por interés encontrada en prensa.",
+   "nota": "CPI (19-may-2026) dice que 7 de 28 senadores reportaron ingresos extra en 2025; este(a) senador(a) no está entre los 7.",
+   "corte": "2026-12-17"
+  }
+ ],
+ "cruces": [],
+ "vinculos": [],
+ "noticias": [
+  {
+   "id": "wanda-soto-tolentino",
+   "p": "Wanda Soto Tolentino",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2026-08-03",
+   "m": "Metro",
+   "tm": "local",
+   "t": "Gobernadora firma ley que amplía la protección del derecho a la propia imagen frente a la inteligencia artificial",
+   "h": "En la misma nota, la gobernadora firmó la Ley 164-2026 (P. del S. 851), de su autoría con Joanne Rodríguez Veve (coautores Ada Álvarez Conde y Ángel Toledo López), que endurece las penas por no reportar sospechas de abuso sexual contra menores. (La ley del titular es de otra senadora.)",
+   "pq": "Ley firmada que salió de su medida; la nota describe una mayor protección para menores.",
+   "l": "Artículo leído",
+   "u": "https://www.metro.pr/noticias/2026/08/03/gobernadora-firma-ley-que-amplia-la-proteccion-del-derecho-a-la-propia-imagen-frente-a-la-inteligencia-artificial/",
+   "q": "Q5"
+  },
+  {
+   "id": "wanda-soto-tolentino",
+   "p": "Wanda Soto Tolentino",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2026-12-01",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Fuego cruzado en el Senado por informe de Suzanne Roig",
+   "h": "Su comisión radicó el 17-nov-2026 un informe con hallazgos sobre los contratos de Familia y refirió las actuaciones de la secretaria a cinco organismos (entre ellos Justicia, Contralor y la Oficina de Ética Gubernamental). Ocho senadores lo avalaron; un senador del PPD lo criticó y dijo que no votaría a favor.",
+   "pq": "Investigación legislativa concluida con hallazgos y referidos a organismos fiscalizadores (el método cuenta como positiva una investigación que destapó un problema). Los referidos están pendientes.",
+   "l": "Artículo leído",
+   "u": "https://www.elvocero.com/gobierno/legislatura/fuego-cruzado-en-el-senado-por-informe-que-refiere-a-suzanne-roig-fuertes/article_8e3f4ecf-7f4e-42e1-9307-e4c0645ca1d5.html",
+   "q": "Q1"
+  },
+  {
+   "id": "wanda-soto-tolentino",
+   "p": "Wanda Soto Tolentino",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-01-17",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Senado conforma oficialmente sus comisiones permanentes y conjuntas",
+   "h": "El Senado conformó sus comisiones; ella figura entre los presidentes de comisión.",
+   "pq": "Cobertura rutinaria; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://noticel.com/ultima-hora/20250117/senado-conforma-oficialmente-sus-comisiones-permanentes-y-conjuntas/",
+   "q": "Q2"
+  },
+  {
+   "id": "wanda-soto-tolentino",
+   "p": "Wanda Soto Tolentino",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-03-12",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Proponen deducir intereses de préstamos de auto para estudiantes universitarios",
+   "h": "Propuesta para que universitarios deduzcan en la planilla los intereses de préstamos de auto.",
+   "pq": "Proyecto sin resultado; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.elvocero.com/economia/proponen-deducir-intereses-de-pr-stamos-de-auto-para-estudiantes-universitarios/article_b220a85e-ff58-11ef-a633-17ff524cc188.html",
+   "q": "Q1"
+  },
+  {
+   "id": "wanda-soto-tolentino",
+   "p": "Wanda Soto Tolentino",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-10-17",
+   "m": "Primera Hora",
+   "tm": "local",
+   "t": "Senado evalúa protocolos de explotación financiera de adultos mayores",
+   "h": "Investiga la falta de coordinación entre agencias, bancos y cooperativas para prevenir la explotación financiera de adultos mayores; planeaba una vista final en noviembre.",
+   "pq": "Investigación en curso, sin resultado reportado.",
+   "l": "Artículo leído",
+   "u": "https://www.primerahora.com/noticias/policia-tribunales/notas/senadora-busca-eliminar-desfase-en-protocolos-de-explotacion-financiera/",
+   "q": "Q1"
+  },
+  {
+   "id": "wanda-soto-tolentino",
+   "p": "Wanda Soto Tolentino",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-03-13",
+   "m": "News is My Business",
+   "tm": "local",
+   "t": "Puerto Rico bill would create women’s business mentor network",
+   "h": "Radicó el P. del S. 1122 para crear una red de mentoría empresarial para mujeres.",
+   "pq": "Medida radicada sin resultado reportado.",
+   "l": "Artículo leído",
+   "u": "https://newsismybusiness.com/puerto-rico-bill-would-create-womens-business-mentor-network/",
+   "q": "Q5"
+  },
+  {
+   "id": "wanda-soto-tolentino",
+   "p": "Wanda Soto Tolentino",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-04-04",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Animales realengos: Un problema que puede ser mortal",
+   "h": "Reportaje sobre animales realengos; la senadora propone el P. del S. 815 para crear un grupo de trabajo sobre animales realengos y respalda un plan piloto de albergue.",
+   "pq": "Proyecto sin resultado reportado.",
+   "l": "Artículo leído",
+   "u": "https://www.elvocero.com/actualidad/animales-realengos-un-problema-que-puede-ser-mortal/article_39a5f046-f5ef-4584-b4b8-db44cf16f24f.html",
+   "q": "Q1"
+  },
+  {
+   "id": "wanda-soto-tolentino",
+   "p": "Wanda Soto Tolentino",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-10-14",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Senado no descarta más vistas por controversia en Familia",
+   "h": "Como presidenta de la Comisión de Familia del Senado, conduce vistas sobre presuntas irregularidades en dos contratos del Departamento de la Familia (incluido uno de $38 millones con Adsef) y dijo que no descartaba más vistas.",
+   "pq": "Etapa de vistas de una investigación, sin resultado aún (el informe se cuenta en la fila siguiente).",
+   "l": "Artículo leído",
+   "u": "https://www.elvocero.com/gobierno/senado-no-descarta-m-s-vistas-por-controversia-en-familia/article_b3d5b489-8620-49ac-961e-20e76be22873.html",
+   "q": "Q1"
+  }
+ ],
+ "rn": {
+  "g": 8,
+  "neg": 0,
+  "negof": 0,
+  "pos": 2,
+  "inf": 6,
+  "loc": 8,
+  "intl": 0
+ },
+ "candidato": null,
+ "sutra_id": "917"
+}

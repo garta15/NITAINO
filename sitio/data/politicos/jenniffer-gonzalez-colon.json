@@ -1,0 +1,707 @@
+{
+ "id": "jenniffer-gonzalez-colon",
+ "nombre": "Jenniffer González Colón",
+ "partido": "PNP",
+ "cargo": "Gobernadora (desde 2-ene-2025)",
+ "grupo": "gobernadora",
+ "escano": null,
+ "medidor": null,
+ "asistencia": [],
+ "beneficiarios": null,
+ "leyes": [],
+ "donativos": null,
+ "apellidos": {
+  "mismo": 0,
+  "mismo_m": 0,
+  "dos": 2,
+  "dos_m": 3500,
+  "uno": 387,
+  "uno_m": 883125,
+  "resto": 4848,
+  "resto_m": 12078437.03,
+  "lista": "completa",
+  "corte": "2026-12-18"
+ },
+ "negocios": [
+  {
+   "grupo": "No aplica",
+   "base": "Su informe a la OEG no declara negocio propio, así que no hay negocio que cruzar con medidas ni contratos.",
+   "politico": "González Colón, Jenniffer",
+   "ids": [
+    "jenniffer-gonzalez-colon"
+   ],
+   "partido": "PNP",
+   "negocio": "Informe financiero OEG 2025 (anual): sección 6 \"Información sobre Negocio Propio\" marcada No Aplica; sección 9 Inversiones No Aplica",
+   "tipo": "sin negocio propio declarado",
+   "rol": "Declarante",
+   "fuente_tipo": "OEG",
+   "fuentes": [
+    "https://resumen.oeg.pr.gov/Busqueda"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "No aplica (no hay negocio que cruzar)",
+   "donativo": "No aplica",
+   "abst": "No aplica (Rama Ejecutiva)",
+   "nota": "Presentado 2026-05-03, vigencia 2025. Totales: ingresos $64,050; activos $455,229; pasivos $101,983; otras transacciones $40,069. El resumen público solo da totales y qué secciones se completaron; no da nombres.",
+   "corte": "2026-12-17"
+  },
+  {
+   "grupo": "No aplica",
+   "base": "Su informe a la OEG no declara negocio propio, así que no hay negocio que cruzar con medidas ni contratos.",
+   "politico": "González Colón, Jenniffer",
+   "ids": [
+    "jenniffer-gonzalez-colon"
+   ],
+   "partido": "PNP",
+   "negocio": "Informe financiero OEG 2024 (posesión): sección 9 \"Inversiones en acciones, bonos, fondos mutuos...\" marcada Completada; sección 6 Negocio Propio No Aplica",
+   "tipo": "inversión (sin nombre en el resumen)",
+   "rol": "Declarante",
+   "fuente_tipo": "OEG",
+   "fuentes": [
+    "https://resumen.oeg.pr.gov/Busqueda"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "No se puede cruzar: el resumen no dice en qué invirtió",
+   "donativo": "No se puede cruzar sin nombre",
+   "abst": "No aplica",
+   "nota": "Presentado 2025-04-30, vigencia 2024. Totales: ingresos $206,255; activos $481,882; pasivos $247,531; otras transacciones $45,364. En 2025 la sección 9 aparece No Aplica.",
+   "corte": "2026-12-17"
+  },
+  {
+   "grupo": "No aplica",
+   "base": "Su informe a la OEG no declara negocio propio, así que no hay negocio que cruzar con medidas ni contratos.",
+   "politico": "González Colón, Jenniffer",
+   "ids": [
+    "jenniffer-gonzalez-colon"
+   ],
+   "partido": "PNP",
+   "negocio": "Informes federales de la Cámara de EE.UU. (2023 anual y 2025 de salida): Schedule A (activos e ingresos no salariales) y Schedule C: ninguno; 4 puestos en organizaciones sin fines de lucro (consejos asesores CHCI y American Latino Veterans Association; Junta del Museo Nacional del Latino Americano; CHLI)",
+   "tipo": "sin negocio propio declarado",
+   "rol": "Miembro de juntas/consejos sin fines de lucro",
+   "fuente_tipo": "Registro oficial (Clerk de la Cámara federal)",
+   "fuentes": [
+    "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2023/10059869.pdf",
+    "https://disclosures-clerk.house.gov/public_disc/financial-pdfs/2025/10063342.pdf"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "No aplica",
+   "donativo": "Ninguna de esas organizaciones aparece en sus donantes de entidades (OCE)",
+   "abst": "No aplica",
+   "nota": "Deudas declaradas: préstamo personal de cooperativa y préstamo estudiantil (rangos). Contratos del Ejecutivo con donantes ya están en el cruce de donantes; no hay negocio propio con que cruzarlos.",
+   "corte": "2026-12-17"
+  }
+ ],
+ "cruces": [
+  {
+   "grupo": "Coincide",
+   "base": "Se juntaron porque el nombre de la organización donante es el mismo que el del contratista en el Registro de Contratos de la Contralora, en contratos otorgados desde el 2 de enero de 2025. Hay contratos.",
+   "politico": "González Colón, Jenniffer",
+   "ids": [
+    "jenniffer-gonzalez-colon"
+   ],
+   "partido": "PNP",
+   "sector": "Consultoría (Deloitte)",
+   "donante": "1 donativos, $3,100 (2024-10-31)",
+   "tipo": "Contrato con el gobierno",
+   "detalle": "Deloitte: 2 contratos de consultoría con AAFAF ($4,754,000 el 7-ago-2025 y $2,188,290 el 4-ago-2026), uno de $69,000 con la UPR y un acuerdo de confidencialidad de $0 con ASG",
+   "fecha": "2025-08-07 a 2026-08-04",
+   "coinciden": "Sí, donante con contratos del Ejecutivo",
+   "titulo": null,
+   "fuente": "Registro de Contratos de la Contralora (consultacontratos.ocpr.gov.pr), consultado 16-dic-2026",
+   "nota": "Deloitte ya tenía contratos con AAFAF antes de 2025",
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "Coincide",
+   "base": "Se juntaron porque el nombre de la organización donante es el mismo que el del contratista en el Registro de Contratos de la Contralora, en contratos otorgados desde el 2 de enero de 2025. Hay contratos.",
+   "politico": "González Colón, Jenniffer",
+   "ids": [
+    "jenniffer-gonzalez-colon"
+   ],
+   "partido": "PNP",
+   "sector": "Seguros de salud",
+   "donante": "1 donativos, $3,000 (2026-01-29)",
+   "tipo": "Contrato con el gobierno",
+   "detalle": "MMM: 10 contratos desde 2025, $181,267,473; los grandes son con ASES (Plan Vital): $97,678,058 el 7-jul-2025 y $83,259,087 el 6-jul-2026; $325,728 con la AEE",
+   "fecha": "2025-07-07 a 2026-09-30",
+   "coinciden": "Sí, donante con contratos del Ejecutivo",
+   "titulo": null,
+   "fuente": "Registro de Contratos de la Contralora (consultacontratos.ocpr.gov.pr), consultado 16-dic-2026",
+   "nota": "El donativo (29-ene-2026) es posterior al contrato de 2025 y anterior al de 2026. MMM es aseguradora del Plan Vital desde antes de 2025",
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "Coincide",
+   "base": "Se juntaron porque el nombre de la organización donante es el mismo que el del contratista en el Registro de Contratos de la Contralora, en contratos otorgados desde el 2 de enero de 2025. Hay contratos.",
+   "politico": "González Colón, Jenniffer",
+   "ids": [
+    "jenniffer-gonzalez-colon"
+   ],
+   "partido": "PNP",
+   "sector": "Seguros de salud",
+   "donante": "2 donativos, $6,200 (2024-10-26, 2025-08-29)",
+   "tipo": "Contrato con el gobierno",
+   "detalle": "Elevance: 2 contratos con DDEC (fondos estatales), $837,500",
+   "fecha": "2026-10-05",
+   "coinciden": "Sí, donante con contratos del Ejecutivo",
+   "titulo": null,
+   "fuente": "Registro de Contratos de la Contralora (consultacontratos.ocpr.gov.pr), consultado 16-dic-2026",
+   "nota": "Aparecen junto a Carelon Global Solutions",
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "Coincide",
+   "base": "Se juntaron porque el nombre de la organización donante es el mismo que el del contratista en el Registro de Contratos de la Contralora, en contratos otorgados desde el 2 de enero de 2025. Hay contratos.",
+   "politico": "González Colón, Jenniffer",
+   "ids": [
+    "jenniffer-gonzalez-colon"
+   ],
+   "partido": "PNP",
+   "sector": "Ingeniería",
+   "donante": "1 donativos, $2,000 (2024-09-27)",
+   "tipo": "Contrato con el gobierno",
+   "detalle": "WSP: 2 contratos con AFI y ATI, $272,875",
+   "fecha": "2026-11-12 a 2026-12-11",
+   "coinciden": "Sí, donante con contratos del Ejecutivo",
+   "titulo": null,
+   "fuente": "Registro de Contratos de la Contralora (consultacontratos.ocpr.gov.pr), consultado 16-dic-2026",
+   "nota": "El de AFI es conjunto con otra firma",
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "Coincide",
+   "base": "Se juntaron porque el contratista (Michael Best Strategies) es la firma de cabildeo del mismo bufete cuyo comité político (PAC) donó. No es la misma entidad que donó.",
+   "politico": "González Colón, Jenniffer",
+   "ids": [
+    "jenniffer-gonzalez-colon"
+   ],
+   "partido": "PNP",
+   "sector": "Bufete y cabildeo",
+   "donante": "1 donativos, $3,100 (2024-09-23)",
+   "tipo": "Contrato con el gobierno",
+   "detalle": "Michael Best Strategies (firma de cabildeo del bufete): 2 contratos de cabildeo con AAFAF, $75,000 (11-jun-2025) y $300,000 (7-ago-2025)",
+   "fecha": "2025-06-11 a 2025-08-07",
+   "coinciden": "Sí, empresa relacionada con el donante",
+   "titulo": null,
+   "fuente": "Registro de Contratos de la Contralora (consultacontratos.ocpr.gov.pr), consultado 16-dic-2026",
+   "nota": "El donante fue el PAC del bufete; el contratista es su firma de cabildeo",
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "Coincide",
+   "base": "Se juntaron porque la organización donante aparece como cliente de una firma de cabildeo en el Registro de Cabilderos de Justicia. El registro no dice sobre qué asunto se cabildeó ni ante quién.",
+   "politico": "González Colón, Jenniffer",
+   "ids": [
+    "jenniffer-gonzalez-colon"
+   ],
+   "partido": "PNP",
+   "sector": "Varios",
+   "donante": null,
+   "tipo": "Cabildero inscrito",
+   "detalle": "Walmart PR (LGA Strategies); Deloitte Consulting (World Professionals Group); PR Association of Realtors (Feliciano Legal); T-Mobile y MMM Healthcare (McConnell Valdés); Gainwell Technologies (LBG Consulting)",
+   "fecha": "2025-2026",
+   "coinciden": "Sí, son donantes con cabildero inscrito",
+   "titulo": "El registro no muestra el tema del cabildeo",
+   "fuente": "Registro de Cabilderos de Justicia (registrodecabilderos.pr.gov/Lobbyist/Details), copia del 22-nov-2026",
+   "nota": null,
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "Coincide en parte",
+   "base": "Se juntaron porque el nombre de la organización donante es el mismo que el del contratista en el Registro de Contratos de la Contralora, en contratos otorgados desde el 2 de enero de 2025. Hay contratos.",
+   "politico": "González Colón, Jenniffer",
+   "ids": [
+    "jenniffer-gonzalez-colon"
+   ],
+   "partido": "PNP",
+   "sector": "Telecomunicaciones",
+   "donante": "1 donativos, $3,100 (2024-09-27)",
+   "tipo": "Contrato con el gobierno",
+   "detalle": "T-Mobile: 23 contratos desde 2025, $441,876; la mayoría con municipios; también DDEC, Familia, ACUDEN, Inspector General, Cooperativas, Puerto de Ponce y la Cámara",
+   "fecha": "2025-02-28 a 2026-10-27",
+   "coinciden": "Parcial: contratos pequeños, muchos con municipios",
+   "titulo": null,
+   "fuente": "Registro de Contratos de la Contralora (consultacontratos.ocpr.gov.pr), consultado 16-dic-2026",
+   "nota": "Los municipios no dependen de la gobernadora",
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "No coincide",
+   "base": "Se juntaron porque el nombre de la organización donante es el mismo que el del contratista en el Registro de Contratos de la Contralora, en contratos otorgados desde el 2 de enero de 2025. No hay contratos con quien recibió el donativo en ese periodo.",
+   "politico": "González Colón, Jenniffer",
+   "ids": [
+    "jenniffer-gonzalez-colon"
+   ],
+   "partido": "PNP",
+   "sector": "Farmacias y tiendas (Walmart)",
+   "donante": "2 donativos, $5,500 (2024-10-07, 2025-12-17)",
+   "tipo": "Contrato con el gobierno",
+   "detalle": "Walmart: 11 contratos desde 2025, todos con municipios o la UPR; ninguno con agencias del Ejecutivo",
+   "fecha": "2025-02-26 a 2026-09-17",
+   "coinciden": "No con el Ejecutivo",
+   "titulo": null,
+   "fuente": "Registro de Contratos de la Contralora (consultacontratos.ocpr.gov.pr), consultado 16-dic-2026",
+   "nota": null,
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "No coincide",
+   "base": "Se juntaron porque el nombre de la organización donante es el mismo que el del contratista en el Registro de Contratos de la Contralora, en contratos otorgados desde el 2 de enero de 2025. No hay contratos con quien recibió el donativo en ese periodo.",
+   "politico": "González Colón, Jenniffer",
+   "ids": [
+    "jenniffer-gonzalez-colon"
+   ],
+   "partido": "PNP",
+   "sector": "Gainwell",
+   "donante": "2 donativos, $5,600 (2024-10-29, 2025-08-29)",
+   "tipo": "Contrato con el gobierno",
+   "detalle": "Gainwell: ningún contrato otorgado desde el 2-ene-2025",
+   "fecha": null,
+   "coinciden": "No",
+   "titulo": null,
+   "fuente": "Registro de Contratos de la Contralora (consultacontratos.ocpr.gov.pr), consultado 16-dic-2026",
+   "nota": null,
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "No coincide",
+   "base": "Se juntaron porque el nombre de la organización donante es el mismo que el del contratista en el Registro de Contratos de la Contralora, en contratos otorgados desde el 2 de enero de 2025. No hay contratos con quien recibió el donativo en ese periodo.",
+   "politico": "González Colón, Jenniffer",
+   "ids": [
+    "jenniffer-gonzalez-colon"
+   ],
+   "partido": "PNP",
+   "sector": "Enterprise",
+   "donante": "1 donativos, $3,000 (2024-08-12)",
+   "tipo": "Contrato con el gobierno",
+   "detalle": "Enterprise: ningún contrato otorgado desde el 2-ene-2025",
+   "fecha": null,
+   "coinciden": "No",
+   "titulo": null,
+   "fuente": "Registro de Contratos de la Contralora (consultacontratos.ocpr.gov.pr), consultado 16-dic-2026",
+   "nota": null,
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "No coincide",
+   "base": "Se juntaron porque el nombre de la organización donante es el mismo que el del contratista en el Registro de Contratos de la Contralora, en contratos otorgados desde el 2 de enero de 2025. No hay contratos con quien recibió el donativo en ese periodo.",
+   "politico": "González Colón, Jenniffer",
+   "ids": [
+    "jenniffer-gonzalez-colon"
+   ],
+   "partido": "PNP",
+   "sector": "Realtors",
+   "donante": "3 donativos, $4,100 (2024-05-22, 2024-06-10, 2024-08-27)",
+   "tipo": "Contrato con el gobierno",
+   "detalle": "Realtors: ningún contrato otorgado desde el 2-ene-2025",
+   "fecha": null,
+   "coinciden": "No",
+   "titulo": null,
+   "fuente": "Registro de Contratos de la Contralora (consultacontratos.ocpr.gov.pr), consultado 16-dic-2026",
+   "nota": null,
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "No coincide",
+   "base": "Se juntaron porque el nombre de la organización donante es el mismo que el del contratista en el Registro de Contratos de la Contralora, en contratos otorgados desde el 2 de enero de 2025. No hay contratos con quien recibió el donativo en ese periodo.",
+   "politico": "González Colón, Jenniffer",
+   "ids": [
+    "jenniffer-gonzalez-colon"
+   ],
+   "partido": "PNP",
+   "sector": "Sunnova",
+   "donante": "2 donativos, $3,000 (2024-07-26, 2024-08-23)",
+   "tipo": "Contrato con el gobierno",
+   "detalle": "Sunnova: ningún contrato otorgado desde el 2-ene-2025",
+   "fecha": null,
+   "coinciden": "No",
+   "titulo": null,
+   "fuente": "Registro de Contratos de la Contralora (consultacontratos.ocpr.gov.pr), consultado 16-dic-2026",
+   "nota": null,
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "No coincide",
+   "base": "Se juntaron porque el nombre de la organización donante es el mismo que el del contratista en el Registro de Contratos de la Contralora, en contratos otorgados desde el 2 de enero de 2025. No hay contratos con quien recibió el donativo en ese periodo.",
+   "politico": "González Colón, Jenniffer",
+   "ids": [
+    "jenniffer-gonzalez-colon"
+   ],
+   "partido": "PNP",
+   "sector": "Crowley",
+   "donante": "1 donativos, $3,100 (2024-04-26)",
+   "tipo": "Contrato con el gobierno",
+   "detalle": "Crowley: ningún contrato otorgado desde el 2-ene-2025",
+   "fecha": null,
+   "coinciden": "No",
+   "titulo": null,
+   "fuente": "Registro de Contratos de la Contralora (consultacontratos.ocpr.gov.pr), consultado 16-dic-2026",
+   "nota": null,
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "No coincide",
+   "base": "Se juntaron porque el nombre de la organización donante es el mismo que el del contratista en el Registro de Contratos de la Contralora, en contratos otorgados desde el 2 de enero de 2025. No hay contratos con quien recibió el donativo en ese periodo.",
+   "politico": "González Colón, Jenniffer",
+   "ids": [
+    "jenniffer-gonzalez-colon"
+   ],
+   "partido": "PNP",
+   "sector": "Bacardi",
+   "donante": "1 donativos, $2,500 (2024-10-07)",
+   "tipo": "Contrato con el gobierno",
+   "detalle": "Bacardi: ningún contrato otorgado desde el 2-ene-2025",
+   "fecha": null,
+   "coinciden": "No",
+   "titulo": null,
+   "fuente": "Registro de Contratos de la Contralora (consultacontratos.ocpr.gov.pr), consultado 16-dic-2026",
+   "nota": null,
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "No coincide",
+   "base": "Se juntaron porque el nombre de la organización donante es el mismo que el del contratista en el Registro de Contratos de la Contralora, en contratos otorgados desde el 2 de enero de 2025. No hay contratos con quien recibió el donativo en ese periodo.",
+   "politico": "González Colón, Jenniffer",
+   "ids": [
+    "jenniffer-gonzalez-colon"
+   ],
+   "partido": "PNP",
+   "sector": "Asurion",
+   "donante": "1 donativos, $1,500 (2024-10-30)",
+   "tipo": "Contrato con el gobierno",
+   "detalle": "Asurion: ningún contrato otorgado desde el 2-ene-2025",
+   "fecha": null,
+   "coinciden": "No",
+   "titulo": null,
+   "fuente": "Registro de Contratos de la Contralora (consultacontratos.ocpr.gov.pr), consultado 16-dic-2026",
+   "nota": null,
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "No coincide",
+   "base": "Se juntaron porque el nombre de la organización donante es el mismo que el del contratista en el Registro de Contratos de la Contralora, en contratos otorgados desde el 2 de enero de 2025. No hay contratos con quien recibió el donativo en ese periodo.",
+   "politico": "González Colón, Jenniffer",
+   "ids": [
+    "jenniffer-gonzalez-colon"
+   ],
+   "partido": "PNP",
+   "sector": "Caterpillar",
+   "donante": "1 donativos, $1,000 (2024-10-16)",
+   "tipo": "Contrato con el gobierno",
+   "detalle": "Caterpillar: ningún contrato otorgado desde el 2-ene-2025",
+   "fecha": null,
+   "coinciden": "No",
+   "titulo": null,
+   "fuente": "Registro de Contratos de la Contralora (consultacontratos.ocpr.gov.pr), consultado 16-dic-2026",
+   "nota": null,
+   "corte": "2026-12-16"
+  }
+ ],
+ "vinculos": [
+  {
+   "caso": "C11",
+   "id": "jenniffer-gonzalez-colon",
+   "nombre": "Jenniffer González Colón",
+   "n": 3,
+   "total": 9100,
+   "parcial": true,
+   "acto": "Sin acto propio documentado sobre la querella en las notas leídas",
+   "fuente_rol": "https://periodismoinvestigativo.com/2026/07/jj-investment-contratos-gobierno-pnp/",
+   "fuente_don": "OCE, Consulta de donantes (donativos de $1,000 o más, 2019 en adelante)",
+   "caso_nombre": "Controversia DDEC–OGPe–Fortaleza: procuración de publicidad con fondos federales, decretos contributivos y contratos de JJ Investment Group"
+  }
+ ],
+ "noticias": [
+  {
+   "id": "jenniffer-gonzalez-colon",
+   "p": "Jenniffer González Colón",
+   "c": "Negativa",
+   "np": "Alegación o denuncia",
+   "f": "2026-05-06",
+   "m": "Univision",
+   "tm": "internacional",
+   "t": "Drogas, votos y cárceles, el nuevo escándalo que involucra a Jenniffer González, gobernadora de Puerto Rico",
+   "h": "Univision recoge un reportaje de ProPublica, basado en fuentes anónimas, según el cual una pesquisa federal buscó determinar si su campaña de 2024 tuvo relación con votos en cárceles y fue detenida. No hay acusación ni hallazgo contra la gobernadora; ella lo niega.",
+   "pq": "Señalamiento de investigación contra la política sin resolver ni confirmar oficialmente.",
+   "l": "Artículo leído",
+   "u": "https://www.univision.com/local/puerto-rico-wlii/politica-puerto-rico/drogas-votos-carceles-escandalo-jenniffer-gonzalez-gobernadora-puerto-rico",
+   "q": "Q4"
+  },
+  {
+   "id": "jenniffer-gonzalez-colon",
+   "p": "Jenniffer González Colón",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2026-01-07",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Gobernadora firma seis nuevas leyes",
+   "h": "El 6-ene-2026 la gobernadora firmó seis medidas de la Cámara, entre ellas la RC 3-2026 para que CESCO Digital elimine gravámenes de venta condicional en títulos de vehículos y la Ley 12-2026 que crea un registro digital público de agricultores y productos locales.",
+   "pq": "Leyes firmadas por ella con efecto descrito en servicio al público (trámites de vehículos, acceso a información agrícola).",
+   "l": "Artículo leído",
+   "u": "https://www.elvocero.com/gobierno/fortaleza/gobernadora-firma-legislaci-n-para-agilizar-tr-mites-en-cesco-digital/article_a9d5fcbe-c66f-409d-9c75-2c9830ffae6d.html",
+   "q": "Q5"
+  },
+  {
+   "id": "jenniffer-gonzalez-colon",
+   "p": "Jenniffer González Colón",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-01-02",
+   "m": "Noticel",
+   "tm": "local",
+   "t": "Jenniffer González Colón oficialmente juramenta como gobernadora",
+   "h": "Juramentación como gobernadora el 2 de enero de 2025.",
+   "pq": "Acto protocolar de inicio de mandato, sin resultado para el pueblo.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.noticel.com/gobierno/ahora/top-stories/20250102/jenniffer-gonzalez-colon-oficialmente-juramenta-como-gobernadora/",
+   "q": "Q1"
+  },
+  {
+   "id": "jenniffer-gonzalez-colon",
+   "p": "Jenniffer González Colón",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-01-02",
+   "m": "CNN en Español",
+   "tm": "internacional",
+   "t": "Jenniffer González asume como gobernadora de Puerto Rico y será la tercera mujer en la historia en ocupar el cargo",
+   "h": "Inicio de mandato como gobernadora.",
+   "pq": "Acto protocolar.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://cnnespanol.cnn.com/2025/01/02/estados-unidos/jenniffer-gonzalez-gobernadora-puerto-rico-orix",
+   "q": "Q4"
+  },
+  {
+   "id": "jenniffer-gonzalez-colon",
+   "p": "Jenniffer González Colón",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-12-26",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Jenniffer González repasa su primer año de gobierno",
+   "h": "La gobernadora hizo un balance de su primer año y dijo que en 2026 no se enfocará en controversias.",
+   "pq": "Declaraciones de balance, sin hecho nuevo.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.elvocero.com/gobierno/video-no-me-voy-a-enfocar-en-controversias-gobernadora-de-cara-al-2026/article_67517b50-73cf-4f6e-b533-1725a502c510.html",
+   "q": "Q1"
+  },
+  {
+   "id": "jenniffer-gonzalez-colon",
+   "p": "Jenniffer González Colón",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-01-07",
+   "m": "Primera Hora",
+   "tm": "local",
+   "t": "SER de Puerto Rico se convierte en Patrimonio del Pueblo",
+   "h": "La gobernadora firmó el P. de la C. 816 (de los representantes Carlos Méndez y Eddie Charbonier) que declara a SER de Puerto Rico Patrimonio del Pueblo.",
+   "pq": "Ley firmada de reconocimiento; la nota dice que no cambia fondos ni servicios.",
+   "l": "Artículo leído",
+   "u": "https://www.primerahora.com/noticias/gobierno-politica/notas/ser-de-puerto-rico-se-convierte-en-patrimonio-del-pueblo/",
+   "q": "Q5"
+  },
+  {
+   "id": "jenniffer-gonzalez-colon",
+   "p": "Jenniffer González Colón",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-05-21",
+   "m": "The Washington Post",
+   "tm": "internacional",
+   "t": "Puerto Rico governor promises to alleviate power and water shortages",
+   "h": "Mensaje de la gobernadora con promesas sobre luz y agua.",
+   "pq": "Promesa sin resultado.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.washingtonpost.com/world/2026/05/21/puerto-rico-governor-jenniffer-gonzalez-address/89106d22-5575-11f1-9c40-7a0a12d9e745_story.html",
+   "q": "Q4"
+  },
+  {
+   "id": "jenniffer-gonzalez-colon",
+   "p": "Jenniffer González Colón",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-06-17",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Gobernadora defiende su administración ante el Senado federal",
+   "h": "Presentó ante una comisión del Senado de EE. UU. un balance de 18 meses y pidió apoyo para Medicaid e infraestructura.",
+   "pq": "Declaraciones y petición sin resultado reportado.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.elvocero.com/gobierno/jenniffer-gonz-lez-defiende-avances-de-su-administraci-n-ante-el-senado-federal/article_520aaf24-915f-477a-a25d-cf92b0205dd9.html",
+   "q": "Q1"
+  },
+  {
+   "id": "jenniffer-gonzalez-colon",
+   "p": "Jenniffer González Colón",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-11-18",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Jenniffer González anticipa más cambios en su gabinete antes de finalizar el año",
+   "h": "La gobernadora anunció más cambios en su gabinete tras varias renuncias, entre ellas la de la secretaria de la Familia.",
+   "pq": "Anuncio sin resultado; cobertura de gabinete.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.elvocero.com/gobierno/jenniffer-gonz-lez-anticipa-m-s-cambios-en-su-gabinete-antes-de-finalizar-el-a/article_f277201e-262d-4ec6-b5bd-19f290977090.html",
+   "q": "Q1"
+  },
+  {
+   "id": "jenniffer-gonzalez-colon",
+   "p": "Jenniffer González Colón",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-12-07",
+   "m": "Primera Hora",
+   "tm": "local",
+   "t": "Jenniffer González estará fuera de Puerto Rico este lunes: ¿a dónde viaja?",
+   "h": "Viaje a Orlando a una reunión de la Asociación de Gobernadores Republicanos; la secretaria de Estado quedó como gobernadora interina.",
+   "pq": "Cobertura rutinaria de agenda.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.primerahora.com/noticias/gobierno-politica/notas/jenniffer-gonzalez-estara-fuera-de-puerto-rico-este-lunes-a-donde-viaja/",
+   "q": "Q1"
+  },
+  {
+   "id": "jenniffer-gonzalez-colon",
+   "p": "Jenniffer González Colón",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-12-11",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Jenniffer González truena contra propuesta de convención de estatus para Puerto Rico",
+   "h": "La gobernadora rechazó en declaraciones escritas una propuesta de convención de estatus.",
+   "pq": "Declaración política sobre estatus.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.elvocero.com/noticia_rotary/article_68fe7bb3-6cf3-4547-9d46-1b8cad62b3f0.html",
+   "q": "Q1"
+  },
+  {
+   "id": "jenniffer-gonzalez-colon",
+   "p": "Jenniffer González Colón",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": null,
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Gobernadora firma cuatro nuevas leyes",
+   "h": "La gobernadora firmó cuatro leyes; la página no abrió y el titular no describe su efecto.",
+   "pq": "Ley firmada por ella, pero sin efecto descrito que se pudiera verificar.",
+   "l": "No abrió; clasificada por el titular",
+   "u": "https://www.elvocero.com/gobierno/jenniffer-gonz-lez-firma-cuatro-nuevas-leyes-qu-disponen/article_05f4bd55-aadd-47a3-8405-fb48839d04f4.html",
+   "q": "Q5"
+  }
+ ],
+ "rn": {
+  "g": 12,
+  "neg": 1,
+  "negof": 0,
+  "pos": 1,
+  "inf": 10,
+  "loc": 9,
+  "intl": 3
+ },
+ "candidato": {
+  "id": "jenniffer-gonzalez-colon",
+  "nombre": "Jenniffer González Colón",
+  "partido": "PNP",
+  "cargo": "Gobernadora (desde 2-ene-2025)",
+  "decl": "Dijo que sí buscará un segundo término: \"Sí, correcto\"",
+  "fdecl": "2025-04-10",
+  "fuente_decl": "https://www.noticel.com/gobierno/top-stories/20250410/ya-esta-decidido-jenniffer-gonzalez-buscara-la-reeleccion-en-el-2028/",
+  "r2024": "Ganó la gobernación: 41.2% de los votos válidos; ventaja de unos 133,000 votos sobre Dalmau (CEE, certificación 30-dic-2024)",
+  "f2024": [
+   "https://www.mcvpr.com/newsroom/publications/2024_Certified_PR_Election_Results"
+  ],
+  "registro": "45 compromisos revisados: 13 cumplidos, 21 en proceso, 1 no cumplido al corte, 10 sin evidencia (tabla de arriba)",
+  "f_reg": null,
+  "corte": "2026-12-16"
+ },
+ "casos": [
+  {
+   "caso": "C01",
+   "nombre": "Contrato de LUMA Energy (transmisión y distribución eléctrica): disputa y cancelación por el Tribunal Supremo",
+   "t": "Jenniffer González Colón (gobernadora) — demandante; el gobierno radicó demanda para anular la extensión del contrato — 11-dic-2025",
+   "u": "https://www.metro.pr/noticias/2025/12/11/gobierno-radica-demanda-para-que-se-declare-nulo-el-contrato-de-luma/"
+  },
+  {
+   "caso": "C01",
+   "nombre": "Contrato de LUMA Energy (transmisión y distribución eléctrica): disputa y cancelación por el Tribunal Supremo",
+   "t": "Jenniffer González Colón (gobernadora) — parte demandante en el caso que ganó en el Supremo — 25-nov-2026",
+   "u": "https://www.primerahora.com/noticias/gobierno-politica/notas/supremo-cancela-el-contrato-de-luma-y-ordena-una-transicion-de-un-ano/"
+  },
+  {
+   "caso": "C02",
+   "nombre": "Contrato de generación temporera de emergencia con Power Expectations (400 MW, ~$5,900 millones)",
+   "t": "Jenniffer González Colón (gobernadora) — defendió públicamente al zar de energía tras los referidos ('No hay nada que esconder') — 6-nov-2026",
+   "u": "https://www.elnuevodia.com/noticias/gobierno/notas/no-hay-nada-que-esconder-jenniffer-gonzalez-defiende-a-josue-colon-tras-referido-por-power-expectations/"
+  },
+  {
+   "caso": "C03",
+   "nombre": "Contratos de gas natural con New Fortress Energy (NFEnergía) y operación de las centrales por Genera PR",
+   "t": "Jenniffer González Colón (gobernadora) — anunció el contrato renegociado de 7 años con NFE sujeto a la Junta — 15-sep-2025",
+   "u": "https://www.metro.pr/noticias/2025/09/16/gobierno-anuncia-nuevo-contrato-de-gas-con-new-fortress-energy/"
+  },
+  {
+   "caso": "C03",
+   "nombre": "Contratos de gas natural con New Fortress Energy (NFEnergía) y operación de las centrales por Genera PR",
+   "t": "Jenniffer González Colón (gobernadora) — defendió el contrato tras la objeción de la Junta — 14-oct-2025",
+   "u": "https://www.metro.pr/noticias/2025/10/14/gobernadora-defiende-contrato-de-new-fortress-energy-objetado-por-la-junta-ellos-estuvieron-en-las-negociaciones-desde-verano/"
+  },
+  {
+   "caso": "C03",
+   "nombre": "Contratos de gas natural con New Fortress Energy (NFEnergía) y operación de las centrales por Genera PR",
+   "t": "Jenniffer González Colón (gobernadora) — obtuvo la aprobación final de la Junta — 4-dic-2025",
+   "u": "https://noticel.com/en/noticias/gobierno/20251204/gobernadora-consigue-aprobacion-de-la-jsf-para-reducir-el-costo-de-energia/"
+  },
+  {
+   "caso": "C04",
+   "nombre": "Megaproyecto turístico-residencial Esencia en Cabo Rojo",
+   "t": "Jenniffer González Colón (gobernadora) — sin acto propio documentado hallado; su secretario de Asuntos Públicos, Jean Peña Payano (nombrado), dijo que no hay razones válidas para detenerlo si cumple la ley — 1-abr-2026",
+   "u": "https://www.noticel.com/noticias/gobierno/20260401/proyecto-esencia-continuara-mientras-desarrolladores-cumplan-con-las-leyes/"
+  },
+  {
+   "caso": "C05",
+   "nombre": "Extensión de la quema de carbón de AES en Guayama hasta 2032 y manejo de cenizas de carbón",
+   "t": "Jenniffer González Colón (gobernadora) — presentó el proyecto de administración (P. de la C. 267) y lo firmó — firma 19-mar-2025",
+   "u": "https://news.bloomberglaw.com/bankruptcy-law/puerto-rico-aes-coal-fired-power-plant-wins-shutdown-reprieve"
+  },
+  {
+   "caso": "C06",
+   "nombre": "Reestructuración de la deuda de la Autoridad de Energía Eléctrica (AEE/PREPA) bajo el Título III de PROMESA",
+   "t": "Ningún acto documentado de funcionarios electos sobre la deuda de la AEE encontrado en las fuentes revisadas (Metro 12-nov-2026 dice expresamente que no menciona actos de la gobernadora, legisladores ni del comisionado). Contexto: el gobierno de la gobernadora Jenniffer González Colón maneja el caso a través de la AAFAF (agencia nombrada)",
+   "u": "https://www.everycrsreport.com/reports/R49489.html"
+  },
+  {
+   "caso": "C07",
+   "nombre": "Decretos contributivos de la Ley 60 (antes Ley 22) para inversionistas residentes: extensión hasta 2055 y escrutinio federal",
+   "t": "Jenniffer González Colón (gobernadora) — presentó la medida para extender la Ley 60 hasta 2055 — 4-abr-2025",
+   "u": "https://www.metro.pr/noticias/2025/04/04/gobernadora-presenta-medida-que-extiende-la-ley-60-hasta-el-2055"
+  },
+  {
+   "caso": "C07",
+   "nombre": "Decretos contributivos de la Ley 60 (antes Ley 22) para inversionistas residentes: extensión hasta 2055 y escrutinio federal",
+   "t": "Jenniffer González Colón (gobernadora) — firmó el P. de la C. 505 (4% a futuros inversionistas) — anunciado 10-mar-2026",
+   "u": "https://www.primerahora.com/noticias/gobierno-politica/notas/gobernadora-firma-ley-que-impone-tasa-contributiva-de-4-a-inversionistas-bajo-la-ley-60/"
+  },
+  {
+   "caso": "C10",
+   "nombre": "Sequía de 2026, racionamiento de agua de Carraízo y pérdidas de agua de la Autoridad de Acueductos y Alcantarillados (AAA)",
+   "t": "Jenniffer González Colón (gobernadora) — advirtió que podrían tomarse más medidas por el descenso de Carraízo (declaración) — ago-2026",
+   "u": "https://www.elnuevodia.com/noticias/gobierno/notas/jenniffer-gonzalez-advierte-sobre-rapido-descenso-de-carraizo-pudiera-ser-antes-que-se-tengan-que-tomar-otras-medidas/"
+  },
+  {
+   "caso": "C11",
+   "nombre": "Controversia DDEC–OGPe–Fortaleza: procuración de publicidad con fondos federales, decretos contributivos y contratos de JJ Investment Group",
+   "t": "Jenniffer González Colón (gobernadora) — sin acto documentado sobre la querella en las notas leídas (no respondió preguntas, según Metro 17-jun-2026); su comité recibió donativos de Pabón Castrodad según la OCE (dato del CPI, sin monto individual)",
+   "u": "https://periodismoinvestigativo.com/2026/07/jj-investment-contratos-gobierno-pnp/"
+  },
+  {
+   "caso": "C12",
+   "nombre": "Contrato de escaneo de furgones en el Puerto de San Juan (S2 Services / Rapiscan) pagado con un cargo a cada contenedor",
+   "t": "Jenniffer González Colón (gobernadora) — anunció la cancelación del contrato — 25-ago-2025",
+   "u": "https://www.metro.pr/noticias/2025/08/25/gobierno-cancela-contrato-de-escaneo-de-carga-en-el-puerto-de-san-juan/"
+  }
+ ]
+}

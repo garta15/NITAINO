@@ -1,0 +1,342 @@
+{
+ "id": "ada-alvarez-conde",
+ "nombre": "Ada Álvarez Conde",
+ "partido": "PPD",
+ "cargo": "Senadora",
+ "grupo": "senado",
+ "escano": "Acumulación",
+ "orden": "Álvarez Conde, Ada",
+ "medidor": {
+  "autor": 181,
+  "ps": 113,
+  "otras": 68,
+  "coautor": 97,
+  "aprob": 26,
+  "leyes": 2,
+  "dias": 155,
+  "presente": 146,
+  "ausente": 9,
+  "asist": 94.2,
+  "pct_aprob": 14.4,
+  "pctl": {
+   "asist": 38.9,
+   "ps": 92.6,
+   "aprob": 74.1,
+   "leyes": 38.9
+  },
+  "punt": 61.1,
+  "rcs": 18,
+  "rs": 43,
+  "informe": 36,
+  "f": {
+   "autor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=901&include_autor=true",
+   "coautor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=901&include_co_autor=true",
+   "ps": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=901&include_autor=true&tipo_medida=5",
+   "aprob": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=901&include_autor=true&evento=163",
+   "leyes": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=901&include_autor=true&evento=210",
+   "asist": "http://senado.pr.gov/document_vault/asistencia_senadores/",
+   "rcs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=901&include_autor=true&tipo_medida=8",
+   "rs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=901&include_autor=true&tipo_medida=11"
+  },
+  "f_asist_txt": "senado.pr.gov, 4 PDF de asistencia de las sesiones ordinarias",
+  "corte": "2026-12-15"
+ },
+ "asistencia": [
+  {
+   "sesion": "1ra Ordinaria",
+   "desde": "2025-01-13",
+   "hasta": "2025-06-30",
+   "dias": 48,
+   "presente": 47,
+   "ausente": 1,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Primera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "2da Ordinaria",
+   "desde": "2025-08-18",
+   "hasta": "2025-11-18",
+   "dias": 27,
+   "presente": 25,
+   "ausente": 2,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Segunda-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "3ra Ordinaria",
+   "desde": "2026-01-12",
+   "hasta": "2026-06-30",
+   "dias": 52,
+   "presente": 48,
+   "ausente": 4,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Tercera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "4ta Ordinaria",
+   "desde": "2026-08-17",
+   "hasta": "2026-11-17",
+   "dias": 28,
+   "presente": 26,
+   "ausente": 2,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Cuarta-Sesin-Ordinaria.pdf"
+  }
+ ],
+ "beneficiarios": {
+  "leyes": 2,
+  "cats": {
+   "Individuos y familias": 0,
+   "Pequeños negocios": 0,
+   "Grandes empresas o inversionistas": 0,
+   "Gobierno y administración": 2,
+   "Mixto o no claro": 0
+  },
+  "fuente": "SUTRA, títulos de leyes PS 2025-2028; clasificación de prueba",
+  "corte": "2026-12-16"
+ },
+ "leyes": [
+  {
+   "medida": "PS0171",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152749",
+   "cat": "Gobierno y administración",
+   "razon": "Restitución obligatoria por enriquecimiento ilícito"
+  },
+  {
+   "medida": "PS0735",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/158655",
+   "cat": "Gobierno y administración",
+   "razon": "Declara el Día de Concientización del Trastorno Obsesivo-Compulsivo"
+  },
+  {
+   "medida": "PS0616",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155703",
+   "cat": "Individuos y familias",
+   "razon": "Prioriza la captación y uso eficiente del agua en la planificación"
+  }
+ ],
+ "donativos": {
+  "comite": "Comite Ada Alvarez Conde",
+  "n19": 4,
+  "m19": 7700,
+  "n23": 4,
+  "m23": 7700,
+  "n25": 0,
+  "m25": 0,
+  "nEnt": 0,
+  "mEnt": 0,
+  "nota": "Solo donativos al comité de candidato con $1,000 o más, incluidas aportaciones y préstamos del propio candidato; no incluye patronos de donantes. Sin relación de causa.",
+  "fuente": "OCE, Consulta de donantes (serviciosenlinea.oce.pr.gov/PublishedDonor/Search), pestaña 2019 en adelante, donativos de $1,000 o más",
+  "corte": "2026-12-16",
+  "entidades": []
+ },
+ "apellidos": {
+  "mismo": 4,
+  "mismo_m": 7700,
+  "dos": 0,
+  "dos_m": 0,
+  "uno": 0,
+  "uno_m": 0,
+  "resto": 0,
+  "resto_m": 0,
+  "lista": "completa",
+  "corte": "2026-12-18"
+ },
+ "negocios": [
+  {
+   "grupo": "No coincide",
+   "base": "Se buscaron en SUTRA palabras de la industria del negocio en los títulos de sus medidas como autor; no salió ninguna que la toque, o las que salieron son de otro sector o neutrales por título.",
+   "politico": "Álvarez Conde, Ada",
+   "ids": [
+    "ada-alvarez-conde"
+   ],
+   "partido": "PPD",
+   "negocio": "Docencia: una clase en el Centro de Estudios Avanzados de PR y el Caribe ($1,811) y profesora en la Academia de la Policía ($6,248, ganado en 2024 y cobrado en 2025)",
+   "tipo": "práctica profesional",
+   "rol": "Profesora",
+   "fuente_tipo": "prensa (CPI / Metro)",
+   "fuentes": [
+    "https://periodismoinvestigativo.com/2026/05/senadores-ingresos-adicionales-puerto-rico/",
+    "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra/"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "Con \"Academia\": medida radicada 11-may-2026 para reglamentar Oficiales de Control de Animales (requisitos de adiestramiento) y PS1666 (15-dic-2026) unidad de maltrato animal en la Policía — neutral por título. https://sutra.oslpr.org/medidas?cuatrienio_id=2025&include_autor=true&autores=901&frase_titulo=Academia",
+   "donativo": "no",
+   "abst": "Acta del 10-nov-2025: pidió abstenerse en P. del S. 275, 307 y 469 (el acta no da razón; lectura automática, cotejar). Ninguna abstención por interés encontrada en prensa.",
+   "nota": "Empleo docente, no negocio.",
+   "corte": "2026-12-17"
+  }
+ ],
+ "cruces": [],
+ "vinculos": [],
+ "noticias": [
+  {
+   "id": "ada-alvarez-conde",
+   "p": "Ada Álvarez Conde",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2026-03-27",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Dos nuevas leyes tras la firma hoy de la gobernadora",
+   "h": "La gobernadora firmó la Ley 47-2026 (P. del S. 135, autor Gregorio Matías; Álvarez Conde es coautora) que permite a víctimas de violencia doméstica matricular o transferir a sus hijos a escuelas más cercanas o de su preferencia, con confidencialidad de sus datos.",
+   "pq": "Ley firmada de la que es coautora, con efecto descrito en protección de víctimas.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/noticias/gobierno/20260327/dos-nuevas-leyes-tras-la-firma-hoy-de-la-gobernadora/",
+   "q": "Q5"
+  },
+  {
+   "id": "ada-alvarez-conde",
+   "p": "Ada Álvarez Conde",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2026-05-07",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Gobernadora firma medida que enmienda Ley 54",
+   "h": "La gobernadora firmó el P. del S. 609 (autor principal Héctor González López; Álvarez Conde es coautora) que impide a convictos de agresión sexual conyugal acogerse a programas de desvío en lugar de cumplir cárcel.",
+   "pq": "Ley firmada de la que es coautora, con efecto descrito en protección de víctimas. Endurece penas, pero la nota describe protección a víctimas de violencia doméstica (misma regla para todos).",
+   "l": "Artículo leído",
+   "u": "https://www.elvocero.com/gobierno/gobernadora-firma-medida-que-enmienda-la-ley-54/article_a6d15e82-94b7-473d-89df-7e20b0c29ad7.html",
+   "q": "Q5"
+  },
+  {
+   "id": "ada-alvarez-conde",
+   "p": "Ada Álvarez Conde",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2026-08-01",
+   "m": "Primera Hora",
+   "tm": "local",
+   "t": "Gobernadora firma leyes para controlar gastos en elecciones y combatir la corrupción",
+   "h": "La gobernadora firmó la enmienda al Código Penal de la senadora Álvarez Conde que hace obligatoria la restitución para personas convictas por enriquecimiento ilícito.",
+   "pq": "Ley firmada de su autoría o coautoría con efecto descrito. Regla unificada para los 32: toda ley firmada cuenta como Positiva salvo que sea conmemorativa, un ajuste interno, que la nota no describa su efecto o que la nota recoja cuestionamientos sobre su efecto.",
+   "l": "Artículo leído",
+   "u": "https://www.primerahora.com/noticias/gobierno-politica/notas/gobernadora-firma-leyes-para-controlar-gastos-en-elecciones-y-combatir-la-corrupcion/",
+   "q": "Q5"
+  },
+  {
+   "id": "ada-alvarez-conde",
+   "p": "Ada Álvarez Conde",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2025-02-04",
+   "m": "El Nuevo Día",
+   "tm": "local",
+   "t": "Senadora popular presenta medidas para prevenir y visibilizar la violencia en el noviazgo",
+   "h": "La senadora radicó un paquete de medidas sobre violencia en el noviazgo y la aplicación de la Ley 54.",
+   "pq": "Medidas radicadas; la noticia no reporta aprobación ni efecto.",
+   "l": "Artículo leído",
+   "u": "https://www.elnuevodia.com/noticias/legislatura/notas/senadora-popular-presenta-medidas-para-prevenir-y-visibilizar-la-violencia-en-el-noviazgo/",
+   "q": "Q1"
+  },
+  {
+   "id": "ada-alvarez-conde",
+   "p": "Ada Álvarez Conde",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-02-16",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Senadora quiere saber a dónde fue el dinero de fondo creado para ayudar a madres y padres solteros",
+   "h": "La senadora pidió información sobre el uso de un fondo para madres y padres solteros.",
+   "pq": "Pedido de información sin resultado reportado; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://noticel.com/en/noticias/20260216/senadora-quiere-saber-a-donde-fue-el-dinero-de-fondo-creado-para-ayudar-a-madres-y-padres-solteros/",
+   "q": "Q1"
+  },
+  {
+   "id": "ada-alvarez-conde",
+   "p": "Ada Álvarez Conde",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-03-27",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Otro senador pone su ojo sobre Esencia",
+   "h": "La senadora radicó una petición a Hacienda para conocer el desglose de beneficios contributivos concedidos a los desarrolladores del proyecto Esencia.",
+   "pq": "Petición de información sin resultado reportado.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/noticias/legislatura/20260327/otro-senador-pone-su-ojo-sobre-esencia/",
+   "q": "Q1"
+  },
+  {
+   "id": "ada-alvarez-conde",
+   "p": "Ada Álvarez Conde",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-05-29",
+   "m": "Metro",
+   "tm": "local",
+   "t": "Senadora solicita pesquisa federal sobre descargas de aguas residuales en Condado",
+   "h": "La senadora pidió a agencias federales investigar descargas de aguas residuales en El Condado.",
+   "pq": "Pedido sin resultado reportado; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.metro.pr/noticias/2026/05/29/senadora-solicita-pesquisa-federal-sobre-descargas-de-aguas-residuales-en-condado/",
+   "q": "Q1"
+  },
+  {
+   "id": "ada-alvarez-conde",
+   "p": "Ada Álvarez Conde",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-09-07",
+   "m": "Metro",
+   "tm": "local",
+   "t": "Senadora reclama justicia salarial para servidores públicos",
+   "h": "Declaraciones de la senadora a favor de ajustes salariales para servidores públicos.",
+   "pq": "Declaración sin resultado; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.metro.pr/noticias/2026/09/07/senadora-reclama-justicia-salarial-para-servidores-publicos",
+   "q": "Q1"
+  },
+  {
+   "id": "ada-alvarez-conde",
+   "p": "Ada Álvarez Conde",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-09-30",
+   "m": "El Nuevo Día",
+   "tm": "local",
+   "t": "“Escándalo tras escándalo”: senadora Ada Álvarez Conde reclama investigar contratos en Familia",
+   "h": "La senadora pidió investigar alegaciones de presiones para otorgar contratos en el Departamento de la Familia.",
+   "pq": "Declaración y pedido de investigación; la noticia no reporta un resultado.",
+   "l": "Artículo leído",
+   "u": "https://www.elnuevodia.com/noticias/legislatura/notas/escandalo-tras-escandalo-senadora-ada-alvarez-conde-reclama-investigar-contratos-en-familia/",
+   "q": "Q1"
+  },
+  {
+   "id": "ada-alvarez-conde",
+   "p": "Ada Álvarez Conde",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-10-08",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Senadora presenta denuncia al Contralor y a OIG sobre servicios rendidos por LAP Consulting",
+   "h": "Álvarez Conde presentó una denuncia ante el Contralor y la OIG para que evalúen si el Departamento de la Familia delegó en LAP Consulting la evaluación de propuestas de fondos TANF sin cláusula contractual y si se pagaron servicios no reconocidos.",
+   "pq": "Denuncia que ella presentó contra otros; sin resultado reportado.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/noticias/20261008/senadora-presenta-denuncia-al-contralor-y-a-oig-sobre-servicios-rendidos-por-lap-consulting/",
+   "q": "Q6"
+  }
+ ],
+ "rn": {
+  "g": 10,
+  "neg": 0,
+  "negof": 0,
+  "pos": 3,
+  "inf": 7,
+  "loc": 10,
+  "intl": 0
+ },
+ "candidato": null,
+ "sutra_id": "901",
+ "casos": [
+  {
+   "caso": "C04",
+   "nombre": "Megaproyecto turístico-residencial Esencia en Cabo Rojo",
+   "t": "Ada Álvarez Conde (senadora PPD) — petición al Departamento de Hacienda por el desglose de beneficios contributivos de Esencia — 27-mar-2026",
+   "u": "https://noticel.com/noticias/legislatura/20260327/otro-senador-pone-su-ojo-sobre-esencia/"
+  }
+ ]
+}

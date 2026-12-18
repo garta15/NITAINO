@@ -1,0 +1,316 @@
+{
+ "id": "luis-javier-hernandez-ortiz",
+ "nombre": "Luis Javier Hernández Ortiz",
+ "partido": "PPD",
+ "cargo": "Senador",
+ "grupo": "senado",
+ "escano": "Acumulación",
+ "orden": "Hernández Ortiz, Luis Javier",
+ "medidor": {
+  "autor": 99,
+  "ps": 41,
+  "otras": 58,
+  "coautor": 28,
+  "aprob": 9,
+  "leyes": 1,
+  "dias": 155,
+  "presente": 150,
+  "ausente": 5,
+  "asist": 96.8,
+  "pct_aprob": 9.1,
+  "pctl": {
+   "asist": 74.1,
+   "ps": 50,
+   "aprob": 22.2,
+   "leyes": 16.7
+  },
+  "punt": 40.8,
+  "rcs": 15,
+  "rs": 37,
+  "informe": 11,
+  "f": {
+   "autor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=899&include_autor=true",
+   "coautor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=899&include_co_autor=true",
+   "ps": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=899&include_autor=true&tipo_medida=5",
+   "aprob": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=899&include_autor=true&evento=163",
+   "leyes": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=899&include_autor=true&evento=210",
+   "asist": "http://senado.pr.gov/document_vault/asistencia_senadores/",
+   "rcs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=899&include_autor=true&tipo_medida=8",
+   "rs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=899&include_autor=true&tipo_medida=11"
+  },
+  "f_asist_txt": "senado.pr.gov, 4 PDF de asistencia de las sesiones ordinarias",
+  "corte": "2026-12-15"
+ },
+ "asistencia": [
+  {
+   "sesion": "1ra Ordinaria",
+   "desde": "2025-01-13",
+   "hasta": "2025-06-30",
+   "dias": 48,
+   "presente": 47,
+   "ausente": 1,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Primera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "2da Ordinaria",
+   "desde": "2025-08-18",
+   "hasta": "2025-11-18",
+   "dias": 27,
+   "presente": 27,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Segunda-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "3ra Ordinaria",
+   "desde": "2026-01-12",
+   "hasta": "2026-06-30",
+   "dias": 52,
+   "presente": 49,
+   "ausente": 3,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Tercera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "4ta Ordinaria",
+   "desde": "2026-08-17",
+   "hasta": "2026-11-17",
+   "dias": 28,
+   "presente": 27,
+   "ausente": 1,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Cuarta-Sesin-Ordinaria.pdf"
+  }
+ ],
+ "beneficiarios": {
+  "leyes": 1,
+  "cats": {
+   "Individuos y familias": 1,
+   "Pequeños negocios": 0,
+   "Grandes empresas o inversionistas": 0,
+   "Gobierno y administración": 0,
+   "Mixto o no claro": 0
+  },
+  "fuente": "SUTRA, títulos de leyes PS 2025-2028; clasificación de prueba",
+  "corte": "2026-12-16"
+ },
+ "leyes": [
+  {
+   "medida": "PS0425",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154306",
+   "cat": "Individuos y familias",
+   "razon": "Atención, acomodos y no discrimen para estudiantes con epilepsia"
+  },
+  {
+   "medida": "PS0603",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155597",
+   "cat": "Individuos y familias",
+   "razon": "Regula estacionamientos para personas con impedimentos"
+  }
+ ],
+ "donativos": {
+  "comite": null,
+  "n19": 0,
+  "m19": 0,
+  "n23": 0,
+  "m23": 0,
+  "n25": 0,
+  "m25": 0,
+  "nEnt": 0,
+  "mEnt": 0,
+  "nota": "La OCE solo muestra un comité de antes de la transferencia de candidatura; no se sumó. Solo donativos al comité de candidato con $1,000 o más, incluidas aportaciones y préstamos del propio candidato; no incluye patronos de donantes. Sin relación de causa.",
+  "fuente": "OCE, Consulta de donantes (serviciosenlinea.oce.pr.gov/PublishedDonor/Search), pestaña 2019 en adelante, donativos de $1,000 o más",
+  "corte": "2026-12-16",
+  "entidades": []
+ },
+ "apellidos": null,
+ "negocios": [
+  {
+   "grupo": "No coincide",
+   "base": "Se buscaron en SUTRA palabras de la industria del negocio en los títulos de sus medidas como autor; no salió ninguna que la toque, o las que salieron son de otro sector o neutrales por título.",
+   "politico": "Hernández Ortiz, Luis Javier",
+   "ids": [
+    "luis-javier-hernandez-ortiz"
+   ],
+   "partido": "PPD",
+   "negocio": "Monetización de su página de Facebook: $849 en 2025",
+   "tipo": "otro ingreso propio (contenido digital)",
+   "rol": "Creador de contenido",
+   "fuente_tipo": "prensa (CPI / Metro)",
+   "fuentes": [
+    "https://periodismoinvestigativo.com/2026/05/senadores-ingresos-adicionales-puerto-rico/",
+    "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra/"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "Ninguna encontrada con palabras: digital, redes sociales.",
+   "donativo": "no",
+   "abst": "Acta del 10-nov-2025: pidió abstenerse en P. del S. 777 y 708 (el acta no da razón; lectura automática, cotejar). Ninguna abstención por interés encontrada en prensa.",
+   "nota": null,
+   "corte": "2026-12-17"
+  }
+ ],
+ "cruces": [],
+ "vinculos": [],
+ "noticias": [
+  {
+   "id": "luis-javier-hernandez-ortiz",
+   "p": "Luis Javier Hernández Ortiz",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2025-07-04",
+   "m": "Metro",
+   "tm": "local",
+   "t": "Justicia tiene hasta agosto para concluir pesquisa sobre orden de Waldemar Quiles en DRNA",
+   "h": "Hernández presentó querella bajo juramento ante Justicia por la orden administrativa del secretario del DRNA que permitiría concesiones y construcciones en la zona marítimo-terrestre; Justicia tenía hasta el 4-ago-2025 para concluir.",
+   "pq": "Querella que él presentó contra actos de otro funcionario; sin resultado en la nota.",
+   "l": "Artículo leído",
+   "u": "https://www.metro.pr/noticias/2025/07/04/justicia-tiene-hasta-agosto-para-concluir-pesquisa-sobre-orden-de-waldemar-quiles-en-drna",
+   "q": "Q6"
+  },
+  {
+   "id": "luis-javier-hernandez-ortiz",
+   "p": "Luis Javier Hernández Ortiz",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-07-06",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "“Yo aspiro a una reelección en el Senado”: se quiere quedar Luis Javier Hernández cuatro años más",
+   "h": "Dijo que aspira a reelegirse en el Senado.",
+   "pq": "Asunto de campaña; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.noticel.com/legislatura/ahora/top-stories/20250706/yo-aspiro-a-una-reeleccion-en-el-senado-se-quiere-quedar-luis-javier-hernandez-cuatro-anos-mas/",
+   "q": "Q1"
+  },
+  {
+   "id": "luis-javier-hernandez-ortiz",
+   "p": "Luis Javier Hernández Ortiz",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-02-03",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "El Senado derrotó ayer una resolución de felicitación a Bad Bunny",
+   "h": "El Senado derrotó a viva voz el 2-feb-2026 una resolución de felicitación a Bad Bunny radicada por Hernández.",
+   "pq": "Medida suya de felicitación, derrotada; sin efecto sobre el pueblo.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/noticias/legislatura/20260203/el-senado-derroto-ayer-una-resolucion-de-felicitacion-a-bad-bunny/",
+   "q": "Q5"
+  },
+  {
+   "id": "luis-javier-hernandez-ortiz",
+   "p": "Luis Javier Hernández Ortiz",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-05-23",
+   "m": "Wapa",
+   "tm": "local",
+   "t": "Senador irá al tribunal si no recibe investigaciones archivadas del Departamento de Justicia",
+   "h": "Anunció que iría a los tribunales si Justicia no entregaba las órdenes de cierre de más de 200 investigaciones de corrupción archivadas desde septiembre de 2025.",
+   "pq": "Anuncio sin resultado.",
+   "l": "Artículo leído",
+   "u": "https://wapa.tv/noticias/politica/senador-ir-al-tribunal-si-no-recibe-investigaciones-archivadas-del-departamento-de-justicia/article_147060de-b30f-4ffe-99c4-eb0f68798a6a.html",
+   "q": "Q1"
+  },
+  {
+   "id": "luis-javier-hernandez-ortiz",
+   "p": "Luis Javier Hernández Ortiz",
+   "c": "Informativa",
+   "np": "Hallazgo oficial",
+   "f": "2026-08-26",
+   "m": "Notiuno",
+   "tm": "local",
+   "t": "Evalúan acudir al Supremo sobre casos cerrados por Justicia",
+   "h": "El Tribunal de Apelaciones no le reconoció legitimación para impugnar el cierre de cientos de casos por Justicia; evaluaba ir al Supremo.",
+   "pq": "Decisión judicial adversa a un recurso que él presentó como fiscalizador; no es un proceso por conducta suya. Se dejó Informativa (criterio a revisar).",
+   "l": "Artículo leído",
+   "u": "https://www.notiuno.com/noticias/gobierno-y-politica/eval-an-acudir-al-supremo-sobre-misterio-de-casos-cerrados-por-justicia/article_af30b170-0fef-4a08-9914-f54b187755a4.html",
+   "q": "Q1"
+  },
+  {
+   "id": "luis-javier-hernandez-ortiz",
+   "p": "Luis Javier Hernández Ortiz",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-12-07",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Senador advierte posible recesión por alza en factura de luz",
+   "h": "El senador advirtió una posible recesión si no se usan $1,200 millones del Fondo de Emergencia para mitigar el alza en la factura de luz.",
+   "pq": "Declaración sin resultado.",
+   "l": "Artículo leído",
+   "u": "https://www.elvocero.com/noticia_rotary/article_9ad3bbd2-bf53-48b0-87de-47128f4e5184.html",
+   "q": "Q1"
+  },
+  {
+   "id": "luis-javier-hernandez-ortiz",
+   "p": "Luis Javier Hernández Ortiz",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-12-09",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Supremo cierra la puerta a petición de Luis Javier Hernández sobre investigaciones de Justicia",
+   "h": "El Tribunal Supremo declaró no ha lugar el recurso de Hernández para obtener expedientes de investigaciones de corrupción archivadas por Justicia; quedó firme la desestimación de su demanda.",
+   "pq": "Proceso que él presentó contra otra parte; el resultado le fue adverso, pero no es un proceso ni hallazgo contra él ni la nota describe daño al pueblo.",
+   "l": "Artículo leído",
+   "u": "https://www.elvocero.com/noticia_rotary/article_e9ac08bc-1183-405a-b3b6-26080f505a9e.html",
+   "q": "Q6"
+  },
+  {
+   "id": "luis-javier-hernandez-ortiz",
+   "p": "Luis Javier Hernández Ortiz",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-12-15",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Senador denuncia que el zar de Energía le negó información",
+   "h": "El portavoz del PPD dijo que el zar de Energía y la Autoridad de Alianzas Público-Privadas le negaron información sobre la salida de LUMA y contratos de gas natural.",
+   "pq": "Denuncia sin resultado reportado.",
+   "l": "Artículo leído",
+   "u": "https://www.elvocero.com/gobierno/senador-denuncia-que-el-zar-de-energ-a-le-neg-informaci-n-sobre-luma-energy/article_6b2834f1-7f08-4665-9f1e-30cc8f6983a0.html",
+   "q": "Q1"
+  },
+  {
+   "id": "luis-javier-hernandez-ortiz",
+   "p": "Luis Javier Hernández Ortiz",
+   "c": "Informativa",
+   "np": "Hallazgo oficial",
+   "f": null,
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Luis Javier Hernández apelará fallo sobre casos cerrados por Justicia",
+   "h": "El Tribunal de Primera Instancia le negó facultad para exigir a Justicia las órdenes de cierre de 229 investigaciones; el senador apeló (según El Nuevo Día 2026-07-20).",
+   "pq": "Decisión judicial adversa a un recurso que él presentó como fiscalizador; no es un proceso por conducta suya ni un acto que perjudicara al pueblo. Se dejó Informativa (criterio a revisar).",
+   "l": "No abrió; clasificada por el titular",
+   "u": "https://www.elvocero.com/gobierno/insistir-en-solicitar-informaci-n-al-departamento-de-justicia/article_892f9921-3b71-4ed6-9fab-47a539f54a7f.html",
+   "q": "Q1"
+  },
+  {
+   "id": "luis-javier-hernandez-ortiz",
+   "p": "Luis Javier Hernández Ortiz",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": null,
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Apelativo desestima recurso de Luis Javier Hernández sobre casos archivados por Justicia",
+   "h": "El Tribunal de Apelaciones desestimó el recurso de Hernández sobre los casos archivados por Justicia (según el titular y la nota del Supremo).",
+   "pq": "Proceso que él presentó; resultado adverso a su recurso, no un proceso contra él.",
+   "l": "No abrió; clasificada por el titular",
+   "u": "https://www.elvocero.com/gobierno/apelativo-desestima-recurso-de-luis-javier-hern-ndez-sobre-casos-archivados-por-justicia/article_c1da9740-31f1-4eac-a3ca-1fa70090303f.html",
+   "q": "Q6"
+  }
+ ],
+ "rn": {
+  "g": 10,
+  "neg": 0,
+  "negof": 0,
+  "pos": 0,
+  "inf": 10,
+  "loc": 10,
+  "intl": 0
+ },
+ "candidato": null,
+ "sutra_id": "899"
+}

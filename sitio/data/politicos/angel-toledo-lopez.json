@@ -1,0 +1,520 @@
+{
+ "id": "angel-toledo-lopez",
+ "nombre": "Ángel Toledo López",
+ "partido": "PNP",
+ "cargo": "Senador",
+ "grupo": "senado",
+ "escano": "Acumulación",
+ "orden": "Toledo López, Ángel",
+ "medidor": {
+  "autor": 92,
+  "ps": 68,
+  "otras": 24,
+  "coautor": 71,
+  "aprob": 50,
+  "leyes": 10,
+  "dias": 155,
+  "presente": 150,
+  "ausente": 5,
+  "asist": 96.8,
+  "pct_aprob": 54.3,
+  "pctl": {
+   "asist": 74.1,
+   "ps": 77.8,
+   "aprob": 96.3,
+   "leyes": 88.9
+  },
+  "punt": 84.3,
+  "rcs": 5,
+  "rs": 19,
+  "informe": 68,
+  "f": {
+   "autor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=902&include_autor=true",
+   "coautor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=902&include_co_autor=true",
+   "ps": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=902&include_autor=true&tipo_medida=5",
+   "aprob": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=902&include_autor=true&evento=163",
+   "leyes": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=902&include_autor=true&evento=210",
+   "asist": "http://senado.pr.gov/document_vault/asistencia_senadores/",
+   "rcs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=902&include_autor=true&tipo_medida=8",
+   "rs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=902&include_autor=true&tipo_medida=11"
+  },
+  "f_asist_txt": "senado.pr.gov, 4 PDF de asistencia de las sesiones ordinarias",
+  "corte": "2026-12-15"
+ },
+ "asistencia": [
+  {
+   "sesion": "1ra Ordinaria",
+   "desde": "2025-01-13",
+   "hasta": "2025-06-30",
+   "dias": 48,
+   "presente": 48,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Primera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "2da Ordinaria",
+   "desde": "2025-08-18",
+   "hasta": "2025-11-18",
+   "dias": 27,
+   "presente": 27,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Segunda-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "3ra Ordinaria",
+   "desde": "2026-01-12",
+   "hasta": "2026-06-30",
+   "dias": 52,
+   "presente": 50,
+   "ausente": 2,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Tercera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "4ta Ordinaria",
+   "desde": "2026-08-17",
+   "hasta": "2026-11-17",
+   "dias": 28,
+   "presente": 25,
+   "ausente": 3,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Cuarta-Sesin-Ordinaria.pdf"
+  }
+ ],
+ "beneficiarios": {
+  "leyes": 10,
+  "cats": {
+   "Individuos y familias": 4,
+   "Pequeños negocios": 2,
+   "Grandes empresas o inversionistas": 0,
+   "Gobierno y administración": 3,
+   "Mixto o no claro": 1
+  },
+  "fuente": "SUTRA, títulos de leyes PS 2025-2028; clasificación de prueba",
+  "corte": "2026-12-16"
+ },
+ "leyes": [
+  {
+   "medida": "PS0183",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152821",
+   "cat": "Pequeños negocios",
+   "razon": "Préstamos y ayuda del Banco de Desarrollo a artesanos"
+  },
+  {
+   "medida": "PS0186",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152824",
+   "cat": "Individuos y familias",
+   "razon": "Amplía funciones de enlaces para personas con impedimentos"
+  },
+  {
+   "medida": "PS0190",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152828",
+   "cat": "Pequeños negocios",
+   "razon": "Amplía Manos Pa'l Campo a toda faena agrícola"
+  },
+  {
+   "medida": "PS0241",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152961",
+   "cat": "Individuos y familias",
+   "razon": "Sanciones a quien venda tabaco a menores de 21"
+  },
+  {
+   "medida": "PS0334",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/153842",
+   "cat": "Gobierno y administración",
+   "razon": "Exime al Ayudante General de la ley de vehículos oficiales"
+  },
+  {
+   "medida": "PS0567",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/155213",
+   "cat": "Gobierno y administración",
+   "razon": "Procedimiento para inmuebles del Gobierno sin titular"
+  },
+  {
+   "medida": "PS0773",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159015",
+   "cat": "Mixto o no claro",
+   "razon": "Actualiza la Ley de Fideicomisos"
+  },
+  {
+   "medida": "PS0872",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159572",
+   "cat": "Gobierno y administración",
+   "razon": "Actualiza la ley del Instituto de Estadísticas y su umbral de contratos"
+  },
+  {
+   "medida": "PS0899",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159597",
+   "cat": "Individuos y familias",
+   "razon": "Exime de contribuciones las horas extras de los bomberos"
+  },
+  {
+   "medida": "PS1463",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/162187",
+   "cat": "Individuos y familias",
+   "razon": "Reconoce la Lengua de Señas Puertorriqueña"
+  },
+  {
+   "medida": "PS0589",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155521",
+   "cat": "Individuos y familias",
+   "razon": "Exámenes oculares periódicos para niños y adolescentes"
+  },
+  {
+   "medida": "PS0618",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155706",
+   "cat": "Individuos y familias",
+   "razon": "Reconoce la Lengua de Señas Puertorriqueña"
+  }
+ ],
+ "donativos": {
+  "comite": "Comité Angel Toledo-López",
+  "n19": 93,
+  "m19": 165318.34,
+  "n23": 93,
+  "m23": 165318.34,
+  "n25": 14,
+  "m25": 27360.52,
+  "nEnt": 6,
+  "mEnt": 11300,
+  "nota": "Solo donativos al comité de candidato con $1,000 o más, incluidas aportaciones y préstamos del propio candidato; no incluye patronos de donantes. Sin relación de causa.",
+  "fuente": "OCE, Consulta de donantes (serviciosenlinea.oce.pr.gov/PublishedDonor/Search), pestaña 2019 en adelante, donativos de $1,000 o más",
+  "corte": "2026-12-16",
+  "entidades": [
+   {
+    "entidad": "WALPAC - Walmart Inc",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1000,
+    "fecha": "18/oct/2024"
+   },
+   {
+    "entidad": "Comite Pedro Pierluisi Inc.",
+    "tipo": "Comité político",
+    "monto": 3100,
+    "fecha": "8/oct/2024"
+   },
+   {
+    "entidad": "WALPAC - Walmart Inc",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1000,
+    "fecha": "4/oct/2024"
+   },
+   {
+    "entidad": "Puerto Rico Adelante (CFS)",
+    "tipo": "Comité político",
+    "monto": 2100,
+    "fecha": "18/oct/2024"
+   },
+   {
+    "entidad": "Puerto Rico Adelante (CFS)",
+    "tipo": "Comité político",
+    "monto": 3100,
+    "fecha": "20/oct/2025"
+   },
+   {
+    "entidad": "WALPAC - Walmart Inc",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1000,
+    "fecha": "9/jul/2026"
+   }
+  ]
+ },
+ "apellidos": {
+  "mismo": 0,
+  "mismo_m": 0,
+  "dos": 0,
+  "dos_m": 0,
+  "uno": 6,
+  "uno_m": 8030.26,
+  "resto": 87,
+  "resto_m": 157288.08,
+  "lista": "completa",
+  "corte": "2026-12-18"
+ },
+ "negocios": [
+  {
+   "grupo": "Coincide",
+   "base": "Se juntaron porque el título de la medida trata la misma industria o el mismo lugar que el negocio o ingreso del político (se buscaron palabras de esa industria en los títulos de sus medidas en SUTRA). La medida no nombra su negocio.",
+   "politico": "Toledo López, Ángel",
+   "ids": [
+    "angel-toledo-lopez"
+   ],
+   "partido": "PNP",
+   "negocio": "Consultor en asuntos académicos de la Universidad Politécnica de PR: $26,400 en 2025",
+   "tipo": "práctica profesional",
+   "rol": "Consultor",
+   "fuente_tipo": "prensa (CPI / Metro)",
+   "fuentes": [
+    "https://periodismoinvestigativo.com/2026/05/senadores-ingresos-adicionales-puerto-rico/",
+    "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra/"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "PS0818 (16-oct-2025): exención del IVU con fines de becas y fortalecimiento institucional para universidades privadas sin fines de lucro — da beneficio al sector de universidades privadas sin fines de lucro. PS1621 (05-nov-2026, con Rodríguez Veve): Ley EMPATE, derecho de atletas postsecundarios a compensación por su nombre e imagen — neutral por título. Otras con \"universi\" (RCS0223, RS0626, Alianzas Universitarias) son de la UPR — neutral. https://sutra.oslpr.org/medidas?cuatrienio_id=2025&include_autor=true&autores=902&frase_titulo=universi",
+   "donativo": "no",
+   "abst": "Ninguna con razón de interés encontrada (prensa 2025-2026 y 2 actas leídas).",
+   "nota": "El título de PS0818 no nombra universidades específicas; la coincidencia es de sector.",
+   "corte": "2026-12-17"
+  },
+  {
+   "grupo": "Coincide",
+   "base": "Se juntaron porque el título de la medida trata la misma industria o el mismo lugar que el negocio o ingreso del político (se buscaron palabras de esa industria en los títulos de sus medidas en SUTRA). La medida no nombra su negocio.",
+   "politico": "Toledo López, Ángel",
+   "ids": [
+    "angel-toledo-lopez"
+   ],
+   "partido": "PNP",
+   "negocio": "Conferenciante en la Universidad Ana G. Méndez (UAGM): $4,050 en 2025",
+   "tipo": "práctica profesional",
+   "rol": "Conferenciante",
+   "fuente_tipo": "prensa (CPI / Metro)",
+   "fuentes": [
+    "https://periodismoinvestigativo.com/2026/05/senadores-ingresos-adicionales-puerto-rico/",
+    "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra/"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "Mismas medidas que la fila anterior (PS0818 sobre universidades privadas sin fines de lucro — da beneficio al sector).",
+   "donativo": "no",
+   "abst": "Ninguna con razón de interés encontrada (prensa 2025-2026 y 2 actas leídas).",
+   "nota": null,
+   "corte": "2026-12-17"
+  },
+  {
+   "grupo": "No coincide",
+   "base": "Se buscaron en SUTRA palabras de la industria del negocio en los títulos de sus medidas como autor; no salió ninguna que la toque, o las que salieron son de otro sector o neutrales por título.",
+   "politico": "Toledo López, Ángel",
+   "ids": [
+    "angel-toledo-lopez"
+   ],
+   "partido": "PNP",
+   "negocio": "Alquiler de propiedades inmuebles: $23,868 en 2025",
+   "tipo": "inversión (alquiler de inmuebles)",
+   "rol": "Arrendador",
+   "fuente_tipo": "prensa (CPI / Metro, sobre su declaración jurada al Senado)",
+   "fuentes": [
+    "https://periodismoinvestigativo.com/2026/05/senadores-ingresos-adicionales-puerto-rico/",
+    "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra/"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "Ninguna encontrada sobre alquiler de inmuebles privados (palabras: alquiler 0, bienes raíces 0). Con \"arrendamiento\": medida radicada 08-ene-2025 que enmienda el art. 8 de la Ley de Tierras (Ley 26-1941) para que personas con propuestas viables puedan arrendar terrenos sin mínimo de cuerdas — da beneficio a arrendatarios de terrenos públicos (otro sector: terrenos agrícolas del Estado). https://sutra.oslpr.org/medidas?cuatrienio_id=2025&include_autor=true&autores=902&frase_titulo=arrendamiento",
+   "donativo": "no (no aparece en donantes de entidades de la OCE)",
+   "abst": "Ninguna con razón de interés encontrada (prensa 2025-2026 y 2 actas leídas).",
+   "nota": "Total de ingresos extra reportados: $54,318.",
+   "corte": "2026-12-17"
+  }
+ ],
+ "cruces": [
+  {
+   "grupo": "Coincide",
+   "base": "Se juntaron porque la organización donante aparece como cliente de una firma de cabildeo en el Registro de Cabilderos de Justicia. El registro no dice sobre qué asunto se cabildeó ni ante quién.",
+   "politico": "Varios senadores (Rivera Schatz, Ríos Santiago, Dalmau Santiago, Toledo López)",
+   "ids": [
+    "thomas-rivera-schatz",
+    "carmelo-rios-santiago",
+    "jose-luis-dalmau-santiago",
+    "angel-toledo-lopez"
+   ],
+   "partido": "Varios",
+   "sector": "Farmacias y farmacéuticas; consultoría; bienes raíces",
+   "donante": null,
+   "tipo": "Cabildero inscrito",
+   "detalle": "Walmart PR y Viatris (LGA Strategies); Walgreen Co. y Deloitte Consulting (World Professionals Group); Walgreens inscrito como cabildero propio; PR Association of Realtors (Feliciano Legal)",
+   "fecha": "2025-2026",
+   "coinciden": "Sí, son donantes con cabildero inscrito",
+   "titulo": "El registro no muestra el tema del cabildeo",
+   "fuente": "Registro de Cabilderos de Justicia (registrodecabilderos.pr.gov/Lobbyist/Details), copia del 22-nov-2026",
+   "nota": "Aplica a todos los senadores que recibieron donativos de esas entidades",
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "No coincide",
+   "base": "Se juntaron porque el donante es del sector “Farmacias y tiendas (Walmart)” y se buscó en SUTRA si el político radicó medidas con la palabra “farmac” en el título. No salió ninguna medida que toque ese sector.",
+   "politico": "Toledo López, Ángel",
+   "ids": [
+    "angel-toledo-lopez"
+   ],
+   "partido": "PNP",
+   "sector": "Farmacias y tiendas (Walmart)",
+   "donante": "3 donativos, $3,000 (18/oct/2024, 4/oct/2024, 9/jul/2026)",
+   "tipo": "Medida radicada como autor",
+   "detalle": "Ninguna medida con \"farmac\" en el título en 2025-2028",
+   "fecha": null,
+   "coinciden": "No",
+   "titulo": null,
+   "fuente": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&include_autor=true&autores=902&frase_titulo=farmac",
+   "nota": null,
+   "corte": "2026-12-16"
+  }
+ ],
+ "vinculos": [
+  {
+   "caso": "C11",
+   "id": "angel-toledo-lopez",
+   "nombre": "Ángel Toledo López",
+   "n": 1,
+   "total": 1000,
+   "parcial": false,
+   "acto": "Sin acto documentado sobre el caso en lo buscado",
+   "fuente_rol": "https://periodismoinvestigativo.com/2026/07/jj-investment-contratos-gobierno-pnp/",
+   "fuente_don": "OCE, Consulta de donantes (donativos de $1,000 o más, 2019 en adelante)",
+   "caso_nombre": "Controversia DDEC–OGPe–Fortaleza: procuración de publicidad con fondos federales, decretos contributivos y contratos de JJ Investment Group"
+  }
+ ],
+ "noticias": [
+  {
+   "id": "angel-toledo-lopez",
+   "p": "Ángel Toledo López",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2026-12-17",
+   "m": "Primera Hora",
+   "tm": "local",
+   "t": "Ya es ley medida que promueve acuerdos entre Educación y la UPR para evitar el rezago",
+   "h": "La gobernadora firmó la Ley 252-2026 (P. del S. 196), de su autoría con siete coautores, para que estudiantes y profesores de Educación de la UPR den tutorías y mentorías contra el rezago académico en escuelas públicas, con prioridad a la UPR.",
+   "pq": "Ley firmada que salió de su medida; la nota describe un efecto en beneficio de estudiantes de escuelas públicas.",
+   "l": "Artículo leído",
+   "u": "https://www.primerahora.com/noticias/gobierno-politica/notas/ya-es-ley-medida-que-promueve-acuerdos-entre-educacion-y-la-upr-para-evitar-el-rezago/",
+   "q": "Q5"
+  },
+  {
+   "id": "angel-toledo-lopez",
+   "p": "Ángel Toledo López",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-07-01",
+   "m": "Wapa",
+   "tm": "local",
+   "t": "Senador Ángel Toledo asegura estar listo para presidir Comisión de lo Jurídico",
+   "h": "Se declaró listo para presidir la Comisión de lo Jurídico del Senado tras el cambio en esa presidencia.",
+   "pq": "Asunto interno del Senado; declaración.",
+   "l": "Artículo leído",
+   "u": "https://wapa.tv/noticias/politica/senador-ngel-toledo-asegura-estar-listo-para-presidir-comisi-n-de-lo-jur-dico/article_fec7160d-8d73-4cdf-9c92-cd2611ad0e67.html",
+   "q": "Q1"
+  },
+  {
+   "id": "angel-toledo-lopez",
+   "p": "Ángel Toledo López",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-01-22",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Crecen las dudas en el Senado sobre el proyecto de la reforma contributiva",
+   "h": "Dudas de senadores sobre el proyecto de reforma contributiva.",
+   "pq": "Debate legislativo sin resultado; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://noticel.com/noticias/legislatura/20260122/crecen-las-dudas-en-el-senado-sobre-el-proyecto-de-la-reforma-contributiva/",
+   "q": "Q1"
+  },
+  {
+   "id": "angel-toledo-lopez",
+   "p": "Ángel Toledo López",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-05-12",
+   "m": "Primera Hora",
+   "tm": "local",
+   "t": "Radican medida para establecer la mayoría de edad en los 18 años",
+   "h": "Radicó el Proyecto del Senado 1245 para bajar la mayoría de edad de 21 a 18 años.",
+   "pq": "Proyecto radicado sin resultado.",
+   "l": "Artículo leído",
+   "u": "https://www.primerahora.com/noticias/puerto-rico/notas/radican-medida-para-establecer-la-mayoria-de-edad-en-los-18-anos/",
+   "q": "Q1"
+  },
+  {
+   "id": "angel-toledo-lopez",
+   "p": "Ángel Toledo López",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-05-18",
+   "m": "Metro (en alianza con el CPI)",
+   "tm": "local",
+   "t": "Senadores que cuadran su caja con negocios extra",
+   "h": "Según el reportaje, declaró $54,318 en ingresos fuera de la Legislatura en 2025 (renta de propiedades, consultoría académica en la Universidad Politécnica y conferencias en la UAGM), el monto más alto de los siete senadores con ingresos adicionales.",
+   "pq": "Datos públicos de ingresos; la nota no señala irregularidad.",
+   "l": "Artículo leído",
+   "u": "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra",
+   "q": "Q1"
+  },
+  {
+   "id": "angel-toledo-lopez",
+   "p": "Ángel Toledo López",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-08-23",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "«Ya estamos hartos»: comunidad sorda denuncia veto a ley de Lengua de Señas Puertorriqueña",
+   "h": "La gobernadora dio un veto de bolsillo (2-ago-2026) al P. del S. 898, de su autoría, que reconocía la Lengua de Señas Puertorriqueña como lengua natural de la comunidad sorda; era el segundo intento tras el veto del P. del S. 618 en 2025. Lo aprobaron por unanimidad el Senado y 44 votos en la Cámara.",
+   "pq": "Veto de una medida suya; la nota no describe un perjuicio atribuido a él.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/noticias/20260823/ya-estamos-hartos-comunidad-sorda-denuncia-veto-a-ley-de-lengua-de-senas-puertorriquena/",
+   "q": "Q5"
+  },
+  {
+   "id": "angel-toledo-lopez",
+   "p": "Ángel Toledo López",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-11-19",
+   "m": "El Nuevo Día",
+   "tm": "local",
+   "t": "Gobernadora firma medida que permitirá pagar a plazos las deudas de agua y luz",
+   "h": "En la misma nota, la gobernadora firmó la Ley 232-2026 (P. del S. 899), de su autoría, que incorpora al Código de Rentas Internas la exención de las horas extras de los bomberos, que ya existía en la Ley del Departamento de Seguridad Pública. (La ley del titular es de un representante.)",
+   "pq": "Ley firmada de su autoría, pero la nota describe que recoge una exención que ya existía; no describe un efecto nuevo para residentes.",
+   "l": "Artículo leído",
+   "u": "https://www.elnuevodia.com/noticias/gobierno/notas/gobernadora-firma-medida-que-permitira-pagar-a-plazos-las-deudas-de-agua-y-luz/",
+   "q": "Q5"
+  },
+  {
+   "id": "angel-toledo-lopez",
+   "p": "Ángel Toledo López",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-12-02",
+   "m": "Wapa",
+   "tm": "local",
+   "t": "Senado cuestiona falta de acuerdos para restablecer el suplido de gas natural",
+   "h": "Como presidente de la Comisión de Gobierno, cuestionó en vista pública a la Autoridad de Alianzas Público-Privadas por la falta de acuerdos para restablecer el suministro de gas natural (contratos con New Fortress Energy).",
+   "pq": "Fiscalización en vista pública sin resultado reportado.",
+   "l": "Artículo leído",
+   "u": "https://wapa.tv/noticias/locales/senado-cuestiona-falta-de-acuerdos-para-restablecer-el-suplido-de-gas-natural/article_055baf40-cd4c-41f5-9871-e51261b9c413.html",
+   "q": "Q1"
+  },
+  {
+   "id": "angel-toledo-lopez",
+   "p": "Ángel Toledo López",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": null,
+   "m": "Wapa",
+   "tm": "local",
+   "t": "Senador sugiere a JGo analizar opinion de las encuestas dentro del propio PNP",
+   "h": "Un senador sugirió a la gobernadora analizar encuestas dentro del PNP (la búsqueda lo asocia a Ángel Toledo; no se pudo confirmar al no abrir).",
+   "pq": "Asunto de partido; clasificado por titular.",
+   "l": "No abrió; clasificada por el titular",
+   "u": "https://wapa.tv/senador-sugiere-a-jgo-analizar-opinion-de-las-encuestas-dentro-del-propio-pnp/article_4889d16a-463b-41ef-bcfd-487879ab4239.html",
+   "q": "Q1"
+  }
+ ],
+ "rn": {
+  "g": 9,
+  "neg": 0,
+  "negof": 0,
+  "pos": 1,
+  "inf": 8,
+  "loc": 9,
+  "intl": 0
+ },
+ "candidato": null,
+ "sutra_id": "902"
+}

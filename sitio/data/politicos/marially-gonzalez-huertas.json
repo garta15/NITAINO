@@ -1,0 +1,336 @@
+{
+ "id": "marially-gonzalez-huertas",
+ "nombre": "Marially González Huertas",
+ "partido": "PPD",
+ "cargo": "Senadora",
+ "grupo": "senado",
+ "escano": "Distrito V (Ponce)",
+ "orden": "González Huertas, Marially",
+ "medidor": {
+  "autor": 70,
+  "ps": 28,
+  "otras": 42,
+  "coautor": 16,
+  "aprob": 8,
+  "leyes": 1,
+  "dias": 155,
+  "presente": 146,
+  "ausente": 9,
+  "asist": 94.2,
+  "pct_aprob": 11.4,
+  "pctl": {
+   "asist": 38.9,
+   "ps": 31.5,
+   "aprob": 11.1,
+   "leyes": 16.7
+  },
+  "punt": 24.6,
+  "rcs": 21,
+  "rs": 18,
+  "informe": 11,
+  "f": {
+   "autor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=913&include_autor=true",
+   "coautor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=913&include_co_autor=true",
+   "ps": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=913&include_autor=true&tipo_medida=5",
+   "aprob": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=913&include_autor=true&evento=163",
+   "leyes": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=913&include_autor=true&evento=210",
+   "asist": "http://senado.pr.gov/document_vault/asistencia_senadores/",
+   "rcs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=913&include_autor=true&tipo_medida=8",
+   "rs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=913&include_autor=true&tipo_medida=11"
+  },
+  "f_asist_txt": "senado.pr.gov, 4 PDF de asistencia de las sesiones ordinarias",
+  "corte": "2026-12-15"
+ },
+ "asistencia": [
+  {
+   "sesion": "1ra Ordinaria",
+   "desde": "2025-01-13",
+   "hasta": "2025-06-30",
+   "dias": 48,
+   "presente": 45,
+   "ausente": 3,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Primera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "2da Ordinaria",
+   "desde": "2025-08-18",
+   "hasta": "2025-11-18",
+   "dias": 27,
+   "presente": 27,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Segunda-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "3ra Ordinaria",
+   "desde": "2026-01-12",
+   "hasta": "2026-06-30",
+   "dias": 52,
+   "presente": 46,
+   "ausente": 6,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Tercera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "4ta Ordinaria",
+   "desde": "2026-08-17",
+   "hasta": "2026-11-17",
+   "dias": 28,
+   "presente": 28,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Cuarta-Sesin-Ordinaria.pdf"
+  }
+ ],
+ "beneficiarios": {
+  "leyes": 1,
+  "cats": {
+   "Individuos y familias": 1,
+   "Pequeños negocios": 0,
+   "Grandes empresas o inversionistas": 0,
+   "Gobierno y administración": 0,
+   "Mixto o no claro": 0
+  },
+  "fuente": "SUTRA, títulos de leyes PS 2025-2028; clasificación de prueba",
+  "corte": "2026-12-16"
+ },
+ "leyes": [
+  {
+   "medida": "PS0139",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152673",
+   "cat": "Individuos y familias",
+   "razon": "Hace delito poseer partes de armas de fuego (seguridad pública)"
+  }
+ ],
+ "donativos": {
+  "comite": "Amigos Marially González Huertas",
+  "n19": 29,
+  "m19": 46405,
+  "n23": 19,
+  "m23": 35300,
+  "n25": 1,
+  "m25": 1000,
+  "nEnt": 1,
+  "mEnt": 1000,
+  "nota": "Solo donativos al comité de candidato con $1,000 o más, incluidas aportaciones y préstamos del propio candidato; no incluye patronos de donantes. Sin relación de causa.",
+  "fuente": "OCE, Consulta de donantes (serviciosenlinea.oce.pr.gov/PublishedDonor/Search), pestaña 2019 en adelante, donativos de $1,000 o más",
+  "corte": "2026-12-16",
+  "entidades": [
+   {
+    "entidad": "Rico Banana Inc",
+    "tipo": "Negocio u organización",
+    "monto": 1000,
+    "fecha": "18/may/2024"
+   }
+  ]
+ },
+ "apellidos": {
+  "mismo": 2,
+  "mismo_m": 2605,
+  "dos": 4,
+  "dos_m": 8200,
+  "uno": 9,
+  "uno_m": 13600,
+  "resto": 14,
+  "resto_m": 22000,
+  "lista": "completa",
+  "corte": "2026-12-18"
+ },
+ "negocios": [
+  {
+   "grupo": "Sin hallazgo",
+   "base": "No se halló negocio ni ingreso propio en las fuentes revisadas, así que no hay nada que cruzar.",
+   "politico": "González Huertas, Marially",
+   "ids": [
+    "marially-gonzalez-huertas"
+   ],
+   "partido": "PPD",
+   "negocio": "Ninguno encontrado",
+   "tipo": "sin hallazgo",
+   "rol": null,
+   "fuente_tipo": "prensa (CPI / Metro); OEG; Registro de Corporaciones (bloqueado)",
+   "fuentes": [
+    "https://periodismoinvestigativo.com/2026/05/senadores-ingresos-adicionales-puerto-rico/",
+    "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra/"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "No aplica",
+   "donativo": "No aplica",
+   "abst": "Acta del 10-nov-2025: pidió abstenerse en P. de la C. 575 (el acta no da razón; lectura automática, cotejar). Ninguna abstención por interés encontrada en prensa.",
+   "nota": "CPI (19-may-2026) dice que 7 de 28 senadores reportaron ingresos extra en 2025; este(a) senador(a) no está entre los 7.",
+   "corte": "2026-12-17"
+  }
+ ],
+ "cruces": [
+  {
+   "grupo": "Coincide en parte",
+   "base": "Se juntaron porque el donante es del sector “Agricultura” y se buscó en SUTRA si el político radicó medidas con la palabra “agrícol” en el título. El título toca ese sector, pero no nombra al donante.",
+   "politico": "González Huertas, Marially",
+   "ids": [
+    "marially-gonzalez-huertas"
+   ],
+   "partido": "PPD",
+   "sector": "Agricultura",
+   "donante": "1 donativos, $1,000 (18/may/2024)",
+   "tipo": "Medida radicada como coautora",
+   "detalle": "Crea una ley para que el gobierno y los municipios compren la mayor cantidad posible de productos agrícolas locales (número no visible en la búsqueda)",
+   "fecha": "2025-01-16",
+   "coinciden": "Parcial: beneficia a todo el sector agrícola local",
+   "titulo": "Beneficia a agricultores locales en general",
+   "fuente": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&include_autor=true&autores=913&frase_titulo=agr%C3%ADcol",
+   "nota": null,
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "No coincide",
+   "base": "Se juntaron porque el nombre de la organización donante es el mismo que el del contratista en el Registro de Contratos de la Contralora, en contratos otorgados desde el 2 de enero de 2025. No hay contratos con quien recibió el donativo en ese periodo.",
+   "politico": "González Huertas, Marially",
+   "ids": [
+    "marially-gonzalez-huertas"
+   ],
+   "partido": "PPD",
+   "sector": "Agricultura",
+   "donante": "1 donativos, $1,000 (18/may/2024)",
+   "tipo": "Contrato con el gobierno",
+   "detalle": "Rico Banana: contrato 2026-000139 con ADEA, $22,200 (fondos estatales)",
+   "fecha": "2025-10-08",
+   "coinciden": "No con el Senado",
+   "titulo": null,
+   "fuente": "Registro de Contratos de la Contralora (consultacontratos.ocpr.gov.pr), consultado 16-dic-2026",
+   "nota": "Contrato con el Ejecutivo",
+   "corte": "2026-12-16"
+  }
+ ],
+ "vinculos": [],
+ "noticias": [
+  {
+   "id": "marially-gonzalez-huertas",
+   "p": "Marially González Huertas",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2026-06-25",
+   "m": "Metro",
+   "tm": "local",
+   "t": "Gobernadora firma leyes sobre partes de armas, atletas y patrimonio de Cidra",
+   "h": "La gobernadora firmó la Ley 123-2026 (P. del S. 139, de González Huertas) que define las partes de un arma de fuego y tipifica como delito poseerlas o transportarlas sin licencia.",
+   "pq": "Ley firmada de su autoría o coautoría con efecto descrito. Regla unificada para los 32: toda ley firmada cuenta como Positiva salvo que sea conmemorativa, un ajuste interno, que la nota no describa su efecto o que la nota recoja cuestionamientos sobre su efecto.",
+   "l": "Artículo leído",
+   "u": "https://www.metro.pr/noticias/2026/06/25/gobernadora-firma-leyes-sobre-partes-de-armas-atletas-y-patrimonio-de-cidra/",
+   "q": "Q5"
+  },
+  {
+   "id": "marially-gonzalez-huertas",
+   "p": "Marially González Huertas",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2025-01-06",
+   "m": "El Nuevo Día",
+   "tm": "local",
+   "t": "Marially González revive proyecto que otorgaría descuentos para los infractores de la Ley de Tránsito que paguen las multas rápido",
+   "h": "Volvió a radicar un proyecto para dar descuentos de hasta 50% en multas de tránsito pagadas en 30 a 60 días; la Cámara lo había rechazado en la sesión anterior.",
+   "pq": "Radicación de un proyecto sin resultado reportado.",
+   "l": "Artículo leído",
+   "u": "https://www.elnuevodia.com/noticias/legislatura/notas/marially-gonzalez-revive-proyecto-que-otorgaria-descuentos-para-los-infractores-de-la-ley-de-transito-que-paguen-las-multas-rapido/",
+   "q": "Q1"
+  },
+  {
+   "id": "marially-gonzalez-huertas",
+   "p": "Marially González Huertas",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-01-22",
+   "m": "Univision",
+   "tm": "internacional",
+   "t": "Senadores de Puerto Rico cuestionan investigación archivada sobre construcción ilegal en zona protegida",
+   "h": "En la vista de confirmación del designado secretario del DRNA, la senadora cuestionó la orden que archivó la investigación de construcciones ilegales en La Parguera y dijo que sus declaraciones eran contradictorias.",
+   "pq": "Cuestionamientos en vista pública; la noticia no reporta resultado.",
+   "l": "Artículo leído",
+   "u": "https://www.univision.com/local/puerto-rico-wlii/senadores-de-puerto-rico-cuestionan-investigacion-archivada-sobre-construccion-ilegal-en-zona-protegida",
+   "q": "Q4"
+  },
+  {
+   "id": "marially-gonzalez-huertas",
+   "p": "Marially González Huertas",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-01-29",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Rechazan medida que pretende transferir funciones del Instituto de Cultura",
+   "h": "Oposición a una medida para transferir funciones del Instituto de Cultura Puertorriqueña.",
+   "pq": "Postura sobre una medida, sin resultado; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://noticel.com/en/ultima-hora/20250129/rechazan-medida-que-pretende-transferir-funciones-del-instituto-de-cultura/",
+   "q": "Q2"
+  },
+  {
+   "id": "marially-gonzalez-huertas",
+   "p": "Marially González Huertas",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-02-28",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Delegación del PPD en el Senado presenta su agenda legislativa tras 50 días de labor",
+   "h": "La delegación del PPD presentó su agenda legislativa.",
+   "pq": "Anuncio de agenda sin resultado; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.noticel.com/politica/20250228/delegacion-del-ppd-en-el-senado-presenta-su-agenda-legislativa-tras-50-dias-de-labor/",
+   "q": "Q2"
+  },
+  {
+   "id": "marially-gonzalez-huertas",
+   "p": "Marially González Huertas",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-03-25",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "PPD en el Senado impulsa proyecto para establecer “escuelas públicas de inclusión”",
+   "h": "La delegación del PPD promueve un proyecto para crear escuelas públicas de inclusión.",
+   "pq": "Proyecto sin resultado reportado; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.noticel.com/video/20250325/ppd-en-el-senado-impulsa-proyecto-para-establecer-escuelas-publicas-de-inclusion/",
+   "q": "Q2"
+  },
+  {
+   "id": "marially-gonzalez-huertas",
+   "p": "Marially González Huertas",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-08-25",
+   "m": "Metro",
+   "tm": "local",
+   "t": "PPD denuncia que LUMA solo ha despejado 74 de 16 mil millas en plena temporada pico de huracanes",
+   "h": "Senadores del PPD denunciaron el poco desganche de líneas eléctricas por LUMA en temporada de huracanes.",
+   "pq": "Denuncia pública sin resultado; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.metro.pr/noticias/2025/08/25/ppd-denuncia-que-luma-solo-ha-despejado-74-de-16-mil-millas-en-plena-temporada-pico-de-huracanes",
+   "q": "Q2"
+  },
+  {
+   "id": "marially-gonzalez-huertas",
+   "p": "Marially González Huertas",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-11-18",
+   "m": "Metro",
+   "tm": "local",
+   "t": "PPD en el Senado acusa a la gobernadora de no cumplir sus promesas",
+   "h": "La delegación del PPD en el Senado criticó el cumplimiento de promesas de la gobernadora.",
+   "pq": "Declaraciones de partido; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.metro.pr/noticias/2025/11/18/ppd-en-el-senado-acusa-a-la-gobernadora-de-no-cumplir-sus-promesas/",
+   "q": "Q1"
+  }
+ ],
+ "rn": {
+  "g": 8,
+  "neg": 0,
+  "negof": 0,
+  "pos": 1,
+  "inf": 7,
+  "loc": 7,
+  "intl": 1
+ },
+ "candidato": null,
+ "sutra_id": "913"
+}

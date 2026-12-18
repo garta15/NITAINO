@@ -1,0 +1,297 @@
+{
+ "id": "maria-de-lourdes-santiago-negron",
+ "nombre": "María de Lourdes Santiago Negrón",
+ "partido": "PIP",
+ "cargo": "Senadora",
+ "grupo": "senado",
+ "escano": "Acumulación",
+ "orden": "Santiago Negrón, María de L.",
+ "medidor": {
+  "autor": 167,
+  "ps": 88,
+  "otras": 79,
+  "coautor": 6,
+  "aprob": 9,
+  "leyes": 1,
+  "dias": 155,
+  "presente": 141,
+  "ausente": 14,
+  "asist": 91,
+  "pct_aprob": 5.4,
+  "pctl": {
+   "asist": 9.3,
+   "ps": 88.9,
+   "aprob": 22.2,
+   "leyes": 16.7
+  },
+  "punt": 34.3,
+  "rcs": 16,
+  "rs": 55,
+  "informe": 12,
+  "f": {
+   "autor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=895&include_autor=true",
+   "coautor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=895&include_co_autor=true",
+   "ps": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=895&include_autor=true&tipo_medida=5",
+   "aprob": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=895&include_autor=true&evento=163",
+   "leyes": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=895&include_autor=true&evento=210",
+   "asist": "http://senado.pr.gov/document_vault/asistencia_senadores/",
+   "rcs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=895&include_autor=true&tipo_medida=8",
+   "rs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=895&include_autor=true&tipo_medida=11"
+  },
+  "f_asist_txt": "senado.pr.gov, 4 PDF de asistencia de las sesiones ordinarias",
+  "corte": "2026-12-15"
+ },
+ "asistencia": [
+  {
+   "sesion": "1ra Ordinaria",
+   "desde": "2025-01-13",
+   "hasta": "2025-06-30",
+   "dias": 48,
+   "presente": 45,
+   "ausente": 3,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Primera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "2da Ordinaria",
+   "desde": "2025-08-18",
+   "hasta": "2025-11-18",
+   "dias": 27,
+   "presente": 21,
+   "ausente": 6,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Segunda-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "3ra Ordinaria",
+   "desde": "2026-01-12",
+   "hasta": "2026-06-30",
+   "dias": 52,
+   "presente": 50,
+   "ausente": 2,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Tercera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "4ta Ordinaria",
+   "desde": "2026-08-17",
+   "hasta": "2026-11-17",
+   "dias": 28,
+   "presente": 25,
+   "ausente": 3,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Cuarta-Sesin-Ordinaria.pdf"
+  }
+ ],
+ "beneficiarios": {
+  "leyes": 1,
+  "cats": {
+   "Individuos y familias": 1,
+   "Pequeños negocios": 0,
+   "Grandes empresas o inversionistas": 0,
+   "Gobierno y administración": 0,
+   "Mixto o no claro": 0
+  },
+  "fuente": "SUTRA, títulos de leyes PS 2025-2028; clasificación de prueba",
+  "corte": "2026-12-16"
+ },
+ "leyes": [
+  {
+   "medida": "PS0425",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154306",
+   "cat": "Individuos y familias",
+   "razon": "Atención, acomodos y no discrimen para estudiantes con epilepsia"
+  },
+  {
+   "medida": "PS0617",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155704",
+   "cat": "Individuos y familias",
+   "razon": "Amplía la ley de depresión posparto a otros trastornos perinatales"
+  }
+ ],
+ "donativos": {
+  "comite": "María de Lourdes Santiago Negrón",
+  "n19": 36,
+  "m19": 77250,
+  "n23": 20,
+  "m23": 52300,
+  "n25": 0,
+  "m25": 0,
+  "nEnt": 0,
+  "mEnt": 0,
+  "nota": "Solo donativos al comité de candidato con $1,000 o más, incluidas aportaciones y préstamos del propio candidato; no incluye patronos de donantes. Sin relación de causa.",
+  "fuente": "OCE, Consulta de donantes (serviciosenlinea.oce.pr.gov/PublishedDonor/Search), pestaña 2019 en adelante, donativos de $1,000 o más",
+  "corte": "2026-12-16",
+  "entidades": []
+ },
+ "apellidos": {
+  "mismo": 0,
+  "mismo_m": 0,
+  "dos": 0,
+  "dos_m": 0,
+  "uno": 0,
+  "uno_m": 0,
+  "resto": 36,
+  "resto_m": 77250,
+  "lista": "completa",
+  "corte": "2026-12-18"
+ },
+ "negocios": [
+  {
+   "grupo": "Sin hallazgo",
+   "base": "No se halló negocio ni ingreso propio en las fuentes revisadas, así que no hay nada que cruzar.",
+   "politico": "Santiago Negrón, María de L.",
+   "ids": [
+    "maria-de-lourdes-santiago-negron"
+   ],
+   "partido": "PIP",
+   "negocio": "Ninguno encontrado",
+   "tipo": "sin hallazgo",
+   "rol": null,
+   "fuente_tipo": "prensa (CPI / Metro); OEG; Registro de Corporaciones (bloqueado)",
+   "fuentes": [
+    "https://periodismoinvestigativo.com/2026/05/senadores-ingresos-adicionales-puerto-rico/",
+    "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra/"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "No aplica",
+   "donativo": "No aplica",
+   "abst": "Ninguna con razón de interés encontrada (prensa 2025-2026 y 2 actas leídas).",
+   "nota": "CPI (19-may-2026) dice que 7 de 28 senadores reportaron ingresos extra en 2025; este(a) senador(a) no está entre los 7.",
+   "corte": "2026-12-17"
+  }
+ ],
+ "cruces": [],
+ "vinculos": [],
+ "noticias": [
+  {
+   "id": "maria-de-lourdes-santiago-negron",
+   "p": "María de Lourdes Santiago Negrón",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-01-16",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "María de Lourdes Santiago considera “muy prematuro” saber si se mantiene La Alianza en el 2028",
+   "h": "La senadora dijo que es prematuro saber si La Alianza (PIP-MVC) se mantendrá en 2028.",
+   "pq": "Asunto electoral y de partido; se clasifica por el titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.noticel.com/politica/top-stories/20250116/maria-de-lourdes-santiago-considera-muy-prematuro-saber-si-se-mantiene-la-alianza-en-el-2028/",
+   "q": "Q2"
+  },
+  {
+   "id": "maria-de-lourdes-santiago-negron",
+   "p": "María de Lourdes Santiago Negrón",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-05-30",
+   "m": "Univision",
+   "tm": "internacional",
+   "t": "Gobernadora de Puerto Rico promete fin del contrato con LUMA: esto es lo que sabemos",
+   "h": "Nota sobre el mensaje de presupuesto de la gobernadora; la senadora aparece criticando que el presupuesto no atiende las necesidades del país.",
+   "pq": "Mención con declaración; sin acto ni resultado de la senadora.",
+   "l": "Artículo leído",
+   "u": "https://www.univision.com/local/puerto-rico-wste/gobernadora-de-puerto-rico-promete-fin-del-contrato-con-luma-esto-es-lo-que-sabemos",
+   "q": "Q4"
+  },
+  {
+   "id": "maria-de-lourdes-santiago-negron",
+   "p": "María de Lourdes Santiago Negrón",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-03-26",
+   "m": "NotiUno",
+   "tm": "local",
+   "t": "Senadora denuncia “asedio” en la UPR y critica a Jordán",
+   "h": "La senadora denunció lo que llamó un asedio contra la UPR y criticó a la presidenta de la UPR, Zayira Jordán.",
+   "pq": "Declaración; sin acto ni resultado reportado.",
+   "l": "Artículo leído",
+   "u": "https://www.notiuno.com/noticias/gobierno-y-politica/senadora-denuncia-asedio-a-la-upr-y-arremete-contra-zayira-jord-n/article_92e4ebf4-ff06-4b2a-af92-b6b70da06aaa.html",
+   "q": "Q1"
+  },
+  {
+   "id": "maria-de-lourdes-santiago-negron",
+   "p": "María de Lourdes Santiago Negrón",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-10-22",
+   "m": "Metro Puerto Rico",
+   "tm": "local",
+   "t": "PIP considera postular más candidatos por acumulación",
+   "h": "El PIP evalúa postular más candidatos por acumulación.",
+   "pq": "Asunto de partido; se clasifica por el titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.metro.pr/noticias/2026/10/22/pip-considera-postular-mas-candidatos-por-acumulacion/",
+   "q": "Q1"
+  },
+  {
+   "id": "maria-de-lourdes-santiago-negron",
+   "p": "María de Lourdes Santiago Negrón",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-11-18",
+   "m": "El Nuevo Día",
+   "tm": "local",
+   "t": "María de Lourdes Santiago cuestiona la reforma de permisos y advierte sobre sus efectos en las comunidades y el ambiente",
+   "h": "La senadora cuestionó la reforma de permisos pendiente al cierre de la sesión y advirtió que podría debilitar protecciones ambientales.",
+   "pq": "Declaración sobre una medida pendiente; sin resultado reportado.",
+   "l": "Artículo leído",
+   "u": "https://www.elnuevodia.com/noticias/legislatura/notas/maria-de-lourdes-santiago-cuestiona-la-reforma-de-permisos-y-advierte-sobre-sus-efectos-en-las-comunidades-y-el-ambiente/",
+   "q": "Q1"
+  },
+  {
+   "id": "maria-de-lourdes-santiago-negron",
+   "p": "María de Lourdes Santiago Negrón",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-11-18",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "María de Lourdes Santiago critica informe del Senado sobre NOLA Foundation y ADSEF",
+   "h": "La senadora criticó un informe del Senado sobre NOLA Foundation y ADSEF.",
+   "pq": "El titular es una declaración; se clasifica por el titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://noticel.com/en/ultima-hora/20261118/maria-de-lourdes-santiago-critica-informe-del-senado-sobre-nola-foundation/",
+   "q": "Q1"
+  },
+  {
+   "id": "maria-de-lourdes-santiago-negron",
+   "p": "María de Lourdes Santiago Negrón",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-12-01",
+   "m": "Wapa.tv",
+   "tm": "local",
+   "t": "PIP alega que informe del Senado sobre Suzanne Roig “tiene muchas deficiencias”",
+   "h": "La senadora votó en contra del informe del Senado sobre la exsecretaria de la Familia Suzanne Roig y dijo que el informe no detalla posibles violaciones de ley.",
+   "pq": "Voto y declaración sobre un informe; no hay resultado concreto para el pueblo ni proceso contra ella.",
+   "l": "Artículo leído",
+   "u": "https://wapa.tv/programas/losdatos/pip-alega-que-informe-del-senado-sobre-suzanne-roig-tiene-muchas-deficiencias/article_aea4d0d1-5c9b-4541-8c58-bac040e2ba1e.html",
+   "q": "Q1"
+  },
+  {
+   "id": "maria-de-lourdes-santiago-negron",
+   "p": "María de Lourdes Santiago Negrón",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-12-09",
+   "m": "Metro",
+   "tm": "local",
+   "t": "Radican proyecto de ley para limitar los destaques en el Gobierno",
+   "h": "Con el representante Denis Márquez radicó el P. de la C. 1609 para limitar los destaques de empleados públicos a un año en la Rama Ejecutiva y prohibir los de fiscales, empleados de corporaciones públicas y entre ramas de gobierno.",
+   "pq": "Medida radicada sin resultado reportado.",
+   "l": "Artículo leído",
+   "u": "https://www.metro.pr/noticias/2026/12/09/radican-proyecto-de-ley-para-limitar-los-destaques-en-el-gobierno",
+   "q": "Q5"
+  }
+ ],
+ "rn": {
+  "g": 8,
+  "neg": 0,
+  "negof": 0,
+  "pos": 0,
+  "inf": 8,
+  "loc": 7,
+  "intl": 1
+ },
+ "candidato": null,
+ "sutra_id": "895"
+}

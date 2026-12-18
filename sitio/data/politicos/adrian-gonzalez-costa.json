@@ -1,0 +1,297 @@
+{
+ "id": "adrian-gonzalez-costa",
+ "nombre": "Adrián González Costa",
+ "partido": "PIP",
+ "cargo": "Senador",
+ "grupo": "senado",
+ "escano": "Acumulación",
+ "orden": "González Costa, Adrián",
+ "medidor": {
+  "autor": 167,
+  "ps": 87,
+  "otras": 80,
+  "coautor": 6,
+  "aprob": 8,
+  "leyes": 1,
+  "dias": 155,
+  "presente": 149,
+  "ausente": 6,
+  "asist": 96.1,
+  "pct_aprob": 4.8,
+  "pctl": {
+   "asist": 63,
+   "ps": 85.2,
+   "aprob": 11.1,
+   "leyes": 16.7
+  },
+  "punt": 44,
+  "rcs": 16,
+  "rs": 55,
+  "informe": 11,
+  "f": {
+   "autor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=978&include_autor=true",
+   "coautor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=978&include_co_autor=true",
+   "ps": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=978&include_autor=true&tipo_medida=5",
+   "aprob": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=978&include_autor=true&evento=163",
+   "leyes": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=978&include_autor=true&evento=210",
+   "asist": "http://senado.pr.gov/document_vault/asistencia_senadores/",
+   "rcs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=978&include_autor=true&tipo_medida=8",
+   "rs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=978&include_autor=true&tipo_medida=11"
+  },
+  "f_asist_txt": "senado.pr.gov, 4 PDF de asistencia de las sesiones ordinarias",
+  "corte": "2026-12-15"
+ },
+ "asistencia": [
+  {
+   "sesion": "1ra Ordinaria",
+   "desde": "2025-01-13",
+   "hasta": "2025-06-30",
+   "dias": 48,
+   "presente": 47,
+   "ausente": 1,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Primera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "2da Ordinaria",
+   "desde": "2025-08-18",
+   "hasta": "2025-11-18",
+   "dias": 27,
+   "presente": 27,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Segunda-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "3ra Ordinaria",
+   "desde": "2026-01-12",
+   "hasta": "2026-06-30",
+   "dias": 52,
+   "presente": 48,
+   "ausente": 4,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Tercera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "4ta Ordinaria",
+   "desde": "2026-08-17",
+   "hasta": "2026-11-17",
+   "dias": 28,
+   "presente": 27,
+   "ausente": 1,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Cuarta-Sesin-Ordinaria.pdf"
+  }
+ ],
+ "beneficiarios": {
+  "leyes": 1,
+  "cats": {
+   "Individuos y familias": 1,
+   "Pequeños negocios": 0,
+   "Grandes empresas o inversionistas": 0,
+   "Gobierno y administración": 0,
+   "Mixto o no claro": 0
+  },
+  "fuente": "SUTRA, títulos de leyes PS 2025-2028; clasificación de prueba",
+  "corte": "2026-12-16"
+ },
+ "leyes": [
+  {
+   "medida": "PS0425",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154306",
+   "cat": "Individuos y familias",
+   "razon": "Atención, acomodos y no discrimen para estudiantes con epilepsia"
+  },
+  {
+   "medida": "PS0617",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155704",
+   "cat": "Individuos y familias",
+   "razon": "Amplía la ley de depresión posparto a otros trastornos perinatales"
+  }
+ ],
+ "donativos": {
+  "comite": "Adrian González Costa",
+  "n19": 10,
+  "m19": 24350,
+  "n23": 10,
+  "m23": 24350,
+  "n25": 1,
+  "m25": 1000,
+  "nEnt": 0,
+  "mEnt": 0,
+  "nota": "Solo donativos al comité de candidato con $1,000 o más, incluidas aportaciones y préstamos del propio candidato; no incluye patronos de donantes. Sin relación de causa.",
+  "fuente": "OCE, Consulta de donantes (serviciosenlinea.oce.pr.gov/PublishedDonor/Search), pestaña 2019 en adelante, donativos de $1,000 o más",
+  "corte": "2026-12-16",
+  "entidades": []
+ },
+ "apellidos": {
+  "mismo": 0,
+  "mismo_m": 0,
+  "dos": 0,
+  "dos_m": 0,
+  "uno": 0,
+  "uno_m": 0,
+  "resto": 10,
+  "resto_m": 24350,
+  "lista": "completa",
+  "corte": "2026-12-18"
+ },
+ "negocios": [
+  {
+   "grupo": "Sin hallazgo",
+   "base": "No se halló negocio ni ingreso propio en las fuentes revisadas, así que no hay nada que cruzar.",
+   "politico": "González Costa, Adrián",
+   "ids": [
+    "adrian-gonzalez-costa"
+   ],
+   "partido": "PIP",
+   "negocio": "Ninguno encontrado",
+   "tipo": "sin hallazgo",
+   "rol": null,
+   "fuente_tipo": "prensa (CPI / Metro); OEG; Registro de Corporaciones (bloqueado)",
+   "fuentes": [
+    "https://periodismoinvestigativo.com/2026/05/senadores-ingresos-adicionales-puerto-rico/",
+    "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra/"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "No aplica",
+   "donativo": "No aplica",
+   "abst": "Ninguna con razón de interés encontrada (prensa 2025-2026 y 2 actas leídas).",
+   "nota": "CPI (19-may-2026) dice que 7 de 28 senadores reportaron ingresos extra en 2025; este(a) senador(a) no está entre los 7.",
+   "corte": "2026-12-17"
+  }
+ ],
+ "cruces": [],
+ "vinculos": [],
+ "noticias": [
+  {
+   "id": "adrian-gonzalez-costa",
+   "p": "Adrián González Costa",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-01-07",
+   "m": "El Nuevo Día",
+   "tm": "local",
+   "t": "Adrián González Costa juramenta como senador por el PIP",
+   "h": "Juramentación como senador del PIP.",
+   "pq": "Cobertura rutinaria; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.elnuevodia.com/noticias/legislatura/notas/adrian-gonzalez-costa-juramenta-como-senador-por-el-pip/",
+   "q": "Q1"
+  },
+  {
+   "id": "adrian-gonzalez-costa",
+   "p": "Adrián González Costa",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-01-16",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Inicia sesión en el Senado con fuertes declaraciones en contra del designado del DRNA",
+   "h": "En la primera sesión, el senador pidió evaluar con cuidado al designado secretario del DRNA y criticó la orden administrativa 2025-001 sobre bienes de dominio público.",
+   "pq": "Declaraciones en sesión sin resultado reportado.",
+   "l": "Artículo leído",
+   "u": "https://www.elvocero.com/gobierno/inicia-sesi-n-en-el-senado-con-fuertes-declaraciones-en-contra-del-designado-del-drna/article_33a9a122-d426-11ef-b849-5f689cb4a859.html",
+   "q": "Q1"
+  },
+  {
+   "id": "adrian-gonzalez-costa",
+   "p": "Adrián González Costa",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-06-17",
+   "m": "El Nuevo Día",
+   "tm": "local",
+   "t": "“Nos sorprende muchísimo”: senador del PIP reacciona al arresto de su hermano en un operativo federal",
+   "h": "Un familiar del senador fue arrestado en un operativo federal; la noticia recoge la reacción del senador y no le imputa nada a él.",
+   "pq": "El proceso es contra otra persona, no contra el senador; solo hay declaraciones suyas. Clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.elnuevodia.com/noticias/seguridad/notas/nos-sorprende-muchisimo-senador-del-pip-reacciona-al-arresto-de-su-hermano-en-un-operativo-federal/",
+   "q": "Q1"
+  },
+  {
+   "id": "adrian-gonzalez-costa",
+   "p": "Adrián González Costa",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": null,
+   "m": "Wapa",
+   "tm": "local",
+   "t": "Adrián González: \"no hace falta\" transición de Suzanne Roig, debe irse",
+   "h": "El senador dijo que la secretaria de la Familia debía salir sin periodo de transición.",
+   "pq": "Declaración; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://wapa.tv/noticias/politica/adri-n-gonz-lez-no-hace-falta-transici-n-de-suzanne-roig-debe-irse/article_c34a2667-64d8-4847-a21d-3ca7cfea7203.html",
+   "q": "Q1"
+  },
+  {
+   "id": "adrian-gonzalez-costa",
+   "p": "Adrián González Costa",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-10-24",
+   "m": "Metro",
+   "tm": "local",
+   "t": "PIP acusa al PPD de coincidir con Trump sobre la descolonización de Puerto Rico",
+   "h": "Declaraciones del PIP contra el PPD sobre el tema de la descolonización.",
+   "pq": "Asunto de partido; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.metro.pr/noticias/2026/10/24/pip-acusa-al-ppd-de-coincidir-con-trump-sobre-la-descolonizacion-de-puerto-rico",
+   "q": "Q1"
+  },
+  {
+   "id": "adrian-gonzalez-costa",
+   "p": "Adrián González Costa",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-11-12",
+   "m": "Metro",
+   "tm": "local",
+   "t": "Senado exige a la gobernadora destituir a Suzanne Roig como secretaria de la Familia",
+   "h": "Es coautor de la Resolución Concurrente del Senado 23 que pide a la gobernadora destituir a la secretaria de la Familia; la votación quedó pendiente y la nota aclara que no obliga a la gobernadora.",
+   "pq": "Medida radicada sin efecto obligatorio ni resultado.",
+   "l": "Artículo leído",
+   "u": "https://www.metro.pr/noticias/2026/11/12/senado-exige-a-la-gobernadora-destituir-a-suzanne-roig-como-secretaria-de-la-familia",
+   "q": "Q5"
+  },
+  {
+   "id": "adrian-gonzalez-costa",
+   "p": "Adrián González Costa",
+   "c": "Informativa",
+   "np": "Alegación o denuncia",
+   "f": "2026-12-09",
+   "m": "Metro",
+   "tm": "local",
+   "t": "Micrófono abierto delata a senador del PIP",
+   "h": "El PPD publicó un video en el que, según alega, el senador comentó sobre un analista de radio creyendo que su micrófono estaba apagado; Metro no verificó el contexto.",
+   "pq": "Señalamiento de un partido adversario sobre unos comentarios; no hay proceso, querella ni efecto sobre el público, así que no cumple el criterio de Negativa.",
+   "l": "Artículo leído",
+   "u": "https://www.metro.pr/noticias/2026/12/09/microfono-abierto-delata-a-senador-del-pip/",
+   "q": "Q1"
+  },
+  {
+   "id": "adrian-gonzalez-costa",
+   "p": "Adrián González Costa",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-12-09",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Buscan limitar el poder de la gobernadora para designar funcionarios",
+   "h": "Radicó con María de Lourdes Santiago el P. del S. 1618 para limitar lo que pueden hacer los funcionarios con designación especial ('zares') nombrados por orden ejecutiva.",
+   "pq": "Proyecto radicado, no aprobado ni firmado.",
+   "l": "Artículo leído",
+   "u": "https://www.elvocero.com/noticia_rotary/article_c76e6601-2d9f-4e6d-96f2-542fd4f7f2bc.html",
+   "q": "Q5"
+  }
+ ],
+ "rn": {
+  "g": 8,
+  "neg": 0,
+  "negof": 0,
+  "pos": 0,
+  "inf": 8,
+  "loc": 8,
+  "intl": 0
+ },
+ "candidato": null,
+ "sutra_id": "978"
+}

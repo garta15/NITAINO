@@ -1,0 +1,398 @@
+{
+ "id": "joanne-rodriguez-veve",
+ "nombre": "Joanne Rodríguez Veve",
+ "partido": "Independiente",
+ "cargo": "Senadora",
+ "grupo": "senado",
+ "escano": "Acumulación",
+ "orden": "Rodríguez Veve, Joanne",
+ "medidor": {
+  "autor": 54,
+  "ps": 38,
+  "otras": 16,
+  "coautor": 40,
+  "aprob": 15,
+  "leyes": 4,
+  "dias": 155,
+  "presente": 142,
+  "ausente": 13,
+  "asist": 91.6,
+  "pct_aprob": 27.8,
+  "pctl": {
+   "asist": 14.8,
+   "ps": 44.4,
+   "aprob": 46.3,
+   "leyes": 64.8
+  },
+  "punt": 42.6,
+  "rcs": 3,
+  "rs": 13,
+  "informe": 18,
+  "f": {
+   "autor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=897&include_autor=true",
+   "coautor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=897&include_co_autor=true",
+   "ps": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=897&include_autor=true&tipo_medida=5",
+   "aprob": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=897&include_autor=true&evento=163",
+   "leyes": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=897&include_autor=true&evento=210",
+   "asist": "http://senado.pr.gov/document_vault/asistencia_senadores/",
+   "rcs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=897&include_autor=true&tipo_medida=8",
+   "rs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=897&include_autor=true&tipo_medida=11"
+  },
+  "f_asist_txt": "senado.pr.gov, 4 PDF de asistencia de las sesiones ordinarias",
+  "corte": "2026-12-15"
+ },
+ "asistencia": [
+  {
+   "sesion": "1ra Ordinaria",
+   "desde": "2025-01-13",
+   "hasta": "2025-06-30",
+   "dias": 48,
+   "presente": 44,
+   "ausente": 4,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Primera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "2da Ordinaria",
+   "desde": "2025-08-18",
+   "hasta": "2025-11-18",
+   "dias": 27,
+   "presente": 22,
+   "ausente": 5,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Segunda-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "3ra Ordinaria",
+   "desde": "2026-01-12",
+   "hasta": "2026-06-30",
+   "dias": 52,
+   "presente": 49,
+   "ausente": 3,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Tercera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "4ta Ordinaria",
+   "desde": "2026-08-17",
+   "hasta": "2026-11-17",
+   "dias": 28,
+   "presente": 27,
+   "ausente": 1,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Cuarta-Sesin-Ordinaria.pdf"
+  }
+ ],
+ "beneficiarios": {
+  "leyes": 4,
+  "cats": {
+   "Individuos y familias": 4,
+   "Pequeños negocios": 0,
+   "Grandes empresas o inversionistas": 0,
+   "Gobierno y administración": 0,
+   "Mixto o no claro": 0
+  },
+  "fuente": "SUTRA, títulos de leyes PS 2025-2028; clasificación de prueba",
+  "corte": "2026-12-16"
+ },
+ "leyes": [
+  {
+   "medida": "PS0297",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/153505",
+   "cat": "Individuos y familias",
+   "razon": "Protocolo y consentimiento de padres en embarazos de menores de 15"
+  },
+  {
+   "medida": "PS0350",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/153899",
+   "cat": "Individuos y familias",
+   "razon": "Prohíbe ciertas prácticas médicas irreversibles en menores"
+  },
+  {
+   "medida": "PS0756",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/158862",
+   "cat": "Individuos y familias",
+   "razon": "Permite a los padres recibir restos de pérdidas gestacionales tempranas"
+  },
+  {
+   "medida": "PS0851",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159395",
+   "cat": "Individuos y familias",
+   "razon": "Delito por no informar sospechas de abuso sexual infantil"
+  }
+ ],
+ "donativos": {
+  "comite": "Comité Amigos de Joanne Rodríguez Veve",
+  "n19": 51,
+  "m19": 98809.45,
+  "n23": 43,
+  "m23": 87109.45,
+  "n25": 0,
+  "m25": 0,
+  "nEnt": 1,
+  "mEnt": 2000,
+  "nota": "La OCE lista el comité bajo el partido PD. Solo donativos al comité de candidato con $1,000 o más, incluidas aportaciones y préstamos del propio candidato; no incluye patronos de donantes. Sin relación de causa.",
+  "fuente": "OCE, Consulta de donantes (serviciosenlinea.oce.pr.gov/PublishedDonor/Search), pestaña 2019 en adelante, donativos de $1,000 o más",
+  "corte": "2026-12-16",
+  "entidades": [
+   {
+    "entidad": "ENTERPRISE HOLDINGS INC POLITICAL ACTION COMMITTEE",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 2000,
+    "fecha": "4/oct/2024"
+   }
+  ]
+ },
+ "apellidos": {
+  "mismo": 2,
+  "mismo_m": 2500,
+  "dos": 0,
+  "dos_m": 0,
+  "uno": 5,
+  "uno_m": 11000,
+  "resto": 44,
+  "resto_m": 85309.45,
+  "lista": "completa",
+  "corte": "2026-12-18"
+ },
+ "negocios": [
+  {
+   "grupo": "Sin hallazgo",
+   "base": "No se halló negocio ni ingreso propio en las fuentes revisadas, así que no hay nada que cruzar.",
+   "politico": "Rodríguez Veve, Joanne",
+   "ids": [
+    "joanne-rodriguez-veve"
+   ],
+   "partido": "Independiente",
+   "negocio": "Ninguno encontrado",
+   "tipo": "sin hallazgo",
+   "rol": null,
+   "fuente_tipo": "prensa (CPI / Metro); OEG; Registro de Corporaciones (bloqueado)",
+   "fuentes": [
+    "https://periodismoinvestigativo.com/2026/05/senadores-ingresos-adicionales-puerto-rico/",
+    "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra/"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "No aplica",
+   "donativo": "No aplica",
+   "abst": "Acta del 10-nov-2025: pidió abstenerse en P. del S. 575 (el acta no da razón; lectura automática, cotejar). Ninguna abstención por interés encontrada en prensa.",
+   "nota": "CPI (19-may-2026) dice que 7 de 28 senadores reportaron ingresos extra en 2025; este(a) senador(a) no está entre los 7.",
+   "corte": "2026-12-17"
+  }
+ ],
+ "cruces": [
+  {
+   "grupo": "No coincide",
+   "base": "Se juntaron porque el donante es del sector “Alquiler de autos (Enterprise)” y se buscó en SUTRA si el político radicó medidas con la palabra “vehículo” en el título. No salió ninguna medida que toque ese sector.",
+   "politico": "Rodríguez Veve, Joanne",
+   "ids": [
+    "joanne-rodriguez-veve"
+   ],
+   "partido": "Independiente",
+   "sector": "Alquiler de autos (Enterprise)",
+   "donante": "1 donativos, $2,000 (4/oct/2024)",
+   "tipo": "Medida radicada como autor",
+   "detalle": "Ninguna medida sobre alquiler de vehículos (búsqueda \"vehículo\" en el título)",
+   "fecha": null,
+   "coinciden": "No",
+   "titulo": null,
+   "fuente": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&include_autor=true&autores=897&frase_titulo=veh%C3%ADculo",
+   "nota": null,
+   "corte": "2026-12-16"
+  }
+ ],
+ "vinculos": [],
+ "noticias": [
+  {
+   "id": "joanne-rodriguez-veve",
+   "p": "Joanne Rodríguez Veve",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2025-12-06",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Gobernadora convierte en delito interrumpir actos religiosos",
+   "h": "La gobernadora firmó la Ley 141-2025 (P. del S. 45, autor el presidente del Senado), de la que es coautora, que excluye de responsabilidad penal a víctimas de trata humana cuando su participación en actividades ilegales resulta de su explotación.",
+   "pq": "Ley firmada que salió de una medida de la que es coautora; la nota describe una protección para víctimas de trata.",
+   "l": "Artículo leído",
+   "u": "https://www.elvocero.com/gobierno/gobernadora-firma-ley-que-convierte-en-delito-interrumpir-actos-religiosos-en-la-isla/article_119637ab-e313-4305-aaf4-b6afa499368e.html",
+   "q": "Q5"
+  },
+  {
+   "id": "joanne-rodriguez-veve",
+   "p": "Joanne Rodríguez Veve",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": null,
+   "m": "The Hill",
+   "tm": "internacional",
+   "t": "Puerto Rico bans gender-affirming care for trans people younger than 21",
+   "h": "Ley de Puerto Rico que prohíbe tratamientos de afirmación de género a menores de 21. El titular no dice el papel de la senadora.",
+   "pq": "No se pudo leer qué hizo la senadora; se clasifica por el titular.",
+   "l": "No abrió; clasificada por el titular",
+   "u": "https://thehill.com/homenews/lgbtq/5407157-puerto-rico-gender-affirming-care-ban-transgender-americans/",
+   "q": "Q4"
+  },
+  {
+   "id": "joanne-rodriguez-veve",
+   "p": "Joanne Rodríguez Veve",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-08-25",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Joanne Rodríguez Veve regresa al Senado tras semanas fuera del ojo público",
+   "h": "La senadora regresa a sus labores en el Senado tras varias semanas sin apariciones públicas.",
+   "pq": "Cobertura rutinaria; no documenta acto ni resultado.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://noticel.com/en/noticias/20250825/joanne-rodriguez-veve-regresa-al-senado-tras-semanas-fuera-del-ojo-publico/",
+   "q": "Q1"
+  },
+  {
+   "id": "joanne-rodriguez-veve",
+   "p": "Joanne Rodríguez Veve",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-08-29",
+   "m": "Univision",
+   "tm": "internacional",
+   "t": "Asunto personal de la senadora y respuesta del gobierno (titular original omitido por privacidad)",
+   "h": "Mismo asunto personal de la fila local de 2025-09-04; la nota no describe proceso ni señalamiento contra la senadora. Se omiten detalles y terceros por privacidad.",
+   "pq": "No es proceso contra la senadora ni acto de su cargo.",
+   "l": "Artículo leído",
+   "u": "https://www.univision.com/local/puerto-rico-wste/violencia-domestica-caso-joanne-rodriguez-veve-carlos-mercader-entredicho-gobierno-de-puerto-rico",
+   "q": "Q4"
+  },
+  {
+   "id": "joanne-rodriguez-veve",
+   "p": "Joanne Rodríguez Veve",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-09-04",
+   "m": "Metro",
+   "tm": "local",
+   "t": "Rodríguez Veve evita comentar sobre asunto personal investigado (titular original omitido por privacidad)",
+   "h": "Asunto personal en el que la senadora no es la persona señalada; Justicia cerró la investigación el 2025-10-24. Se omiten detalles y terceros por privacidad.",
+   "pq": "No es proceso ni señalamiento contra la senadora ni acto de su cargo.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.metro.pr/noticias/2025/09/04/rodriguez-veve-evita-comentar-sobre-supuesto-incidente-de-violencia-de-genero",
+   "q": "Q2"
+  },
+  {
+   "id": "joanne-rodriguez-veve",
+   "p": "Joanne Rodríguez Veve",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": null,
+   "m": "Telemundo PR",
+   "tm": "local",
+   "t": "Joanne Rodríguez Veve se desafilia de Proyecto Dignidad",
+   "h": "Anuncia su desafiliación del partido Proyecto Dignidad y sigue como senadora independiente.",
+   "pq": "Asunto de partido.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.telemundopr.com/noticias/puerto-rico/joanne-rodriguez-veve-se-desafilia-de-proyecto-dignidad/2761594/",
+   "q": "Q1"
+  },
+  {
+   "id": "joanne-rodriguez-veve",
+   "p": "Joanne Rodríguez Veve",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-11-17",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Joanne Rodríguez Veve pide investigación Federal por divulgación de querella anónima",
+   "h": "Refiere a la Oficina de la Procuradora de las Mujeres a Justicia federal por divulgar una querella anónima. Desenlace por titulares de otros medios: Justicia concluyó (may-2026) que la procuradora no violó la ley, el panel del FEI no designó fiscal especial y archivó.",
+   "pq": "Petición de la senadora; no es proceso contra ella ni acto con resultado para el pueblo.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://noticel.com/en/noticias/gobierno/20251117/rodriguez-veve-refiere-a-justicia-federal-a-la-oficina-de-la-procuradora-de-las-mujeres-por-divulgar-querella-anonima/",
+   "q": "Q2"
+  },
+  {
+   "id": "joanne-rodriguez-veve",
+   "p": "Joanne Rodríguez Veve",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2025-12-23",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Gobernadora alega proyecto de reconocimiento del ‘nasciturus’ no afecta el derecho de la mujer",
+   "h": "La gobernadora firmó el P. del S. 504 (autor el presidente del Senado), del que es coautora, que enmienda el Código Civil para reconocer al no nacido como persona natural para efectos favorables; la prensa preguntó por su efecto en los derechos de la mujer y la gobernadora dijo que no los afecta.",
+   "pq": "Ley firmada de la que es coautora, pero la nota recoge cuestionamientos sobre su efecto; no describe un beneficio claro al pueblo.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/noticias/20251223/gobernadora-alega-proyecto-de-reconocimiento-del-nasciturus-no-afecta-el-derecho-de-la-mujer/",
+   "q": "Q5"
+  },
+  {
+   "id": "joanne-rodriguez-veve",
+   "p": "Joanne Rodríguez Veve",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-04-22",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Rodríguez Veve pide a Justicia que investigue a las clínicas de aborto",
+   "h": "Pide a Justicia una investigación criminal sobre clínicas de aborto por presuntas irregularidades.",
+   "pq": "Petición sin resultado reportado.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://noticel.com/en/noticias/20260422/rodriguez-veve-pide-a-justicia-que-investigue-a-las-clinicas-de-aborto/",
+   "q": "Q3"
+  },
+  {
+   "id": "joanne-rodriguez-veve",
+   "p": "Joanne Rodríguez Veve",
+   "c": "Informativa",
+   "np": "Hallazgo oficial",
+   "f": "2026-05-11",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Justicia concluye que Procuradora de las Mujeres no violó la ley en caso de Rodríguez Veve",
+   "h": "Justicia concluyó que no hay causa para acusar a la procuradora de las Mujeres por la divulgación de un documento confidencial que la senadora había denunciado, y recomendó no designar fiscal especial. El 6-oct-2026 el Panel del FEI archivó el asunto.",
+   "pq": "Querella o referido presentado por ella contra otra funcionaria; el resultado no le dio la razón y no es un proceso contra ella.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/ultima-hora/20260511/justicia-concluye-que-procuradora-de-las-mujeres-no-violo-la-ley-en-caso-de-rodriguez-veve/",
+   "q": "Q5"
+  },
+  {
+   "id": "joanne-rodriguez-veve",
+   "p": "Joanne Rodríguez Veve",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": null,
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Rodríguez Veve cuestiona permanencia de contratista en Puerto Nuevo tras cancelación de contrato",
+   "h": "La senadora cuestiona que un contratista siga en Puerto Nuevo después de la cancelación de su contrato.",
+   "pq": "Por el titular es un cuestionamiento sin resultado reportado.",
+   "l": "No abrió; clasificada por el titular",
+   "u": "https://www.elvocero.com/gobierno/rodr-guez-veve-cuestiona-permanencia-de-contratista-en-puerto-nuevo-tras-cancelaci-n-de-contrato/article_cf19c2e4-a9af-46d1-a97c-905385a65e69.html",
+   "q": "Q1"
+  }
+ ],
+ "rn": {
+  "g": 11,
+  "neg": 0,
+  "negof": 0,
+  "pos": 1,
+  "inf": 10,
+  "loc": 9,
+  "intl": 2
+ },
+ "candidato": null,
+ "sutra_id": "897",
+ "casos": [
+  {
+   "caso": "C12",
+   "nombre": "Contrato de escaneo de furgones en el Puerto de San Juan (S2 Services / Rapiscan) pagado con un cargo a cada contenedor",
+   "t": "Joanne Rodríguez Veve (senadora, Proyecto Dignidad/independiente) — radicó resolución para investigar la extensión — may-2025",
+   "u": "https://periodismoinvestigativo.com/2025/08/gobierno-desembolso-millones-furgones-pagos-ilegales/"
+  },
+  {
+   "caso": "C12",
+   "nombre": "Contrato de escaneo de furgones en el Puerto de San Juan (S2 Services / Rapiscan) pagado con un cargo a cada contenedor",
+   "t": "Joanne Rodríguez Veve (senadora) — dos peticiones de información a Hacienda y Puertos sobre la permanencia de S2 en los muelles — 4-jun-2026",
+   "u": "https://noticel.com/noticias/20260604/exige-explicaciones-por-contratista-que-opera-en-los-muelles-pese-a-cancelacion-de-contrato/"
+  }
+ ],
+ "partido_nota": "Independiente (electa por Proyecto Dignidad; se desafilió en nov-2025)"
+}

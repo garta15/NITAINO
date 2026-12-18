@@ -1,0 +1,391 @@
+{
+ "id": "nitza-moran-trinidad",
+ "nombre": "Nitza Morán Trinidad",
+ "partido": "PNP",
+ "cargo": "Senadora",
+ "grupo": "senado",
+ "escano": "Distrito I (San Juan)",
+ "orden": "Moran Trinidad, Nitza",
+ "medidor": {
+  "autor": 83,
+  "ps": 62,
+  "otras": 21,
+  "coautor": 25,
+  "aprob": 34,
+  "leyes": 11,
+  "dias": 155,
+  "presente": 131,
+  "ausente": 24,
+  "asist": 84.5,
+  "pct_aprob": 41,
+  "pctl": {
+   "asist": 0,
+   "ps": 72.2,
+   "aprob": 88.9,
+   "leyes": 96.3
+  },
+  "punt": 64.3,
+  "rcs": 1,
+  "rs": 20,
+  "informe": 53,
+  "f": {
+   "autor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=905&include_autor=true",
+   "coautor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=905&include_co_autor=true",
+   "ps": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=905&include_autor=true&tipo_medida=5",
+   "aprob": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=905&include_autor=true&evento=163",
+   "leyes": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=905&include_autor=true&evento=210",
+   "asist": "http://senado.pr.gov/document_vault/asistencia_senadores/",
+   "rcs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=905&include_autor=true&tipo_medida=8",
+   "rs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=905&include_autor=true&tipo_medida=11"
+  },
+  "f_asist_txt": "senado.pr.gov, 4 PDF de asistencia de las sesiones ordinarias",
+  "corte": "2026-12-15"
+ },
+ "asistencia": [
+  {
+   "sesion": "1ra Ordinaria",
+   "desde": "2025-01-13",
+   "hasta": "2025-06-30",
+   "dias": 48,
+   "presente": 40,
+   "ausente": 8,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Primera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "2da Ordinaria",
+   "desde": "2025-08-18",
+   "hasta": "2025-11-18",
+   "dias": 27,
+   "presente": 23,
+   "ausente": 4,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Segunda-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "3ra Ordinaria",
+   "desde": "2026-01-12",
+   "hasta": "2026-06-30",
+   "dias": 52,
+   "presente": 43,
+   "ausente": 9,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Tercera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "4ta Ordinaria",
+   "desde": "2026-08-17",
+   "hasta": "2026-11-17",
+   "dias": 28,
+   "presente": 25,
+   "ausente": 3,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Cuarta-Sesin-Ordinaria.pdf"
+  }
+ ],
+ "beneficiarios": {
+  "leyes": 11,
+  "cats": {
+   "Individuos y familias": 3,
+   "Pequeños negocios": 3,
+   "Grandes empresas o inversionistas": 0,
+   "Gobierno y administración": 3,
+   "Mixto o no claro": 2
+  },
+  "fuente": "SUTRA, títulos de leyes PS 2025-2028; clasificación de prueba",
+  "corte": "2026-12-16"
+ },
+ "leyes": [
+  {
+   "medida": "PS0209",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152898",
+   "cat": "Gobierno y administración",
+   "razon": "Renombra y reorganiza el programa de desarrollo laboral y su junta"
+  },
+  {
+   "medida": "PS0213",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152904",
+   "cat": "Individuos y familias",
+   "razon": "Incluye equipos solares y baterías de autos eléctricos en el reciclaje de electrónicos"
+  },
+  {
+   "medida": "PS0215",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152908",
+   "cat": "Gobierno y administración",
+   "razon": "Declara el Día de la Mujer en la Aviación"
+  },
+  {
+   "medida": "PS0217",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152911",
+   "cat": "Individuos y familias",
+   "razon": "Prohíbe estacionar en puntos de carga de autos eléctricos sin cargar"
+  },
+  {
+   "medida": "PS0219",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152913",
+   "cat": "Mixto o no claro",
+   "razon": "Banco de Desarrollo reestructura ayudas a recicladores privados y empresas comunitarias"
+  },
+  {
+   "medida": "PS0220",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152914",
+   "cat": "Pequeños negocios",
+   "razon": "Extiende a 2030 incentivos a negocios de Río Piedras"
+  },
+  {
+   "medida": "PS0354",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/153903",
+   "cat": "Pequeños negocios",
+   "razon": "Quórum en asambleas de cooperativas"
+  },
+  {
+   "medida": "PS0356",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/153905",
+   "cat": "Pequeños negocios",
+   "razon": "Tamaño del comité de supervisión de cooperativas"
+  },
+  {
+   "medida": "PS0673",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/156546",
+   "cat": "Gobierno y administración",
+   "razon": "Declara el Mes de la Planificación"
+  },
+  {
+   "medida": "PS0802",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159120",
+   "cat": "Individuos y familias",
+   "razon": "Catálogo de servicios para la comunidad sorda"
+  },
+  {
+   "medida": "PS1551",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/162646",
+   "cat": "Mixto o no claro",
+   "razon": "Aplaza hasta 2031 la prohibición de plásticos de un solo uso"
+  }
+ ],
+ "donativos": {
+  "comite": "Comité Nitza Morán Trinidad",
+  "n19": 29,
+  "m19": 48390,
+  "n23": 19,
+  "m23": 31510,
+  "n25": 1,
+  "m25": 1600,
+  "nEnt": 0,
+  "mEnt": 0,
+  "nota": "Solo donativos al comité de candidato con $1,000 o más, incluidas aportaciones y préstamos del propio candidato; no incluye patronos de donantes. Sin relación de causa.",
+  "fuente": "OCE, Consulta de donantes (serviciosenlinea.oce.pr.gov/PublishedDonor/Search), pestaña 2019 en adelante, donativos de $1,000 o más",
+  "corte": "2026-12-16",
+  "entidades": []
+ },
+ "apellidos": {
+  "mismo": 3,
+  "mismo_m": 8500,
+  "dos": 0,
+  "dos_m": 0,
+  "uno": 0,
+  "uno_m": 0,
+  "resto": 26,
+  "resto_m": 39890,
+  "lista": "completa",
+  "corte": "2026-12-18"
+ },
+ "negocios": [
+  {
+   "grupo": "Coincide",
+   "base": "Se juntaron porque el título de la medida trata la misma industria o el mismo lugar que el negocio o ingreso del político (se buscaron palabras de esa industria en los títulos de sus medidas en SUTRA). La medida no nombra su negocio.",
+   "politico": "Moran Trinidad, Nitza",
+   "ids": [
+    "nitza-moran-trinidad"
+   ],
+   "partido": "PNP",
+   "negocio": "Mijani Inc.: $22,000 en 2025 (antes operaba una discoteca en Santurce; ahora corporación de alquiler; capital $47,508 en 2024)",
+   "tipo": "empresa propia",
+   "rol": "Ingreso de su corporación",
+   "fuente_tipo": "prensa (CPI / Metro); El Vocero 03-ene-2021",
+   "fuentes": [
+    "https://periodismoinvestigativo.com/2026/05/senadores-ingresos-adicionales-puerto-rico/",
+    "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra/",
+    "https://www.elvocero.com/politica/caras-nuevas-en-la-legislatura-nitza-mor-n/article_4e92a20a-4c43-11eb-b72b-1b8081e6aa04.html"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "PS0238 (13-ene-2025, aprobado por el Senado): registros municipales y licencias uniformes para alquileres a corto plazo — impone obligaciones a alquileres a corto plazo. PS0661 (11-jun-2025, coautora principal): plataformas de alquiler a corto plazo, hoteles y paradores deben alertar a huéspedes sobre playas — impone obligaciones. PS0222 (10-ene-2025, aprobado por el Senado): reautoriza por 5 años los incentivos de la Ley Especial para la Rehabilitación de Santurce — da beneficio a beneficiarios de esa ley en Santurce. Medida con \"arrendamiento\" (10-ene-2025) sobre venta y arrendamiento de propiedades del Gobierno — neutral. Sin resultado: bebidas, propina. https://sutra.oslpr.org/medidas?cuatrienio_id=2025&include_autor=true&autores=905&frase_titulo=corto%20plazo",
+   "donativo": "no",
+   "abst": "Acta del 10-nov-2025: pidió abstenerse en R. C. de la C. 32, 99 y 204 (el acta no da razón; lectura automática, cotejar). Ninguna abstención por interés encontrada en prensa.",
+   "nota": "La fuente no dice qué tipo de alquiler hace Mijani hoy ni si recibe incentivos de la ley de Santurce; la coincidencia es de sector y lugar. El Vocero (2021) la describe como comerciante en la Placita de Santurce y en el negocio familiar de alquiler de espacios.",
+   "corte": "2026-12-17"
+  }
+ ],
+ "cruces": [],
+ "vinculos": [],
+ "noticias": [
+  {
+   "id": "nitza-moran-trinidad",
+   "p": "Nitza Morán Trinidad",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2026-03-29",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Gobierno destaca logros y anuncia firma de nueva política pública",
+   "h": "La gobernadora firmó la Ley 48-2026 (P. del S. 802), de su autoría con siete coautores, que ordena crear y publicar en formatos accesibles un Catálogo de Servicios Gubernamentales para la Comunidad Sorda.",
+   "pq": "Ley firmada que salió de su medida; la nota describe un efecto en beneficio de la comunidad sorda (acceso a servicios).",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/noticias/20260329/gobierno-destaca-logros-y-anuncia-firma-de-nueva-politica-publica/",
+   "q": "Q5"
+  },
+  {
+   "id": "nitza-moran-trinidad",
+   "p": "Nitza Morán Trinidad",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2025-02-05",
+   "m": "El Nuevo Día",
+   "tm": "local",
+   "t": "Chequeo de datos: ¿Qué propone la senadora Nitza Morán con los cargos por servicio y propinas automáticas en establecimientos de comida?",
+   "h": "Radicó el Proyecto del Senado 235, que define 'propina' y regula la propina automática en establecimientos de comida.",
+   "pq": "Proyecto radicado sin resultado reportado.",
+   "l": "Artículo leído",
+   "u": "https://www.elnuevodia.com/negocios/empresas-comercios/notas/chequeo-de-datos-que-propone-la-senadora-nitza-moran-con-los-cargos-por-servicio-y-propinas-automaticas-en-establecimientos-de-comida/",
+   "q": "Q1"
+  },
+  {
+   "id": "nitza-moran-trinidad",
+   "p": "Nitza Morán Trinidad",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-03-04",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Proyecto busca que ambos padres compartan los gastos del embarazo desde la concepción",
+   "h": "Proyecto para que ambos padres compartan los gastos del embarazo.",
+   "pq": "Proyecto sin resultado; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://noticel.com/en/noticias/legislatura/20260304/proyecto-busca-que-ambos-padres-compartan-los-gastos-del-embarazo-desde-la-concepcion/",
+   "q": "Q1"
+  },
+  {
+   "id": "nitza-moran-trinidad",
+   "p": "Nitza Morán Trinidad",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-03-31",
+   "m": "NotiUno",
+   "tm": "local",
+   "t": "Gobernadora firma dos leyes",
+   "h": "La gobernadora firmó la Ley 49-2026 (P. del S. 356), de su autoría, que fija en tres el número de miembros del Comité de Supervisión de las cooperativas.",
+   "pq": "Ley firmada de su autoría, pero el efecto descrito es un ajuste de organización interna de las cooperativas; la nota no describe un beneficio directo para residentes.",
+   "l": "Artículo leído",
+   "u": "https://www.notiuno.com/noticias/gobierno-y-politica/gobernadora-firma-dos-leyes/article_01c300e4-8b86-47a6-b57e-3f107b85e8f0.html",
+   "q": "Q5"
+  },
+  {
+   "id": "nitza-moran-trinidad",
+   "p": "Nitza Morán Trinidad",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-10-15",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Comisión senatorial no puede identificar beneficios de la ley sobre plásticos de un solo uso",
+   "h": "Su comisión presentó el informe final de la Resolución del Senado 448: concluyó que el Gobierno no tiene datos suficientes para certificar los beneficios de los sustitutos de plásticos de un solo uso; el comité multisectorial no rindió su informe a tiempo.",
+   "pq": "Informe de investigación con recomendaciones; la noticia no reporta un resultado para el pueblo.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/ultima-hora/20261015/comision-senatorial-no-puede-identificar-beneficios-de-la-ley-sobre-plasticos-de-un-solo-uso/",
+   "q": "Q1"
+  },
+  {
+   "id": "nitza-moran-trinidad",
+   "p": "Nitza Morán Trinidad",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-10-16",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Senadora quiere crear por ley un consejo de mujeres que asesore al gobernante",
+   "h": "Radicó el P. del S. 1533 para crear el Consejo Estatal de la Mujer, que asesoraría a la gobernadora en política pública que afecte a las mujeres.",
+   "pq": "Medida radicada sin resultado reportado.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/ultima-hora/20261016/senadora-quiere-crear-por-ley-un-consejo-de-mujeres-que-asesore-al-gobernante/",
+   "q": "Q6"
+  },
+  {
+   "id": "nitza-moran-trinidad",
+   "p": "Nitza Morán Trinidad",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-10-30",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Senadora Morán propone igualar la tarifa eléctrica comercial a la residencial",
+   "h": "Propuesta para igualar la tarifa eléctrica comercial a la residencial.",
+   "pq": "Propuesta sin resultado; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://noticel.com/en/economia/20261030/senadora-moran-propone-igualar-la-tarifa-electrica-comercial-a-la-residencial/",
+   "q": "Q1"
+  },
+  {
+   "id": "nitza-moran-trinidad",
+   "p": "Nitza Morán Trinidad",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-11-06",
+   "m": "Metro",
+   "tm": "local",
+   "t": "Senado aprueba proyecto para establecer protecciones a estudiantes inmigrantes",
+   "h": "El Senado aprobó un proyecto sobre protecciones a estudiantes inmigrantes.",
+   "pq": "Aprobado solo en el Senado, sin ley firmada ni efecto reportado; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.metro.pr/noticias/2026/11/06/senado-aprueba-proyecto-para-establecer-protecciones-a-estudiantes-inmigrantes/",
+   "q": "Q1"
+  },
+  {
+   "id": "nitza-moran-trinidad",
+   "p": "Nitza Morán Trinidad",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-12-03",
+   "m": "El Nuevo Día",
+   "tm": "local",
+   "t": "Entrará en vigor en 2032: aplazan la prohibición a la venta de plásticos de un solo uso",
+   "h": "La gobernadora firmó la Ley 244-2026 (P. del S. 1551), de su autoría, aprobada por descargue sin vistas públicas, que aplaza hasta el 1-ene-2032 las multas por vender o usar plásticos de un solo uso, con fases de transición.",
+   "pq": "Ley firmada de su autoría; la nota describe efectos mixtos (alivio a comerciantes y aplazamiento de una protección ambiental), no un beneficio claro al pueblo.",
+   "l": "Artículo leído",
+   "u": "https://www.elnuevodia.com/noticias/gobierno/notas/entrara-en-vigor-en-2032-aplazan-la-prohibicion-a-la-venta-de-plasticos-de-un-solo-uso/",
+   "q": "Q5"
+  },
+  {
+   "id": "nitza-moran-trinidad",
+   "p": "Nitza Morán Trinidad",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": null,
+   "m": "Wapa",
+   "tm": "local",
+   "t": "Senadora asegura que se esperaba la actitud de los sanjuaneros tras vista de la AAA",
+   "h": "Declaraciones de la senadora tras una vista pública sobre la Autoridad de Acueductos.",
+   "pq": "Declaración; clasificado por titular.",
+   "l": "No abrió; clasificada por el titular",
+   "u": "https://wapa.tv/noticias/locales/senadora-asegura-que-se-esperaba-la-actitud-de-los-sanjuaneros-tras-vista-de-la-aaa/article_6ebfecc1-bd8e-41f0-b661-7f59d21d5504.html",
+   "q": "Q1"
+  }
+ ],
+ "rn": {
+  "g": 10,
+  "neg": 0,
+  "negof": 0,
+  "pos": 1,
+  "inf": 9,
+  "loc": 10,
+  "intl": 0
+ },
+ "candidato": null,
+ "sutra_id": "905"
+}

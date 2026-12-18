@@ -1,0 +1,265 @@
+{
+ "id": "hector-gabriel-gonzalez-lopez",
+ "nombre": "Héctor Gabriel González López",
+ "partido": "PNP",
+ "cargo": "Senador",
+ "grupo": "senado",
+ "escano": "Distrito III (Arecibo)",
+ "orden": "González López, Héctor Gabriel",
+ "medidor": {
+  "autor": 62,
+  "ps": 26,
+  "otras": 36,
+  "coautor": 189,
+  "aprob": 12,
+  "leyes": 3,
+  "dias": 155,
+  "presente": 154,
+  "ausente": 1,
+  "asist": 99.4,
+  "pct_aprob": 19.4,
+  "pctl": {
+   "asist": 96.3,
+   "ps": 20.4,
+   "aprob": 33.3,
+   "leyes": 55.6
+  },
+  "punt": 51.4,
+  "rcs": 6,
+  "rs": 30,
+  "informe": 16,
+  "f": {
+   "autor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=910&include_autor=true",
+   "coautor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=910&include_co_autor=true",
+   "ps": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=910&include_autor=true&tipo_medida=5",
+   "aprob": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=910&include_autor=true&evento=163",
+   "leyes": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=910&include_autor=true&evento=210",
+   "asist": "http://senado.pr.gov/document_vault/asistencia_senadores/",
+   "rcs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=910&include_autor=true&tipo_medida=8",
+   "rs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=910&include_autor=true&tipo_medida=11"
+  },
+  "f_asist_txt": "senado.pr.gov, 4 PDF de asistencia de las sesiones ordinarias",
+  "corte": "2026-12-15"
+ },
+ "asistencia": [
+  {
+   "sesion": "1ra Ordinaria",
+   "desde": "2025-01-13",
+   "hasta": "2025-06-30",
+   "dias": 48,
+   "presente": 48,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Primera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "2da Ordinaria",
+   "desde": "2025-08-18",
+   "hasta": "2025-11-18",
+   "dias": 27,
+   "presente": 27,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Segunda-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "3ra Ordinaria",
+   "desde": "2026-01-12",
+   "hasta": "2026-06-30",
+   "dias": 52,
+   "presente": 51,
+   "ausente": 1,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Tercera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "4ta Ordinaria",
+   "desde": "2026-08-17",
+   "hasta": "2026-11-17",
+   "dias": 28,
+   "presente": 28,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Cuarta-Sesin-Ordinaria.pdf"
+  }
+ ],
+ "beneficiarios": {
+  "leyes": 3,
+  "cats": {
+   "Individuos y familias": 3,
+   "Pequeños negocios": 0,
+   "Grandes empresas o inversionistas": 0,
+   "Gobierno y administración": 0,
+   "Mixto o no claro": 0
+  },
+  "fuente": "SUTRA, títulos de leyes PS 2025-2028; clasificación de prueba",
+  "corte": "2026-12-16"
+ },
+ "leyes": [
+  {
+   "medida": "PS0609",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/155659",
+   "cat": "Individuos y familias",
+   "razon": "Quita el programa de desvío a convictos de agresión sexual en violencia doméstica"
+  },
+  {
+   "medida": "PS0692",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/158068",
+   "cat": "Individuos y familias",
+   "razon": "Acompañante en sala de emergencias para embarazadas"
+  },
+  {
+   "medida": "PS0694",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/158070",
+   "cat": "Individuos y familias",
+   "razon": "No cobrar multas del dueño anterior a quien compra un vehículo"
+  },
+  {
+   "medida": "PS0610",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155660",
+   "cat": "Individuos y familias",
+   "razon": "Protección laboral para víctimas de violencia doméstica"
+  },
+  {
+   "medida": "PS0629",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155881",
+   "cat": "Individuos y familias",
+   "razon": "Asistentes de hogar para personas encamadas o con enfermedad terminal"
+  },
+  {
+   "medida": "PS0630",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155882",
+   "cat": "Gobierno y administración",
+   "razon": "Extiende nombramientos interinos municipales"
+  }
+ ],
+ "donativos": {
+  "comite": "Comite Amigos Gaby Gonzalez, Inc",
+  "n19": 23,
+  "m19": 30450,
+  "n23": 23,
+  "m23": 30450,
+  "n25": 1,
+  "m25": 1000,
+  "nEnt": 0,
+  "mEnt": 0,
+  "nota": "Solo donativos al comité de candidato con $1,000 o más, incluidas aportaciones y préstamos del propio candidato; no incluye patronos de donantes. Sin relación de causa.",
+  "fuente": "OCE, Consulta de donantes (serviciosenlinea.oce.pr.gov/PublishedDonor/Search), pestaña 2019 en adelante, donativos de $1,000 o más",
+  "corte": "2026-12-16",
+  "entidades": []
+ },
+ "apellidos": {
+  "mismo": 3,
+  "mismo_m": 5000,
+  "dos": 1,
+  "dos_m": 1000,
+  "uno": 2,
+  "uno_m": 6200,
+  "resto": 17,
+  "resto_m": 18250,
+  "lista": "completa",
+  "corte": "2026-12-18"
+ },
+ "negocios": [
+  {
+   "grupo": "Sin hallazgo",
+   "base": "No se halló negocio ni ingreso propio en las fuentes revisadas, así que no hay nada que cruzar.",
+   "politico": "González López, Héctor Gabriel",
+   "ids": [
+    "hector-gabriel-gonzalez-lopez"
+   ],
+   "partido": "PNP",
+   "negocio": "Ninguno encontrado",
+   "tipo": "sin hallazgo",
+   "rol": null,
+   "fuente_tipo": "prensa (CPI / Metro); OEG; Registro de Corporaciones (bloqueado)",
+   "fuentes": [
+    "https://periodismoinvestigativo.com/2026/05/senadores-ingresos-adicionales-puerto-rico/",
+    "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra/"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "No aplica",
+   "donativo": "No aplica",
+   "abst": "Ninguna con razón de interés encontrada (prensa 2025-2026 y 2 actas leídas).",
+   "nota": "CPI (19-may-2026) dice que 7 de 28 senadores reportaron ingresos extra en 2025; este(a) senador(a) no está entre los 7.",
+   "corte": "2026-12-17"
+  }
+ ],
+ "cruces": [],
+ "vinculos": [],
+ "noticias": [
+  {
+   "id": "hector-gabriel-gonzalez-lopez",
+   "p": "Héctor Gabriel González López",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-05-13",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Exigen cárcel para quien provoque una muerte por guiar borracho",
+   "h": "Propuesta legislativa para imponer cárcel a quien cause una muerte por conducir en estado de embriaguez.",
+   "pq": "Propuesta sin resultado; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://noticel.com/ultima-hora/20250513/exigen-carcel-para-quien-provoque-una-muerte-por-guiar-borracho/",
+   "q": "Q1"
+  },
+  {
+   "id": "hector-gabriel-gonzalez-lopez",
+   "p": "Héctor Gabriel González López",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2025-07-27",
+   "m": "Primera Hora",
+   "tm": "local",
+   "t": "Estos son los senadores que respaldaron el proyecto que podría imponer un impuesto a los celulares",
+   "h": "El senador votó a favor del P. del S. 615. La industria de telecomunicaciones proyectó que la medida podría subir el costo de servicios de teléfono e internet; a la fecha de la nota esperaba la firma de la gobernadora.",
+   "pq": "Voto documentado; el aumento de costos es una proyección de la industria, no un resultado reportado, así que no cumple el criterio de Negativa. El mismo voto aplica a todos los senadores que lo respaldaron.",
+   "l": "Artículo leído",
+   "u": "https://www.primerahora.com/noticias/gobierno-politica/notas/estos-son-los-senadores-que-respaldaron-el-proyecto-que-podria-imponer-un-impuesto-a-los-celulares/",
+   "q": "Q1"
+  },
+  {
+   "id": "hector-gabriel-gonzalez-lopez",
+   "p": "Héctor Gabriel González López",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2025-09-19",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "DTOP y DACO respaldan proyecto que protege a compradores de autos usados",
+   "h": "DTOP y DACO apoyaron en vistas el P. del S. 694, del senador, para que compradores de autos usados no carguen multas emitidas antes de ser dueños registrales.",
+   "pq": "Proyecto en trámite sin aprobación final ni efecto reportado.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/noticias/legislatura/20250919/dtop-y-daco-respaldan-proyecto-que-protege-a-compradores-de-autos-usados/",
+   "q": "Q1"
+  },
+  {
+   "id": "hector-gabriel-gonzalez-lopez",
+   "p": "Héctor Gabriel González López",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-11-13",
+   "m": "Metro",
+   "tm": "local",
+   "t": "Senado aprueba medida para que agentes retirados trabajen como policías municipales sin perder su pensión",
+   "h": "El Senado aprobó una medida para que policías retirados trabajen como policías municipales sin perder su pensión.",
+   "pq": "Aprobada solo en el Senado; no es ley ni tiene efecto reportado. Clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.metro.pr/noticias/2026/11/13/senado-aprueba-medida-para-que-agentes-retirados-trabajen-como-policias-municipales-sin-perder-su-pension/",
+   "q": "Q1"
+  }
+ ],
+ "rn": {
+  "g": 4,
+  "neg": 0,
+  "negof": 0,
+  "pos": 0,
+  "inf": 4,
+  "loc": 4,
+  "intl": 0
+ },
+ "candidato": null,
+ "sutra_id": "910"
+}

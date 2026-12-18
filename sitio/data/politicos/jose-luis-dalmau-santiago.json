@@ -1,0 +1,425 @@
+{
+ "id": "jose-luis-dalmau-santiago",
+ "nombre": "José Luis Dalmau Santiago",
+ "partido": "PPD",
+ "cargo": "Senador",
+ "grupo": "senado",
+ "escano": "Acumulación",
+ "orden": "Dalmau Santiago, José L.",
+ "medidor": {
+  "autor": 91,
+  "ps": 48,
+  "otras": 43,
+  "coautor": 12,
+  "aprob": 10,
+  "leyes": 2,
+  "dias": 155,
+  "presente": 134,
+  "ausente": 21,
+  "asist": 86.5,
+  "pct_aprob": 11,
+  "pctl": {
+   "asist": 3.7,
+   "ps": 66.7,
+   "aprob": 29.6,
+   "leyes": 38.9
+  },
+  "punt": 34.7,
+  "rcs": 10,
+  "rs": 30,
+  "informe": 14,
+  "f": {
+   "autor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=898&include_autor=true",
+   "coautor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=898&include_co_autor=true",
+   "ps": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=898&include_autor=true&tipo_medida=5",
+   "aprob": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=898&include_autor=true&evento=163",
+   "leyes": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=898&include_autor=true&evento=210",
+   "asist": "http://senado.pr.gov/document_vault/asistencia_senadores/",
+   "rcs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=898&include_autor=true&tipo_medida=8",
+   "rs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=898&include_autor=true&tipo_medida=11"
+  },
+  "f_asist_txt": "senado.pr.gov, 4 PDF de asistencia de las sesiones ordinarias",
+  "corte": "2026-12-15"
+ },
+ "asistencia": [
+  {
+   "sesion": "1ra Ordinaria",
+   "desde": "2025-01-13",
+   "hasta": "2025-06-30",
+   "dias": 48,
+   "presente": 41,
+   "ausente": 7,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Primera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "2da Ordinaria",
+   "desde": "2025-08-18",
+   "hasta": "2025-11-18",
+   "dias": 27,
+   "presente": 23,
+   "ausente": 4,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Segunda-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "3ra Ordinaria",
+   "desde": "2026-01-12",
+   "hasta": "2026-06-30",
+   "dias": 52,
+   "presente": 47,
+   "ausente": 5,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Tercera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "4ta Ordinaria",
+   "desde": "2026-08-17",
+   "hasta": "2026-11-17",
+   "dias": 28,
+   "presente": 23,
+   "ausente": 5,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Cuarta-Sesin-Ordinaria.pdf"
+  }
+ ],
+ "beneficiarios": {
+  "leyes": 2,
+  "cats": {
+   "Individuos y familias": 1,
+   "Pequeños negocios": 0,
+   "Grandes empresas o inversionistas": 0,
+   "Gobierno y administración": 1,
+   "Mixto o no claro": 0
+  },
+  "fuente": "SUTRA, títulos de leyes PS 2025-2028; clasificación de prueba",
+  "corte": "2026-12-16"
+ },
+ "leyes": [
+  {
+   "medida": "PS0642",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/156094",
+   "cat": "Individuos y familias",
+   "razon": "Requisitos de licencia de contador público por reciprocidad"
+  },
+  {
+   "medida": "PS0707",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/158181",
+   "cat": "Gobierno y administración",
+   "razon": "Armoniza la Ley del Registro de la Propiedad con el Código Civil"
+  }
+ ],
+ "donativos": {
+  "comite": "Comité Amigos José Luis Dalmau Santiago",
+  "n19": 178,
+  "m19": 342871.43,
+  "n23": 109,
+  "m23": 207946.43,
+  "n25": 4,
+  "m25": 5250,
+  "nEnt": 10,
+  "mEnt": 11900,
+  "nota": "Solo donativos al comité de candidato con $1,000 o más, incluidas aportaciones y préstamos del propio candidato; no incluye patronos de donantes. Sin relación de causa.",
+  "fuente": "OCE, Consulta de donantes (serviciosenlinea.oce.pr.gov/PublishedDonor/Search), pestaña 2019 en adelante, donativos de $1,000 o más",
+  "corte": "2026-12-16",
+  "entidades": [
+   {
+    "entidad": "WALPAC - Walmart Inc",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1200,
+    "fecha": "20/sep/2021"
+   },
+   {
+    "entidad": "Deloitte PAC",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1000,
+    "fecha": "15/mar/2023"
+   },
+   {
+    "entidad": "Deloitte PAC",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1000,
+    "fecha": "29/dic/2023"
+   },
+   {
+    "entidad": "WALPAC - Walmart Inc",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1000,
+    "fecha": "12/abr/2024"
+   },
+   {
+    "entidad": "Bristol Myers Squibb Co PAC",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1000,
+    "fecha": "1/oct/2024"
+   },
+   {
+    "entidad": "Enterprise Holding Inc PAC",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 2000,
+    "fecha": "8/oct/2024"
+   },
+   {
+    "entidad": "Deloitte PAC",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1500,
+    "fecha": "31/oct/2024"
+   },
+   {
+    "entidad": "Enterprise Holding Inc PAC",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1200,
+    "fecha": "21/oct/2020"
+   },
+   {
+    "entidad": "Walgreen Co PAC",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1000,
+    "fecha": "30/oct/2020"
+   },
+   {
+    "entidad": "Deloitte PAC",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1000,
+    "fecha": "26/oct/2020"
+   }
+  ]
+ },
+ "apellidos": {
+  "mismo": 0,
+  "mismo_m": 0,
+  "dos": 2,
+  "dos_m": 2405,
+  "uno": 1,
+  "uno_m": 2800,
+  "resto": 175,
+  "resto_m": 337666.43,
+  "lista": "completa",
+  "corte": "2026-12-18"
+ },
+ "negocios": [
+  {
+   "grupo": "Sin hallazgo",
+   "base": "No se halló negocio ni ingreso propio en las fuentes revisadas, así que no hay nada que cruzar.",
+   "politico": "Dalmau Santiago, José L.",
+   "ids": [
+    "jose-luis-dalmau-santiago"
+   ],
+   "partido": "PPD",
+   "negocio": "Ninguno encontrado",
+   "tipo": "sin hallazgo",
+   "rol": null,
+   "fuente_tipo": "prensa (CPI / Metro); OEG; Registro de Corporaciones (bloqueado)",
+   "fuentes": [
+    "https://periodismoinvestigativo.com/2026/05/senadores-ingresos-adicionales-puerto-rico/",
+    "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra/"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "No aplica",
+   "donativo": "No aplica",
+   "abst": "Ninguna con razón de interés encontrada (prensa 2025-2026 y 2 actas leídas).",
+   "nota": "CPI (19-may-2026) dice que 7 de 28 senadores reportaron ingresos extra en 2025; este(a) senador(a) no está entre los 7.",
+   "corte": "2026-12-17"
+  }
+ ],
+ "cruces": [
+  {
+   "grupo": "Coincide",
+   "base": "Se juntaron porque el donante es del sector “Farmacias y farmacéuticas” y se buscó en SUTRA si el político radicó medidas con la palabra “farmac” en el título. El título toca ese sector, pero no nombra al donante.",
+   "politico": "Dalmau Santiago, José L.",
+   "ids": [
+    "jose-luis-dalmau-santiago"
+   ],
+   "partido": "PPD",
+   "sector": "Farmacias y farmacéuticas",
+   "donante": "4 donativos de PAC de farmacias y farmacéuticas, $4,200",
+   "tipo": "Medida radicada como autor",
+   "detalle": "Enmienda la Ley 23-2023 de Etiquetas Parlantes en farmacias: las aseguradoras aportarían al costo del servicio para personas ciegas (número no visible en la búsqueda)",
+   "fecha": "2025-09-08",
+   "coinciden": "Sí, la medida toca la industria",
+   "titulo": "Asigna costos a las aseguradoras; beneficia a personas ciegas",
+   "fuente": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&include_autor=true&autores=898&frase_titulo=farmac",
+   "nota": null,
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "Coincide",
+   "base": "Se juntaron porque el donante es del sector “Farmacias y farmacéuticas” y se buscó en SUTRA si el político radicó medidas con la palabra “farmac” en el título. El título toca ese sector, pero no nombra al donante.",
+   "politico": "Dalmau Santiago, José L.",
+   "ids": [
+    "jose-luis-dalmau-santiago"
+   ],
+   "partido": "PPD",
+   "sector": "Farmacias y farmacéuticas",
+   "donante": "4 donativos de PAC de farmacias y farmacéuticas, $4,200",
+   "tipo": "Medida radicada como autor",
+   "detalle": "PS0757: añade a los Nurse Practitioners como recetantes en la Ley de Farmacia (aparece también bajo este autor)",
+   "fecha": "2025-10-01",
+   "coinciden": "Sí, la medida toca la industria",
+   "titulo": "Amplía quién puede recetar",
+   "fuente": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&include_autor=true&autores=898&frase_titulo=farmac",
+   "nota": null,
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "Coincide",
+   "base": "Se juntaron porque la organización donante aparece como cliente de una firma de cabildeo en el Registro de Cabilderos de Justicia. El registro no dice sobre qué asunto se cabildeó ni ante quién.",
+   "politico": "Varios senadores (Rivera Schatz, Ríos Santiago, Dalmau Santiago, Toledo López)",
+   "ids": [
+    "thomas-rivera-schatz",
+    "carmelo-rios-santiago",
+    "jose-luis-dalmau-santiago",
+    "angel-toledo-lopez"
+   ],
+   "partido": "Varios",
+   "sector": "Farmacias y farmacéuticas; consultoría; bienes raíces",
+   "donante": null,
+   "tipo": "Cabildero inscrito",
+   "detalle": "Walmart PR y Viatris (LGA Strategies); Walgreen Co. y Deloitte Consulting (World Professionals Group); Walgreens inscrito como cabildero propio; PR Association of Realtors (Feliciano Legal)",
+   "fecha": "2025-2026",
+   "coinciden": "Sí, son donantes con cabildero inscrito",
+   "titulo": "El registro no muestra el tema del cabildeo",
+   "fuente": "Registro de Cabilderos de Justicia (registrodecabilderos.pr.gov/Lobbyist/Details), copia del 22-nov-2026",
+   "nota": "Aplica a todos los senadores que recibieron donativos de esas entidades",
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "No coincide",
+   "base": "Se juntaron porque el donante es del sector “Alquiler de autos (Enterprise)” y se buscó en SUTRA si el político radicó medidas con la palabra “vehículo” en el título. No salió ninguna medida que toque ese sector.",
+   "politico": "Dalmau Santiago, José L.",
+   "ids": [
+    "jose-luis-dalmau-santiago"
+   ],
+   "partido": "PPD",
+   "sector": "Alquiler de autos (Enterprise)",
+   "donante": "2 donativos, $3,200 (8/oct/2024, 21/oct/2020)",
+   "tipo": "Medida radicada como autor",
+   "detalle": "Ninguna medida sobre alquiler de vehículos (búsqueda \"vehículo\" en el título)",
+   "fecha": null,
+   "coinciden": "No",
+   "titulo": null,
+   "fuente": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&include_autor=true&autores=898&frase_titulo=veh%C3%ADculo",
+   "nota": null,
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "No coincide",
+   "base": "Se juntaron porque el nombre de la organización donante es el mismo que el del contratista en el Registro de Contratos de la Contralora, en contratos otorgados desde el 2 de enero de 2025. No hay contratos con quien recibió el donativo en ese periodo.",
+   "politico": "Dalmau Santiago, José L.",
+   "ids": [
+    "jose-luis-dalmau-santiago"
+   ],
+   "partido": "PPD",
+   "sector": "Consultoría (Deloitte)",
+   "donante": "4 donativos, $4,500 (15/mar/2023, 29/dic/2023, 31/oct/2024, 26/oct/2020)",
+   "tipo": "Contrato con el gobierno",
+   "detalle": "Deloitte: 4 contratos otorgados desde 2025 con AAFAF, ASG y la UPR, $7,011,290 en total; ninguno con el Senado ni la Cámara",
+   "fecha": "2025-08-07 a 2026-08-04",
+   "coinciden": "No con el Senado",
+   "titulo": null,
+   "fuente": "Registro de Contratos de la Contralora (consultacontratos.ocpr.gov.pr), consultado 16-dic-2026",
+   "nota": "Los contratos los firma el Ejecutivo, no el Senado",
+   "corte": "2026-12-16"
+  }
+ ],
+ "vinculos": [
+  {
+   "caso": "C04",
+   "id": "jose-luis-dalmau-santiago",
+   "nombre": "José Luis Dalmau Santiago",
+   "n": 1,
+   "total": 3100,
+   "parcial": false,
+   "acto": "Sin acto documentado sobre Esencia en lo buscado",
+   "fuente_rol": "https://www.metro.pr/noticias/2026/08/01/desarrolladores-y-opositores-de-proyecto-esencia-reaccionan-a-aprobacion-de-ogp/",
+   "fuente_don": "OCE, Consulta de donantes (donativos de $1,000 o más, 2019 en adelante)",
+   "caso_nombre": "Megaproyecto turístico-residencial Esencia en Cabo Rojo"
+  }
+ ],
+ "noticias": [
+  {
+   "id": "jose-luis-dalmau-santiago",
+   "p": "José Luis Dalmau Santiago",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2026-10-01",
+   "m": "Metro",
+   "tm": "local",
+   "t": "Gobernadora firma varias leyes sobre propiedad, deportes, autismo y salud",
+   "h": "Se firmó la Ley 197-2026 (Proyecto del Senado 707, de su autoría), que enmienda nueve artículos de la Ley del Registro de la Propiedad para armonizarla con el Código Civil de 2020 (hipotecas, subastas judiciales y cómo acreditar el dominio de una propiedad).",
+   "pq": "Ley de su autoría firmada, con el efecto descrito en la noticia.",
+   "l": "Artículo leído",
+   "u": "https://www.metro.pr/noticias/2026/10/01/gobernadora-firma-varias-leyes-sobre-propiedad-deportes-autismo-y-salud",
+   "q": "Q3"
+  },
+  {
+   "id": "jose-luis-dalmau-santiago",
+   "p": "José Luis Dalmau Santiago",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-04-10",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Contralor Electoral ve con buenos ojos bajar el total de donaciones que se puedan dar en efectivo",
+   "h": "En vista del Senado sobre bajar de $3,100 a $250 el tope de donativos en efectivo, el senador expresó dudas de que la medida evite que se burle la ley. No es autor de la medida.",
+   "pq": "Expresiones en una vista pública, sin resultado.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/ultima-hora/20250410/contralor-electoral-ve-con-buenos-ojos-bajar-el-total-de-donaciones-que-se-puedan-dar-en-efectivo-a/",
+   "q": "Q2"
+  },
+  {
+   "id": "jose-luis-dalmau-santiago",
+   "p": "José Luis Dalmau Santiago",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-05-04",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Populares en el Senado quieren leer el mensaje de Roig Fuertes a «baby»",
+   "h": "La delegación del PPD en el Senado dijo que el expediente de Justicia sobre un contrato de $60,000 en Familia llegó incompleto; el senador señaló que faltaba un correo electrónico.",
+   "pq": "Reclamo de la delegación sin resultado reportado.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/ultima-hora/20260504/populares-en-el-senado-quieren-leer-el-mensaje-de-roig-fuertes-a-baby/",
+   "q": "Q2"
+  },
+  {
+   "id": "jose-luis-dalmau-santiago",
+   "p": "José Luis Dalmau Santiago",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-07-17",
+   "m": "Metro",
+   "tm": "local",
+   "t": "José Luis Dalmau asegura que el PPD puede regresar al poder",
+   "h": "Declaraciones del senador sobre las posibilidades electorales del PPD.",
+   "pq": "Asunto de partido; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.metro.pr/noticias/2026/07/17/jose-luis-dalmau-asegura-que-el-ppd-puede-regresar-al-poder/",
+   "q": "Q1"
+  },
+  {
+   "id": "jose-luis-dalmau-santiago",
+   "p": "José Luis Dalmau Santiago",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-10-01",
+   "m": "Telemundo PR",
+   "tm": "local",
+   "t": "Federales arrestan a exayudante de senador PPD por explotación infantil",
+   "h": "Agentes federales arrestaron a un empleado del Senado que fue ayudante especial del senador. La noticia menciona al senador solo como antiguo patrono del arrestado.",
+   "pq": "La noticia no reporta acusación, investigación ni acto del senador; el proceso es contra otra persona.",
+   "l": "Artículo leído",
+   "u": "https://www.telemundopr.com/noticias/puerto-rico/federales-arrestan-a-exayudante-de-senador-ppd-por-explotacion-infantil/2848759/",
+   "q": "Q2"
+  }
+ ],
+ "rn": {
+  "g": 5,
+  "neg": 0,
+  "negof": 0,
+  "pos": 1,
+  "inf": 4,
+  "loc": 5,
+  "intl": 0
+ },
+ "candidato": null,
+ "sutra_id": "898"
+}

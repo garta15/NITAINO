@@ -1,0 +1,1011 @@
+{
+ "proyecto": "tupolitico-pr",
+ "actualizado": "2026-12-18",
+ "corte": "2026-12-18",
+ "cortes": {
+  "senado": "2026-12-15",
+  "donativos": "2026-12-16",
+  "compromisos": "2026-12-16",
+  "cruces": "2026-12-17",
+  "apellidos": "2026-12-18",
+  "noticias": "2026-12-18"
+ },
+ "ventana": {
+  "desde": "2025-01-02",
+  "hasta": "2026-12-17"
+ },
+ "est": {
+  "senadores": 28,
+  "medidas": 3009,
+  "ps": 1854,
+  "aprob": 770,
+  "leyes": 240,
+  "compromisos": 45,
+  "noticias": 290,
+  "casos": 12,
+  "politicos": 32,
+  "dias": 155
+ },
+ "politicos": [
+  {
+   "id": "ada-alvarez-conde",
+   "nombre": "Ada Álvarez Conde",
+   "orden": "Álvarez Conde, Ada",
+   "partido": "PPD",
+   "cargo": "Senadora",
+   "grupo": "senado",
+   "escano": "Acumulación",
+   "cand": false,
+   "m": {
+    "autor": 181,
+    "ps": 113,
+    "coautor": 97,
+    "aprob": 26,
+    "leyes": 2,
+    "asist": 94.2,
+    "punt": 61.1
+   },
+   "rn": {
+    "g": 10,
+    "neg": 0,
+    "negof": 0,
+    "pos": 3,
+    "inf": 7,
+    "loc": 10,
+    "intl": 0
+   },
+   "don": {
+    "n": 4,
+    "m": 7700
+   }
+  },
+  {
+   "id": "jamie-barlucea-rodriguez",
+   "nombre": "Jamie Barlucea Rodríguez",
+   "orden": "Barlucea Rodríguez, Jamie",
+   "partido": "PNP",
+   "cargo": "Senadora",
+   "grupo": "senado",
+   "escano": "Distrito V (Ponce)",
+   "cand": false,
+   "m": {
+    "autor": 100,
+    "ps": 47,
+    "coautor": 172,
+    "aprob": 15,
+    "leyes": 4,
+    "asist": 94.2,
+    "punt": 53.2
+   },
+   "rn": {
+    "g": 9,
+    "neg": 0,
+    "negof": 0,
+    "pos": 3,
+    "inf": 6,
+    "loc": 9,
+    "intl": 0
+   },
+   "don": {
+    "n": 3,
+    "m": 3500
+   }
+  },
+  {
+   "id": "luis-daniel-colon-la-santa",
+   "nombre": "Luis Daniel Colón La Santa",
+   "orden": "Colón La Santa, Luis Daniel",
+   "partido": "PNP",
+   "cargo": "Senador",
+   "grupo": "senado",
+   "escano": "Distrito VII (Humacao)",
+   "cand": false,
+   "m": {
+    "autor": 22,
+    "ps": 10,
+    "coautor": 256,
+    "aprob": 5,
+    "leyes": 1,
+    "asist": 98.7,
+    "punt": 28.2
+   },
+   "rn": {
+    "g": 9,
+    "neg": 0,
+    "negof": 0,
+    "pos": 1,
+    "inf": 8,
+    "loc": 9,
+    "intl": 0
+   },
+   "don": {
+    "n": 18,
+    "m": 30323.34
+   }
+  },
+  {
+   "id": "jose-luis-dalmau-santiago",
+   "nombre": "José Luis Dalmau Santiago",
+   "orden": "Dalmau Santiago, José L.",
+   "partido": "PPD",
+   "cargo": "Senador",
+   "grupo": "senado",
+   "escano": "Acumulación",
+   "cand": false,
+   "m": {
+    "autor": 91,
+    "ps": 48,
+    "coautor": 12,
+    "aprob": 10,
+    "leyes": 2,
+    "asist": 86.5,
+    "punt": 34.7
+   },
+   "rn": {
+    "g": 5,
+    "neg": 0,
+    "negof": 0,
+    "pos": 1,
+    "inf": 4,
+    "loc": 5,
+    "intl": 0
+   },
+   "don": {
+    "n": 178,
+    "m": 342871.43
+   }
+  },
+  {
+   "id": "hector-gabriel-gonzalez-lopez",
+   "nombre": "Héctor Gabriel González López",
+   "orden": "González López, Héctor Gabriel",
+   "partido": "PNP",
+   "cargo": "Senador",
+   "grupo": "senado",
+   "escano": "Distrito III (Arecibo)",
+   "cand": false,
+   "m": {
+    "autor": 62,
+    "ps": 26,
+    "coautor": 189,
+    "aprob": 12,
+    "leyes": 3,
+    "asist": 99.4,
+    "punt": 51.4
+   },
+   "rn": {
+    "g": 4,
+    "neg": 0,
+    "negof": 0,
+    "pos": 0,
+    "inf": 4,
+    "loc": 4,
+    "intl": 0
+   },
+   "don": {
+    "n": 23,
+    "m": 30450
+   }
+  },
+  {
+   "id": "adrian-gonzalez-costa",
+   "nombre": "Adrián González Costa",
+   "orden": "González Costa, Adrián",
+   "partido": "PIP",
+   "cargo": "Senador",
+   "grupo": "senado",
+   "escano": "Acumulación",
+   "cand": false,
+   "m": {
+    "autor": 167,
+    "ps": 87,
+    "coautor": 6,
+    "aprob": 8,
+    "leyes": 1,
+    "asist": 96.1,
+    "punt": 44
+   },
+   "rn": {
+    "g": 8,
+    "neg": 0,
+    "negof": 0,
+    "pos": 0,
+    "inf": 8,
+    "loc": 8,
+    "intl": 0
+   },
+   "don": {
+    "n": 10,
+    "m": 24350
+   }
+  },
+  {
+   "id": "marially-gonzalez-huertas",
+   "nombre": "Marially González Huertas",
+   "orden": "González Huertas, Marially",
+   "partido": "PPD",
+   "cargo": "Senadora",
+   "grupo": "senado",
+   "escano": "Distrito V (Ponce)",
+   "cand": false,
+   "m": {
+    "autor": 70,
+    "ps": 28,
+    "coautor": 16,
+    "aprob": 8,
+    "leyes": 1,
+    "asist": 94.2,
+    "punt": 24.6
+   },
+   "rn": {
+    "g": 8,
+    "neg": 0,
+    "negof": 0,
+    "pos": 1,
+    "inf": 7,
+    "loc": 7,
+    "intl": 1
+   },
+   "don": {
+    "n": 29,
+    "m": 46405
+   }
+  },
+  {
+   "id": "luis-javier-hernandez-ortiz",
+   "nombre": "Luis Javier Hernández Ortiz",
+   "orden": "Hernández Ortiz, Luis Javier",
+   "partido": "PPD",
+   "cargo": "Senador",
+   "grupo": "senado",
+   "escano": "Acumulación",
+   "cand": false,
+   "m": {
+    "autor": 99,
+    "ps": 41,
+    "coautor": 28,
+    "aprob": 9,
+    "leyes": 1,
+    "asist": 96.8,
+    "punt": 40.8
+   },
+   "rn": {
+    "g": 10,
+    "neg": 0,
+    "negof": 0,
+    "pos": 0,
+    "inf": 10,
+    "loc": 10,
+    "intl": 0
+   },
+   "don": {
+    "n": 0,
+    "m": 0
+   }
+  },
+  {
+   "id": "marissa-jimenez-santoni",
+   "nombre": "Marissa Jiménez Santoni",
+   "orden": "Jiménez Santoni, Marissa",
+   "partido": "PNP",
+   "cargo": "Senadora",
+   "grupo": "senado",
+   "escano": "Distrito VIII (Carolina)",
+   "cand": false,
+   "m": {
+    "autor": 73,
+    "ps": 25,
+    "coautor": 31,
+    "aprob": 16,
+    "leyes": 3,
+    "asist": 96.8,
+    "punt": 50
+   },
+   "rn": {
+    "g": 9,
+    "neg": 0,
+    "negof": 0,
+    "pos": 1,
+    "inf": 8,
+    "loc": 9,
+    "intl": 0
+   },
+   "don": {
+    "n": 44,
+    "m": 67850
+   }
+  },
+  {
+   "id": "gregorio-matias-rosario",
+   "nombre": "Gregorio Matías Rosario",
+   "orden": "Matías Rosario, Gregorio B.",
+   "partido": "PNP",
+   "cargo": "Senador",
+   "grupo": "senado",
+   "escano": "Acumulación",
+   "cand": false,
+   "m": {
+    "autor": 66,
+    "ps": 41,
+    "coautor": 128,
+    "aprob": 24,
+    "leyes": 7,
+    "asist": 98.7,
+    "punt": 69.9
+   },
+   "rn": {
+    "g": 9,
+    "neg": 0,
+    "negof": 0,
+    "pos": 2,
+    "inf": 7,
+    "loc": 9,
+    "intl": 0
+   },
+   "don": {
+    "n": 68,
+    "m": 108489.85
+   }
+  },
+  {
+   "id": "eliezer-molina-perez",
+   "nombre": "Eliezer Molina Pérez",
+   "orden": "Molina Pérez, Eliezer",
+   "partido": "Independiente",
+   "cargo": "Senador",
+   "grupo": "senado",
+   "escano": "Acumulación",
+   "cand": true,
+   "m": {
+    "autor": 24,
+    "ps": 3,
+    "coautor": 19,
+    "aprob": 1,
+    "leyes": 0,
+    "asist": 92.3,
+    "punt": 5.6
+   },
+   "rn": {
+    "g": 11,
+    "neg": 2,
+    "negof": 1,
+    "pos": 0,
+    "inf": 9,
+    "loc": 10,
+    "intl": 1
+   },
+   "don": {
+    "n": 0,
+    "m": 0
+   }
+  },
+  {
+   "id": "juan-oscar-morales-rodriguez",
+   "nombre": "Juan Oscar Morales Rodríguez",
+   "orden": "Morales Rodríguez, Juan Oscar",
+   "partido": "PNP",
+   "cargo": "Senador",
+   "grupo": "senado",
+   "escano": "Distrito I (San Juan)",
+   "cand": false,
+   "m": {
+    "autor": 59,
+    "ps": 35,
+    "coautor": 14,
+    "aprob": 23,
+    "leyes": 8,
+    "asist": 95.5,
+    "punt": 59.7
+   },
+   "rn": {
+    "g": 10,
+    "neg": 0,
+    "negof": 0,
+    "pos": 2,
+    "inf": 8,
+    "loc": 9,
+    "intl": 1
+   },
+   "don": {
+    "n": 28,
+    "m": 36300
+   }
+  },
+  {
+   "id": "nitza-moran-trinidad",
+   "nombre": "Nitza Morán Trinidad",
+   "orden": "Moran Trinidad, Nitza",
+   "partido": "PNP",
+   "cargo": "Senadora",
+   "grupo": "senado",
+   "escano": "Distrito I (San Juan)",
+   "cand": false,
+   "m": {
+    "autor": 83,
+    "ps": 62,
+    "coautor": 25,
+    "aprob": 34,
+    "leyes": 11,
+    "asist": 84.5,
+    "punt": 64.3
+   },
+   "rn": {
+    "g": 10,
+    "neg": 0,
+    "negof": 0,
+    "pos": 1,
+    "inf": 9,
+    "loc": 10,
+    "intl": 0
+   },
+   "don": {
+    "n": 29,
+    "m": 48390
+   }
+  },
+  {
+   "id": "migdalia-padilla-alvelo",
+   "nombre": "Migdalia Padilla Alvelo",
+   "orden": "Padilla Alvelo, Migdalia",
+   "partido": "PNP",
+   "cargo": "Senadora",
+   "grupo": "senado",
+   "escano": "Distrito II (Bayamón)",
+   "cand": false,
+   "m": {
+    "autor": 32,
+    "ps": 14,
+    "coautor": 53,
+    "aprob": 8,
+    "leyes": 2,
+    "asist": 95.5,
+    "punt": 28.2
+   },
+   "rn": {
+    "g": 7,
+    "neg": 0,
+    "negof": 0,
+    "pos": 0,
+    "inf": 7,
+    "loc": 7,
+    "intl": 0
+   },
+   "don": {
+    "n": 14,
+    "m": 18100
+   }
+  },
+  {
+   "id": "brenda-perez-soto",
+   "nombre": "Brenda Pérez Soto",
+   "orden": "Pérez Soto, Brenda",
+   "partido": "PNP",
+   "cargo": "Senadora",
+   "grupo": "senado",
+   "escano": "Distrito III (Arecibo)",
+   "cand": false,
+   "m": {
+    "autor": 56,
+    "ps": 28,
+    "coautor": 274,
+    "aprob": 15,
+    "leyes": 1,
+    "asist": 92.9,
+    "punt": 30.1
+   },
+   "rn": {
+    "g": 12,
+    "neg": 0,
+    "negof": 0,
+    "pos": 2,
+    "inf": 10,
+    "loc": 12,
+    "intl": 0
+   },
+   "don": {
+    "n": 9,
+    "m": 12520.01
+   }
+  },
+  {
+   "id": "wilmer-reyes-berrios",
+   "nombre": "Wilmer Reyes Berríos",
+   "orden": "Reyes Berríos, Wilmer",
+   "partido": "PNP",
+   "cargo": "Senador",
+   "grupo": "senado",
+   "escano": "Distrito VI (Guayama)",
+   "cand": false,
+   "m": {
+    "autor": 67,
+    "ps": 28,
+    "coautor": 335,
+    "aprob": 18,
+    "leyes": 2,
+    "asist": 96.8,
+    "punt": 50.9
+   },
+   "rn": {
+    "g": 11,
+    "neg": 0,
+    "negof": 0,
+    "pos": 3,
+    "inf": 8,
+    "loc": 11,
+    "intl": 0
+   },
+   "don": {
+    "n": 18,
+    "m": 21000
+   }
+  },
+  {
+   "id": "carmelo-rios-santiago",
+   "nombre": "Carmelo Ríos Santiago",
+   "orden": "Rios Santiago, Carmelo J.",
+   "partido": "PNP",
+   "cargo": "Senador",
+   "grupo": "senado",
+   "escano": "Distrito II (Bayamón)",
+   "cand": false,
+   "m": {
+    "autor": 106,
+    "ps": 73,
+    "coautor": 21,
+    "aprob": 37,
+    "leyes": 10,
+    "asist": 91,
+    "punt": 68.1
+   },
+   "rn": {
+    "g": 7,
+    "neg": 0,
+    "negof": 0,
+    "pos": 1,
+    "inf": 6,
+    "loc": 7,
+    "intl": 0
+   },
+   "don": {
+    "n": 230,
+    "m": 427120.07
+   }
+  },
+  {
+   "id": "thomas-rivera-schatz",
+   "nombre": "Thomas Rivera Schatz",
+   "orden": "Rivera Schatz, Thomas",
+   "partido": "PNP",
+   "cargo": "Senador, presidente del Senado",
+   "grupo": "senado",
+   "escano": "Acumulación",
+   "cand": true,
+   "m": {
+    "autor": 505,
+    "ps": 411,
+    "coautor": 1,
+    "aprob": 275,
+    "leyes": 134,
+    "asist": 98.7,
+    "punt": 97.2
+   },
+   "rn": {
+    "g": 12,
+    "neg": 0,
+    "negof": 0,
+    "pos": 1,
+    "inf": 11,
+    "loc": 11,
+    "intl": 1
+   },
+   "don": {
+    "n": 1612,
+    "m": 3270649
+   }
+  },
+  {
+   "id": "joanne-rodriguez-veve",
+   "nombre": "Joanne Rodríguez Veve",
+   "orden": "Rodríguez Veve, Joanne",
+   "partido": "Independiente",
+   "cargo": "Senadora",
+   "grupo": "senado",
+   "escano": "Acumulación",
+   "cand": false,
+   "m": {
+    "autor": 54,
+    "ps": 38,
+    "coautor": 40,
+    "aprob": 15,
+    "leyes": 4,
+    "asist": 91.6,
+    "punt": 42.6
+   },
+   "rn": {
+    "g": 11,
+    "neg": 0,
+    "negof": 0,
+    "pos": 1,
+    "inf": 10,
+    "loc": 9,
+    "intl": 2
+   },
+   "don": {
+    "n": 51,
+    "m": 98809.45
+   }
+  },
+  {
+   "id": "karen-roman-rodriguez",
+   "nombre": "Karen Román Rodríguez",
+   "orden": "Román Rodríguez, Karen",
+   "partido": "PNP",
+   "cargo": "Senadora",
+   "grupo": "senado",
+   "escano": "Distrito IV (Aguadilla)",
+   "cand": false,
+   "m": {
+    "autor": 54,
+    "ps": 26,
+    "coautor": 218,
+    "aprob": 15,
+    "leyes": 2,
+    "asist": 95.5,
+    "punt": 40.3
+   },
+   "rn": {
+    "g": 11,
+    "neg": 0,
+    "negof": 0,
+    "pos": 1,
+    "inf": 10,
+    "loc": 9,
+    "intl": 2
+   },
+   "don": {
+    "n": 7,
+    "m": 9200
+   }
+  },
+  {
+   "id": "jeison-rosa-ramos",
+   "nombre": "Jeison Rosa Ramos",
+   "orden": "Rosa Ramos, Jeison",
+   "partido": "PNP",
+   "cargo": "Senador",
+   "grupo": "senado",
+   "escano": "Distrito IV (Aguadilla)",
+   "cand": false,
+   "m": {
+    "autor": 94,
+    "ps": 62,
+    "coautor": 276,
+    "aprob": 30,
+    "leyes": 8,
+    "asist": 94.8,
+    "punt": 70.3
+   },
+   "rn": {
+    "g": 12,
+    "neg": 0,
+    "negof": 0,
+    "pos": 3,
+    "inf": 9,
+    "loc": 12,
+    "intl": 0
+   },
+   "don": {
+    "n": 17,
+    "m": 20150
+   }
+  },
+  {
+   "id": "hector-sanchez-alvarez",
+   "nombre": "Héctor Sánchez Álvarez",
+   "orden": "Sánchez Alvarez, Héctor",
+   "partido": "PNP",
+   "cargo": "Senador",
+   "grupo": "senado",
+   "escano": "Distrito VIII (Carolina)",
+   "cand": false,
+   "m": {
+    "autor": 92,
+    "ps": 45,
+    "coautor": 152,
+    "aprob": 28,
+    "leyes": 7,
+    "asist": 100,
+    "punt": 77.3
+   },
+   "rn": {
+    "g": 9,
+    "neg": 5,
+    "negof": 1,
+    "pos": 0,
+    "inf": 4,
+    "loc": 9,
+    "intl": 0
+   },
+   "don": {
+    "n": 20,
+    "m": 27095
+   }
+  },
+  {
+   "id": "maria-de-lourdes-santiago-negron",
+   "nombre": "María de Lourdes Santiago Negrón",
+   "orden": "Santiago Negrón, María de L.",
+   "partido": "PIP",
+   "cargo": "Senadora",
+   "grupo": "senado",
+   "escano": "Acumulación",
+   "cand": false,
+   "m": {
+    "autor": 167,
+    "ps": 88,
+    "coautor": 6,
+    "aprob": 9,
+    "leyes": 1,
+    "asist": 91,
+    "punt": 34.3
+   },
+   "rn": {
+    "g": 8,
+    "neg": 0,
+    "negof": 0,
+    "pos": 0,
+    "inf": 8,
+    "loc": 7,
+    "intl": 1
+   },
+   "don": {
+    "n": 36,
+    "m": 77250
+   }
+  },
+  {
+   "id": "jose-a-santiago-rivera",
+   "nombre": "José A. Santiago Rivera",
+   "orden": "Santiago Rivera, José A.",
+   "partido": "PPD",
+   "cargo": "Senador",
+   "grupo": "senado",
+   "escano": "Acumulación",
+   "cand": false,
+   "m": {
+    "autor": 65,
+    "ps": 28,
+    "coautor": 45,
+    "aprob": 9,
+    "leyes": 0,
+    "asist": 92.3,
+    "punt": 19
+   },
+   "rn": {
+    "g": 6,
+    "neg": 0,
+    "negof": 0,
+    "pos": 0,
+    "inf": 6,
+    "loc": 6,
+    "intl": 0
+   },
+   "don": {
+    "n": 0,
+    "m": 0
+   }
+  },
+  {
+   "id": "rafael-santos-ortiz",
+   "nombre": "Rafael Santos Ortiz",
+   "orden": "Santos Ortiz, Rafael",
+   "partido": "PNP",
+   "cargo": "Senador",
+   "grupo": "senado",
+   "escano": "Distrito VI (Guayama)",
+   "cand": false,
+   "m": {
+    "autor": 47,
+    "ps": 24,
+    "coautor": 277,
+    "aprob": 14,
+    "leyes": 3,
+    "asist": 93.5,
+    "punt": 33.3
+   },
+   "rn": {
+    "g": 9,
+    "neg": 0,
+    "negof": 0,
+    "pos": 3,
+    "inf": 6,
+    "loc": 9,
+    "intl": 0
+   },
+   "don": {
+    "n": 16,
+    "m": 18536
+   }
+  },
+  {
+   "id": "roxanna-soto-aguilu",
+   "nombre": "Roxanna Soto Aguilú",
+   "orden": "Soto Aguilú, Roxanna I.",
+   "partido": "PNP",
+   "cargo": "Senadora",
+   "grupo": "senado",
+   "escano": "Acumulación",
+   "cand": false,
+   "m": {
+    "autor": 419,
+    "ps": 313,
+    "coautor": 31,
+    "aprob": 32,
+    "leyes": 2,
+    "asist": 94.2,
+    "punt": 64.8
+   },
+   "rn": {
+    "g": 9,
+    "neg": 1,
+    "negof": 1,
+    "pos": 0,
+    "inf": 8,
+    "loc": 9,
+    "intl": 0
+   },
+   "don": {
+    "n": 1,
+    "m": 1155.14
+   }
+  },
+  {
+   "id": "wanda-soto-tolentino",
+   "nombre": "Wanda Soto Tolentino",
+   "orden": "Soto Tolentino, Wanda",
+   "partido": "PNP",
+   "cargo": "Senadora",
+   "grupo": "senado",
+   "escano": "Distrito VII (Humacao)",
+   "cand": false,
+   "m": {
+    "autor": 62,
+    "ps": 42,
+    "coautor": 52,
+    "aprob": 24,
+    "leyes": 10,
+    "asist": 96.8,
+    "punt": 71.8
+   },
+   "rn": {
+    "g": 8,
+    "neg": 0,
+    "negof": 0,
+    "pos": 2,
+    "inf": 6,
+    "loc": 8,
+    "intl": 0
+   },
+   "don": {
+    "n": 24,
+    "m": 52822.76
+   }
+  },
+  {
+   "id": "angel-toledo-lopez",
+   "nombre": "Ángel Toledo López",
+   "orden": "Toledo López, Ángel",
+   "partido": "PNP",
+   "cargo": "Senador",
+   "grupo": "senado",
+   "escano": "Acumulación",
+   "cand": false,
+   "m": {
+    "autor": 92,
+    "ps": 68,
+    "coautor": 71,
+    "aprob": 50,
+    "leyes": 10,
+    "asist": 96.8,
+    "punt": 84.3
+   },
+   "rn": {
+    "g": 9,
+    "neg": 0,
+    "negof": 0,
+    "pos": 1,
+    "inf": 8,
+    "loc": 9,
+    "intl": 0
+   },
+   "don": {
+    "n": 93,
+    "m": 165318.34
+   }
+  },
+  {
+   "id": "jenniffer-gonzalez-colon",
+   "nombre": "Jenniffer González Colón",
+   "orden": "Jenniffer González Colón",
+   "partido": "PNP",
+   "cargo": "Gobernadora (desde 2-ene-2025)",
+   "grupo": "gobernadora",
+   "escano": null,
+   "cand": true,
+   "m": null,
+   "rn": {
+    "g": 12,
+    "neg": 1,
+    "negof": 0,
+    "pos": 1,
+    "inf": 10,
+    "loc": 9,
+    "intl": 3
+   },
+   "don": null
+  },
+  {
+   "id": "pablo-jose-hernandez-rivera",
+   "nombre": "Pablo José Hernández Rivera",
+   "orden": "Pablo José Hernández Rivera",
+   "partido": "PPD",
+   "cargo": "Comisionado Residente en Washington y presidente del PPD",
+   "grupo": "otro",
+   "escano": null,
+   "cand": true,
+   "m": null,
+   "rn": {
+    "g": 13,
+    "neg": 1,
+    "negof": 0,
+    "pos": 0,
+    "inf": 12,
+    "loc": 10,
+    "intl": 3
+   },
+   "don": null
+  },
+  {
+   "id": "juan-dalmau-ramirez",
+   "nombre": "Juan Dalmau Ramírez",
+   "orden": "Juan Dalmau Ramírez",
+   "partido": "PIP",
+   "cargo": "Secretario general del PIP; sin cargo electivo",
+   "grupo": "otro",
+   "escano": null,
+   "cand": true,
+   "m": null,
+   "rn": {
+    "g": 7,
+    "neg": 0,
+    "negof": 0,
+    "pos": 0,
+    "inf": 7,
+    "loc": 6,
+    "intl": 1
+   },
+   "don": null
+  },
+  {
+   "id": "jesus-manuel-ortiz",
+   "nombre": "Jesús Manuel Ortiz",
+   "orden": "Jesús Manuel Ortiz",
+   "partido": "PPD",
+   "cargo": "Sin cargo electivo; abogado y consultor",
+   "grupo": "otro",
+   "escano": null,
+   "cand": true,
+   "m": null,
+   "rn": {
+    "g": 5,
+    "neg": 0,
+    "negof": 0,
+    "pos": 0,
+    "inf": 5,
+    "loc": 5,
+    "intl": 0
+   },
+   "don": null
+  }
+ ]
+}

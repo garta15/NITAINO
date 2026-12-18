@@ -1,0 +1,256 @@
+{
+ "id": "jose-a-santiago-rivera",
+ "nombre": "José A. Santiago Rivera",
+ "partido": "PPD",
+ "cargo": "Senador",
+ "grupo": "senado",
+ "escano": "Acumulación",
+ "orden": "Santiago Rivera, José A.",
+ "medidor": {
+  "autor": 65,
+  "ps": 28,
+  "otras": 37,
+  "coautor": 45,
+  "aprob": 9,
+  "leyes": 0,
+  "dias": 155,
+  "presente": 143,
+  "ausente": 12,
+  "asist": 92.3,
+  "pct_aprob": 13.8,
+  "pctl": {
+   "asist": 20.4,
+   "ps": 31.5,
+   "aprob": 22.2,
+   "leyes": 1.9
+  },
+  "punt": 19,
+  "rcs": 11,
+  "rs": 23,
+  "informe": 10,
+  "f": {
+   "autor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=900&include_autor=true",
+   "coautor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=900&include_co_autor=true",
+   "ps": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=900&include_autor=true&tipo_medida=5",
+   "aprob": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=900&include_autor=true&evento=163",
+   "leyes": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=900&include_autor=true&evento=210",
+   "asist": "http://senado.pr.gov/document_vault/asistencia_senadores/",
+   "rcs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=900&include_autor=true&tipo_medida=8",
+   "rs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=900&include_autor=true&tipo_medida=11"
+  },
+  "f_asist_txt": "senado.pr.gov, 4 PDF de asistencia de las sesiones ordinarias",
+  "corte": "2026-12-15"
+ },
+ "asistencia": [
+  {
+   "sesion": "1ra Ordinaria",
+   "desde": "2025-01-13",
+   "hasta": "2025-06-30",
+   "dias": 48,
+   "presente": 44,
+   "ausente": 4,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Primera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "2da Ordinaria",
+   "desde": "2025-08-18",
+   "hasta": "2025-11-18",
+   "dias": 27,
+   "presente": 25,
+   "ausente": 2,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Segunda-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "3ra Ordinaria",
+   "desde": "2026-01-12",
+   "hasta": "2026-06-30",
+   "dias": 52,
+   "presente": 49,
+   "ausente": 3,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Tercera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "4ta Ordinaria",
+   "desde": "2026-08-17",
+   "hasta": "2026-11-17",
+   "dias": 28,
+   "presente": 25,
+   "ausente": 3,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Cuarta-Sesin-Ordinaria.pdf"
+  }
+ ],
+ "beneficiarios": {
+  "leyes": 0,
+  "cats": {
+   "Individuos y familias": 0,
+   "Pequeños negocios": 0,
+   "Grandes empresas o inversionistas": 0,
+   "Gobierno y administración": 0,
+   "Mixto o no claro": 0
+  },
+  "fuente": "SUTRA, títulos de leyes PS 2025-2028; clasificación de prueba",
+  "corte": "2026-12-16"
+ },
+ "leyes": [
+  {
+   "medida": "PS0566",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155212",
+   "cat": "Gobierno y administración",
+   "razon": "Fondo de servicios esenciales y responsabilidad fiscal municipal"
+  },
+  {
+   "medida": "PS0626",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155877",
+   "cat": "Gobierno y administración",
+   "razon": "Certificaciones de deuda automáticas para presupuestos municipales"
+  }
+ ],
+ "donativos": {
+  "comite": null,
+  "n19": 0,
+  "m19": 0,
+  "n23": 0,
+  "m23": 0,
+  "n25": 0,
+  "m25": 0,
+  "nEnt": 0,
+  "mEnt": 0,
+  "nota": "La OCE solo muestra un comité de antes de la transferencia de candidatura; no se sumó. Solo donativos al comité de candidato con $1,000 o más, incluidas aportaciones y préstamos del propio candidato; no incluye patronos de donantes. Sin relación de causa.",
+  "fuente": "OCE, Consulta de donantes (serviciosenlinea.oce.pr.gov/PublishedDonor/Search), pestaña 2019 en adelante, donativos de $1,000 o más",
+  "corte": "2026-12-16",
+  "entidades": []
+ },
+ "apellidos": null,
+ "negocios": [
+  {
+   "grupo": "Sin hallazgo",
+   "base": "No se halló negocio ni ingreso propio en las fuentes revisadas, así que no hay nada que cruzar.",
+   "politico": "Santiago Rivera, José A.",
+   "ids": [
+    "jose-a-santiago-rivera"
+   ],
+   "partido": "PPD",
+   "negocio": "Ninguno encontrado",
+   "tipo": "sin hallazgo",
+   "rol": null,
+   "fuente_tipo": "prensa (CPI / Metro); OEG; Registro de Corporaciones (bloqueado)",
+   "fuentes": [
+    "https://periodismoinvestigativo.com/2026/05/senadores-ingresos-adicionales-puerto-rico/",
+    "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra/"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "No aplica",
+   "donativo": "No aplica",
+   "abst": "Ninguna con razón de interés encontrada (prensa 2025-2026 y 2 actas leídas).",
+   "nota": "CPI (19-may-2026) dice que 7 de 28 senadores reportaron ingresos extra en 2025; este(a) senador(a) no está entre los 7. La nota de CPI solo lo(a) menciona por dietas (pensionado/a).",
+   "corte": "2026-12-17"
+  }
+ ],
+ "cruces": [],
+ "vinculos": [],
+ "noticias": [
+  {
+   "id": "jose-a-santiago-rivera",
+   "p": "José A. Santiago Rivera",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2025-05-16",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Encaminada la medida para otorgar el 1% del presupuesto general a municipios",
+   "h": "El senador es autor del P. del S. 566, que crearía un fondo para municipios con el 1% del presupuesto general; la nota no confirma aprobación.",
+   "pq": "Medida radicada en trámite, sin resultado aún.",
+   "l": "Artículo leído",
+   "u": "https://www.noticel.com/legislatura/ahora/top-stories/20250516/encaminada-la-medida-para-otorgar-el-1-del-presupuesto-general-a-municipios/",
+   "q": "Q1"
+  },
+  {
+   "id": "jose-a-santiago-rivera",
+   "p": "José A. Santiago Rivera",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-11-23",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Senador propone eximir del impuesto al inventario al 94 por ciento de los comercios",
+   "h": "El senador propuso que se estudie eximir del impuesto al inventario a comercios con ventas de hasta $5 millones, protegiendo los ingresos municipales.",
+   "pq": "Propuesta sin resultado reportado.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/noticias/20251123/senador-propone-eximir-del-impuesto-al-inventario-al-94-por-ciento-de-los-comercios/",
+   "q": "Q1"
+  },
+  {
+   "id": "jose-a-santiago-rivera",
+   "p": "José A. Santiago Rivera",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-04-21",
+   "m": "News is My Business",
+   "tm": "local",
+   "t": "Senate measure would extend review of Puerto Rico Municipal Management Office",
+   "h": "El senador radicó la R. del S. 486 para extender el plazo de la Comisión de Asuntos Municipales en su estudio de la Oficina de Gerencia Municipal.",
+   "pq": "Medida radicada, sin resultado.",
+   "l": "Artículo leído",
+   "u": "https://newsismybusiness.com/senate-measure-would-extend-review-of-puerto-rico-municipal-management-office/",
+   "q": "Q1"
+  },
+  {
+   "id": "jose-a-santiago-rivera",
+   "p": "José A. Santiago Rivera",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-04-27",
+   "m": "NotiUno",
+   "tm": "local",
+   "t": "Populares exigen renuncia de secretaria de la Familia",
+   "h": "El senador, junto a otros legisladores del PPD, pidió la renuncia de la secretaria de la Familia, Suzanne Roig, y que rinda cuentas, citando una investigación del Departamento de Salud.",
+   "pq": "Declaración y reclamo político; sin resultado reportado.",
+   "l": "Artículo leído",
+   "u": "https://www.notiuno.com/noticias/gobierno-y-politica/populares-exigen-renuncia-de-secretaria-de-la-familia/article_d02b66b8-7ce6-4011-af37-a53f40922ec3.html",
+   "q": "Q1"
+  },
+  {
+   "id": "jose-a-santiago-rivera",
+   "p": "José A. Santiago Rivera",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-08-25",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Senado prohíbe el ‘voceteo’ para música, pero no para propaganda política o religiosa",
+   "h": "El Senado aprobó el P. de la C. 911 el 24-ago-2026; el senador votó en contra junto a otros cuatro.",
+   "pq": "Voto registrado; sin resultado atribuido a él.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/noticias/20260825/senado-prohibe-el-voceteo-para-musica-pero-no-para-propaganda-politica-o-religiosa/",
+   "q": "Q1"
+  },
+  {
+   "id": "jose-a-santiago-rivera",
+   "p": "José A. Santiago Rivera",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-11-13",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Senado aprueba prohibir atletas trans en el deporte escolar aunque nadie ha reportado casos",
+   "h": "El Senado aprobó el P. de la C. 164; el senador votó en contra.",
+   "pq": "Voto registrado; la nota no atribuye a su voto un resultado para el pueblo.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/noticias/20261113/senado-aprueba-prohibir-atletas-trans-en-el-deporte-escolar-aunque-nadie-ha-reportado-casos/",
+   "q": "Q1"
+  }
+ ],
+ "rn": {
+  "g": 6,
+  "neg": 0,
+  "negof": 0,
+  "pos": 0,
+  "inf": 6,
+  "loc": 6,
+  "intl": 0
+ },
+ "candidato": null,
+ "sutra_id": "900"
+}

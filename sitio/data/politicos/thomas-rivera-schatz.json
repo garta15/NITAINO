@@ -1,0 +1,1618 @@
+{
+ "id": "thomas-rivera-schatz",
+ "nombre": "Thomas Rivera Schatz",
+ "partido": "PNP",
+ "cargo": "Senador, presidente del Senado",
+ "grupo": "senado",
+ "escano": "Acumulación",
+ "orden": "Rivera Schatz, Thomas",
+ "medidor": {
+  "autor": 505,
+  "ps": 411,
+  "otras": 94,
+  "coautor": 1,
+  "aprob": 275,
+  "leyes": 134,
+  "dias": 155,
+  "presente": 153,
+  "ausente": 2,
+  "asist": 98.7,
+  "pct_aprob": 54.5,
+  "pctl": {
+   "asist": 88.9,
+   "ps": 100,
+   "aprob": 100,
+   "leyes": 100
+  },
+  "punt": 97.2,
+  "rcs": 26,
+  "rs": 63,
+  "informe": 321,
+  "f": {
+   "autor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=896&include_autor=true",
+   "coautor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=896&include_co_autor=true",
+   "ps": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=896&include_autor=true&tipo_medida=5",
+   "aprob": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=896&include_autor=true&evento=163",
+   "leyes": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=896&include_autor=true&evento=210",
+   "asist": "http://senado.pr.gov/document_vault/asistencia_senadores/",
+   "rcs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=896&include_autor=true&tipo_medida=8",
+   "rs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=896&include_autor=true&tipo_medida=11"
+  },
+  "f_asist_txt": "senado.pr.gov, 4 PDF de asistencia de las sesiones ordinarias",
+  "corte": "2026-12-15"
+ },
+ "asistencia": [
+  {
+   "sesion": "1ra Ordinaria",
+   "desde": "2025-01-13",
+   "hasta": "2025-06-30",
+   "dias": 48,
+   "presente": 46,
+   "ausente": 2,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Primera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "2da Ordinaria",
+   "desde": "2025-08-18",
+   "hasta": "2025-11-18",
+   "dias": 27,
+   "presente": 27,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Segunda-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "3ra Ordinaria",
+   "desde": "2026-01-12",
+   "hasta": "2026-06-30",
+   "dias": 52,
+   "presente": 52,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Tercera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "4ta Ordinaria",
+   "desde": "2026-08-17",
+   "hasta": "2026-11-17",
+   "dias": 28,
+   "presente": 28,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Cuarta-Sesin-Ordinaria.pdf"
+  }
+ ],
+ "beneficiarios": {
+  "leyes": 134,
+  "cats": {
+   "Individuos y familias": 62,
+   "Pequeños negocios": 3,
+   "Grandes empresas o inversionistas": 6,
+   "Gobierno y administración": 52,
+   "Mixto o no claro": 11
+  },
+  "fuente": "SUTRA, títulos de leyes PS 2025-2028; clasificación de prueba",
+  "corte": "2026-12-16"
+ },
+ "leyes": [
+  {
+   "medida": "PS0001",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152385",
+   "cat": "Individuos y familias",
+   "razon": "Derecho de padres a la exención religiosa de vacunas y a información sobre vacunas"
+  },
+  {
+   "medida": "PS0002",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152387",
+   "cat": "Individuos y familias",
+   "razon": "Define derechos de padres y tutores en la educación de sus hijos"
+  },
+  {
+   "medida": "PS0003",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152388",
+   "cat": "Individuos y familias",
+   "razon": "Ley Keishla Madlane: cambia el Código Penal para proteger a víctimas"
+  },
+  {
+   "medida": "PS0004",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152390",
+   "cat": "Individuos y familias",
+   "razon": "Integra valores y ética al currículo escolar"
+  },
+  {
+   "medida": "PS0005",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152395",
+   "cat": "Individuos y familias",
+   "razon": "Admisión automática a la UPR para el 20% más alto de cada clase"
+  },
+  {
+   "medida": "PS0006",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152396",
+   "cat": "Individuos y familias",
+   "razon": "Reconoce licencias ocupacionales y profesionales de fuera a quienes vienen a trabajar"
+  },
+  {
+   "medida": "PS0012",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152401",
+   "cat": "Mixto o no claro",
+   "razon": "Más tiempo para declarar volumen de negocios al municipio; negocios de todo tamaño"
+  },
+  {
+   "medida": "PS0013",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152402",
+   "cat": "Mixto o no claro",
+   "razon": "Más tiempo para entregar estados financieros auditados; negocios que los deben rendir"
+  },
+  {
+   "medida": "PS0014",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152403",
+   "cat": "Individuos y familias",
+   "razon": "Prohíbe a operadores de apuestas recopilar datos para predecir a los jugadores"
+  },
+  {
+   "medida": "PS0018",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152407",
+   "cat": "Individuos y familias",
+   "razon": "Plazos de pago de multas municipales corren tras decidirse la revisión"
+  },
+  {
+   "medida": "PS0019",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152408",
+   "cat": "Grandes empresas o inversionistas",
+   "razon": "Extiende 30 años la exención sobre ingresos de alquiler residencial a arrendadores"
+  },
+  {
+   "medida": "PS0029",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152418",
+   "cat": "Individuos y familias",
+   "razon": "Amplía la carta de derechos de personas con VIH"
+  },
+  {
+   "medida": "PS0031",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152420",
+   "cat": "Individuos y familias",
+   "razon": "Uso del certificado de antecedentes penales para ejercer profesiones y rehabilitación"
+  },
+  {
+   "medida": "PS0033",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152422",
+   "cat": "Individuos y familias",
+   "razon": "Acompañamiento para pacientes de diálisis"
+  },
+  {
+   "medida": "PS0034",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152423",
+   "cat": "Individuos y familias",
+   "razon": "Programa de comunidades terapéuticas para confinados con adicción"
+  },
+  {
+   "medida": "PS0036",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152425",
+   "cat": "Gobierno y administración",
+   "razon": "Ajusta penas de la ley de pirotecnia al Código Penal"
+  },
+  {
+   "medida": "PS0037",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152426",
+   "cat": "Gobierno y administración",
+   "razon": "Ajusta penas de la ley de navegación al Código Penal"
+  },
+  {
+   "medida": "PS0039",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152428",
+   "cat": "Gobierno y administración",
+   "razon": "Ajusta penas de la ley de protección de animales al Código Penal"
+  },
+  {
+   "medida": "PS0040",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152430",
+   "cat": "Gobierno y administración",
+   "razon": "Ajusta penas de la ley de explosivos al Código Penal"
+  },
+  {
+   "medida": "PS0042",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152432",
+   "cat": "Gobierno y administración",
+   "razon": "Armoniza la ley de sentencia suspendida con el Código Penal"
+  },
+  {
+   "medida": "PS0043",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152433",
+   "cat": "Grandes empresas o inversionistas",
+   "razon": "Hospitales responden vicaria y no objetivamente por daños a pacientes"
+  },
+  {
+   "medida": "PS0044",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152434",
+   "cat": "Individuos y familias",
+   "razon": "Permite a la ciudadanía presentar querellas y recibir avisos por correo electrónico"
+  },
+  {
+   "medida": "PS0045",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152435",
+   "cat": "Individuos y familias",
+   "razon": "Excluye de responsabilidad penal a víctimas de trata humana"
+  },
+  {
+   "medida": "PS0048",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152437",
+   "cat": "Gobierno y administración",
+   "razon": "Cambia quién autoriza el levantamiento de cadáveres en Ciencias Forenses"
+  },
+  {
+   "medida": "PS0049",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152438",
+   "cat": "Gobierno y administración",
+   "razon": "Notificación de subastas municipales por correo electrónico"
+  },
+  {
+   "medida": "PS0050",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152599",
+   "cat": "Individuos y familias",
+   "razon": "Demandado en desahucio con aportaciones al inmueble puede pedir vía ordinaria"
+  },
+  {
+   "medida": "PS0051",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152439",
+   "cat": "Gobierno y administración",
+   "razon": "Protege borradores de peritos como producto del trabajo del abogado"
+  },
+  {
+   "medida": "PS0055",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152445",
+   "cat": "Individuos y familias",
+   "razon": "Define persona de edad avanzada en el Código Penal"
+  },
+  {
+   "medida": "PS0057",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152447",
+   "cat": "Individuos y familias",
+   "razon": "Delito por fraude en obras de costo más ganancia y resarcimiento a consumidores"
+  },
+  {
+   "medida": "PS0060",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152450",
+   "cat": "Gobierno y administración",
+   "razon": "Cambia la planilla informativa notarial"
+  },
+  {
+   "medida": "PS0061",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152535",
+   "cat": "Individuos y familias",
+   "razon": "Amplía la contratación de confinados como parte de su rehabilitación"
+  },
+  {
+   "medida": "PS0063",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152452",
+   "cat": "Individuos y familias",
+   "razon": "Refuerza el acceso a la información pública con penalidades"
+  },
+  {
+   "medida": "PS0064",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152453",
+   "cat": "Gobierno y administración",
+   "razon": "Ajusta penas de la ley de copia de grabaciones al Código Penal"
+  },
+  {
+   "medida": "PS0065",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152454",
+   "cat": "Individuos y familias",
+   "razon": "Permiso de tintes de cristales del carro dura cinco años"
+  },
+  {
+   "medida": "PS0066",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152455",
+   "cat": "Individuos y familias",
+   "razon": "Planes de pago más flexibles para multas de tránsito"
+  },
+  {
+   "medida": "PS0071",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152460",
+   "cat": "Gobierno y administración",
+   "razon": "Licencia con paga a empleados públicos para trabajar en la CEE"
+  },
+  {
+   "medida": "PS0077",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152472",
+   "cat": "Pequeños negocios",
+   "razon": "Autocertificación de permisos de uso para PYMES"
+  },
+  {
+   "medida": "PS0079",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152485",
+   "cat": "Gobierno y administración",
+   "razon": "Centraliza en OGPe los permisos de extracción de arena, grava y piedra"
+  },
+  {
+   "medida": "PS0081",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152488",
+   "cat": "Grandes empresas o inversionistas",
+   "razon": "Agiliza permisos: silencio de agencias cuenta como no objeción y recomendaciones no obligan"
+  },
+  {
+   "medida": "PS0082",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152490",
+   "cat": "Grandes empresas o inversionistas",
+   "razon": "Incluye el hidrógeno como energía renovable alterna"
+  },
+  {
+   "medida": "PS0083",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152491",
+   "cat": "Individuos y familias",
+   "razon": "Manejo de especies introducidas que amenazan especies nativas"
+  },
+  {
+   "medida": "PS0084",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152492",
+   "cat": "Gobierno y administración",
+   "razon": "Ajusta penas de la ley de violencia doméstica al Código Penal"
+  },
+  {
+   "medida": "PS0085",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152493",
+   "cat": "Individuos y familias",
+   "razon": "Incluye la amenaza de maltrato a mascotas como violencia doméstica"
+  },
+  {
+   "medida": "PS0088",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152496",
+   "cat": "Individuos y familias",
+   "razon": "Alfabetización en Braille para estudiantes ciegos"
+  },
+  {
+   "medida": "PS0090",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152502",
+   "cat": "Individuos y familias",
+   "razon": "Crea el Programa de Ayuda al Estudiante"
+  },
+  {
+   "medida": "PS0091",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152506",
+   "cat": "Individuos y familias",
+   "razon": "Amplía la definición de acoso cibernético escolar"
+  },
+  {
+   "medida": "PS0092",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152510",
+   "cat": "Gobierno y administración",
+   "razon": "Enmiendas técnicas a la carta de derechos de adultos mayores"
+  },
+  {
+   "medida": "PS0093",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152514",
+   "cat": "Grandes empresas o inversionistas",
+   "razon": "Renueva por diez años la exención contributiva a hospitales"
+  },
+  {
+   "medida": "PS0096",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152527",
+   "cat": "Gobierno y administración",
+   "razon": "Ajusta penas de la ley de casinos al Código Penal"
+  },
+  {
+   "medida": "PS0164",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152722",
+   "cat": "Gobierno y administración",
+   "razon": "Elimina la Junta de Directores de Ciencias Forenses"
+  },
+  {
+   "medida": "PS0274",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/153336",
+   "cat": "Individuos y familias",
+   "razon": "Proceso uniforme de licencias y licencia provisional automática si el Gobierno no contesta"
+  },
+  {
+   "medida": "PS0311",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/153641",
+   "cat": "Gobierno y administración",
+   "razon": "Disuelve la Junta Revisora de Propiedad Inmueble"
+  },
+  {
+   "medida": "PS0327",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/153833",
+   "cat": "Gobierno y administración",
+   "razon": "Faculta a Carreteras a expropiar para proyectos viales"
+  },
+  {
+   "medida": "PS0345",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/153853",
+   "cat": "Gobierno y administración",
+   "razon": "Definiciones y correcciones técnicas a la radicación electrónica de planillas"
+  },
+  {
+   "medida": "PS0350",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/153899",
+   "cat": "Individuos y familias",
+   "razon": "Prohíbe ciertas prácticas médicas irreversibles en menores"
+  },
+  {
+   "medida": "PS0384",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154057",
+   "cat": "Individuos y familias",
+   "razon": "Campamentos de verano para niños con impedimentos"
+  },
+  {
+   "medida": "PS0385",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154058",
+   "cat": "Individuos y familias",
+   "razon": "Derecho de estudiantes a programas de cadetes sin discrimen"
+  },
+  {
+   "medida": "PS0386",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154059",
+   "cat": "Mixto o no claro",
+   "razon": "Restablece crédito contributivo por donativos a la Fundación del Palacio de Santa Catalina"
+  },
+  {
+   "medida": "PS0389",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154118",
+   "cat": "Mixto o no claro",
+   "razon": "Exención contributiva a bonos del Patronato de Monumentos para la Catedral"
+  },
+  {
+   "medida": "PS0413",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154194",
+   "cat": "Individuos y familias",
+   "razon": "Expediente digital único para personas con diversidad funcional"
+  },
+  {
+   "medida": "PS0430",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154374",
+   "cat": "Mixto o no claro",
+   "razon": "Alianzas público privadas para albergues de víctimas de violencia doméstica"
+  },
+  {
+   "medida": "PS0432",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154339",
+   "cat": "Gobierno y administración",
+   "razon": "Adiestramiento de jueces en violencia doméstica"
+  },
+  {
+   "medida": "PS0438",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154640",
+   "cat": "Gobierno y administración",
+   "razon": "Notificación de pérdidas de fondos y propiedad pública"
+  },
+  {
+   "medida": "PS0446",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154648",
+   "cat": "Gobierno y administración",
+   "razon": "Cambios al sistema de evaluación de jueces"
+  },
+  {
+   "medida": "PS0449",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154651",
+   "cat": "Gobierno y administración",
+   "razon": "Manejo de vacantes de la Procuradora de las Mujeres"
+  },
+  {
+   "medida": "PS0454",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154656",
+   "cat": "Gobierno y administración",
+   "razon": "Refuerza la fiscalización en casos de corrupción"
+  },
+  {
+   "medida": "PS0455",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154659",
+   "cat": "Gobierno y administración",
+   "razon": "Consolida corporaciones musicales en la de la Orquesta Sinfónica"
+  },
+  {
+   "medida": "PS0459",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154664",
+   "cat": "Gobierno y administración",
+   "razon": "Cambia la Junta de Gobierno de Acueductos (a petición de los alcaldes)"
+  },
+  {
+   "medida": "PS0466",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154699",
+   "cat": "Gobierno y administración",
+   "razon": "Crea un comité juvenil dentro del programa de juventud"
+  },
+  {
+   "medida": "PS0476",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154832",
+   "cat": "Individuos y familias",
+   "razon": "Código de Lactancia a favor de madres lactantes"
+  },
+  {
+   "medida": "PS0477",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154833",
+   "cat": "Individuos y familias",
+   "razon": "Crea el Banco de Leche Materna"
+  },
+  {
+   "medida": "PS0486",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154969",
+   "cat": "Individuos y familias",
+   "razon": "Cuentas de ahorro para personas con discapacidades"
+  },
+  {
+   "medida": "PS0487",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154971",
+   "cat": "Individuos y familias",
+   "razon": "Aumenta la deducción por ahorro para educación"
+  },
+  {
+   "medida": "PS0494",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154985",
+   "cat": "Individuos y familias",
+   "razon": "Aumenta la deducción por cuentas de retiro individual"
+  },
+  {
+   "medida": "PS0495",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154986",
+   "cat": "Pequeños negocios",
+   "razon": "Simplifica incentivos para agricultores bona fide"
+  },
+  {
+   "medida": "PS0503",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/155080",
+   "cat": "Individuos y familias",
+   "razon": "Delito por interrumpir actividades religiosas con violencia"
+  },
+  {
+   "medida": "PS0504",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/155081",
+   "cat": "Individuos y familias",
+   "razon": "Reconoce al concebido como persona natural en el Código Civil"
+  },
+  {
+   "medida": "PS0511",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/155088",
+   "cat": "Individuos y familias",
+   "razon": "El Departamento del Trabajo puede representar a empleados en arbitraje"
+  },
+  {
+   "medida": "PS0518",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/155095",
+   "cat": "Individuos y familias",
+   "razon": "Fondos federales para voluntariado de adultos mayores"
+  },
+  {
+   "medida": "PS0542",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/155149",
+   "cat": "Mixto o no claro",
+   "razon": "Revisión de parámetros de vivienda de interés social y clase media"
+  },
+  {
+   "medida": "PS0543",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/155150",
+   "cat": "Grandes empresas o inversionistas",
+   "razon": "Marco legal para agilizar inversión y venta de residencias de alto impacto económico"
+  },
+  {
+   "medida": "PS0613",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/155663",
+   "cat": "Gobierno y administración",
+   "razon": "Intercambio de información de salud bajo Medicaid"
+  },
+  {
+   "medida": "PS0643",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/156117",
+   "cat": "Gobierno y administración",
+   "razon": "Exime a Fortaleza de la ASG y cambia la Junta de Subastas"
+  },
+  {
+   "medida": "PS0644",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/156118",
+   "cat": "Gobierno y administración",
+   "razon": "Vivienda negocia los planes médicos de sus empleados"
+  },
+  {
+   "medida": "PS0648",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/156274",
+   "cat": "Individuos y familias",
+   "razon": "Capacitación en geriatría para atender a adultos mayores"
+  },
+  {
+   "medida": "PS0649",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/156275",
+   "cat": "Mixto o no claro",
+   "razon": "Alianzas público privadas para vivienda de adultos mayores"
+  },
+  {
+   "medida": "PS0651",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/156277",
+   "cat": "Pequeños negocios",
+   "razon": "Política de desarrollo empresarial intergeneracional"
+  },
+  {
+   "medida": "PS0652",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/156278",
+   "cat": "Individuos y familias",
+   "razon": "Amplía apoyo a cuidadores informales"
+  },
+  {
+   "medida": "PS0684",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/157962",
+   "cat": "Mixto o no claro",
+   "razon": "Incluye el sector de alimentos como servicio esencial en la política energética"
+  },
+  {
+   "medida": "PS0689",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/158065",
+   "cat": "Individuos y familias",
+   "razon": "Graba en audio y video el interrogatorio de menores que renuncian a derechos"
+  },
+  {
+   "medida": "PS0690",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/158066",
+   "cat": "Individuos y familias",
+   "razon": "Ajusta el delito de escalamiento en el Código Penal"
+  },
+  {
+   "medida": "PS0717",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/158328",
+   "cat": "Gobierno y administración",
+   "razon": "Enmiendas técnicas y operacionales al Código Electoral"
+  },
+  {
+   "medida": "PS0738",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/158720",
+   "cat": "Individuos y familias",
+   "razon": "Unifica la identificación y derechos de personas con diversidad funcional y adultos mayores"
+  },
+  {
+   "medida": "PS0756",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/158862",
+   "cat": "Individuos y familias",
+   "razon": "Permite a los padres recibir restos de pérdidas gestacionales tempranas"
+  },
+  {
+   "medida": "PS0765",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/158948",
+   "cat": "Gobierno y administración",
+   "razon": "Agiliza la citación de testigos de otras jurisdicciones en casos civiles"
+  },
+  {
+   "medida": "PS0770",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/158975",
+   "cat": "Gobierno y administración",
+   "razon": "Deroga un organismo interagencial inoperante"
+  },
+  {
+   "medida": "PS0772",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/158999",
+   "cat": "Gobierno y administración",
+   "razon": "Nueva estructura administrativa del Departamento de Educación"
+  },
+  {
+   "medida": "PS0777",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159052",
+   "cat": "Gobierno y administración",
+   "razon": "Enmiendas técnicas al Código Municipal"
+  },
+  {
+   "medida": "PS0779",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159050",
+   "cat": "Gobierno y administración",
+   "razon": "Amplía facultades municipales sobre neumáticos desechados (a petición de alcaldes)"
+  },
+  {
+   "medida": "PS0782",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159083",
+   "cat": "Gobierno y administración",
+   "razon": "Rango y funciones del Comisionado de la Policía Municipal"
+  },
+  {
+   "medida": "PS0834",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159305",
+   "cat": "Gobierno y administración",
+   "razon": "Término para reconsiderar peticiones de libertad bajo palabra"
+  },
+  {
+   "medida": "PS0854",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159398",
+   "cat": "Gobierno y administración",
+   "razon": "Agencias deben invertir parte de su publicidad en la televisión pública"
+  },
+  {
+   "medida": "PS0856",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159414",
+   "cat": "Mixto o no claro",
+   "razon": "Ajusta el Código de Seguros a la ley modelo de grupos de aseguradoras"
+  },
+  {
+   "medida": "PS0859",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159435",
+   "cat": "Individuos y familias",
+   "razon": "Adultos mayores víctimas pueden testificar por circuito cerrado"
+  },
+  {
+   "medida": "PS0914",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159653",
+   "cat": "Individuos y familias",
+   "razon": "Fortalece la ley de violencia doméstica a favor de las víctimas"
+  },
+  {
+   "medida": "PS0915",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159654",
+   "cat": "Individuos y familias",
+   "razon": "Delito grave por amenazar con difundir imágenes íntimas"
+  },
+  {
+   "medida": "PS0918",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159657",
+   "cat": "Gobierno y administración",
+   "razon": "Elimina la Junta Asesora del programa artesanal"
+  },
+  {
+   "medida": "PS0919",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159658",
+   "cat": "Gobierno y administración",
+   "razon": "Financiamiento fijo para la Comisión Industrial"
+  },
+  {
+   "medida": "PS0920",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159659",
+   "cat": "Individuos y familias",
+   "razon": "Prohíbe la influencia económica de personas jurídicas extranjeras en campañas"
+  },
+  {
+   "medida": "PS0921",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159660",
+   "cat": "Gobierno y administración",
+   "razon": "Amplía el grupo contra la corrupción"
+  },
+  {
+   "medida": "PS0923",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159681",
+   "cat": "Individuos y familias",
+   "razon": "Considera ser humano al concebido para ciertos delitos"
+  },
+  {
+   "medida": "PS0924",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159663",
+   "cat": "Gobierno y administración",
+   "razon": "Deroga un artículo del Código Político para armonizar con el Código Penal"
+  },
+  {
+   "medida": "PS0926",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159665",
+   "cat": "Gobierno y administración",
+   "razon": "Aclara el lenguaje de un artículo del Código Civil"
+  },
+  {
+   "medida": "PS0927",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159666",
+   "cat": "Gobierno y administración",
+   "razon": "Ley de Reflexión y Meditación en agencias públicas"
+  },
+  {
+   "medida": "PS0928",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159667",
+   "cat": "Individuos y familias",
+   "razon": "Compensación para víctimas de trata humana"
+  },
+  {
+   "medida": "PS0973",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159806",
+   "cat": "Individuos y familias",
+   "razon": "Reserva ingresos para menores que aparecen en contenido digital monetizado"
+  },
+  {
+   "medida": "PS0976",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/160053",
+   "cat": "Individuos y familias",
+   "razon": "Regula los seguros de mascotas con divulgaciones al consumidor"
+  },
+  {
+   "medida": "PS0994",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/160162",
+   "cat": "Gobierno y administración",
+   "razon": "Uniforma la Ley de Salud Mental con el Código Penal"
+  },
+  {
+   "medida": "PS0997",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/160149",
+   "cat": "Individuos y familias",
+   "razon": "Refuerza servicios y fiscalización a favor de personas con autismo"
+  },
+  {
+   "medida": "PS1001",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/160157",
+   "cat": "Mixto o no claro",
+   "razon": "Amplía dónde médicos con decreto de incentivos cumplen sus horas comunitarias"
+  },
+  {
+   "medida": "PS1012",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/160200",
+   "cat": "Individuos y familias",
+   "razon": "Extensión temporera de marbetes de embarcaciones cuando la agencia federal no renueva"
+  },
+  {
+   "medida": "PS1016",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/160207",
+   "cat": "Mixto o no claro",
+   "razon": "Contratos de arrendamiento por escrito solo si pasan de seis años"
+  },
+  {
+   "medida": "PS1022",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/160203",
+   "cat": "Gobierno y administración",
+   "razon": "Declara el Día del Niño Dotado"
+  },
+  {
+   "medida": "PS1024",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/160212",
+   "cat": "Individuos y familias",
+   "razon": "Elimina el requisito de residencia para admisión a la abogacía"
+  },
+  {
+   "medida": "PS1030",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/160228",
+   "cat": "Individuos y familias",
+   "razon": "Aclara cómo modificar custodia y alimentos en divorcios notariales"
+  },
+  {
+   "medida": "PS1031",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/160229",
+   "cat": "Individuos y familias",
+   "razon": "Publicación de proyectos tecnológicos del Gobierno (acceso a información)"
+  },
+  {
+   "medida": "PS1034",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/160232",
+   "cat": "Individuos y familias",
+   "razon": "El trabajador que gana una reclamación laboral recobra las costas"
+  },
+  {
+   "medida": "PS1036",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/160234",
+   "cat": "Gobierno y administración",
+   "razon": "Crea un cuerpo de inspectores voluntarios en Recreación y Deportes"
+  },
+  {
+   "medida": "PS1086",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/160474",
+   "cat": "Individuos y familias",
+   "razon": "Salas especializadas para controversias de condominios"
+  },
+  {
+   "medida": "PS1091",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/160500",
+   "cat": "Gobierno y administración",
+   "razon": "Representación legal de agencias en foros administrativos"
+  },
+  {
+   "medida": "PS1096",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/160521",
+   "cat": "Gobierno y administración",
+   "razon": "Nueva Ley del Poder Judicial"
+  },
+  {
+   "medida": "PS1120",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/160665",
+   "cat": "Individuos y familias",
+   "razon": "Tutores temporales para adultos mayores en riesgo"
+  },
+  {
+   "medida": "PS1208",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/161013",
+   "cat": "Gobierno y administración",
+   "razon": "Declara un mes de prevención de la sexualización de menores"
+  },
+  {
+   "medida": "PS1411",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/161991",
+   "cat": "Gobierno y administración",
+   "razon": "Uniforma fechas de planillas de incapacidad y contribuciones sobre salarios"
+  },
+  {
+   "medida": "PS0611",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155661",
+   "cat": "Individuos y familias",
+   "razon": "Comités de conciliación para disputas entre condóminos"
+  },
+  {
+   "medida": "PS0612",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155662",
+   "cat": "Gobierno y administración",
+   "razon": "Amplía facultades de la oficina de mediación del Departamento del Trabajo"
+  },
+  {
+   "medida": "PS0615",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155702",
+   "cat": "Gobierno y administración",
+   "razon": "Actualiza el Código Municipal y amplía la autonomía municipal"
+  }
+ ],
+ "donativos": {
+  "comite": "COMITE THOMAS RIVERA SCHATZ",
+  "n19": 1612,
+  "m19": 3270649,
+  "n23": 1103,
+  "m23": 2479940,
+  "n25": 382,
+  "m25": 1011500,
+  "nEnt": 21,
+  "mEnt": 38200,
+  "nota": "Solo donativos al comité de candidato con $1,000 o más, incluidas aportaciones y préstamos del propio candidato; no incluye patronos de donantes. Sin relación de causa.",
+  "fuente": "OCE, Consulta de donantes (serviciosenlinea.oce.pr.gov/PublishedDonor/Search), pestaña 2019 en adelante, donativos de $1,000 o más",
+  "corte": "2026-12-16",
+  "entidades": [
+   {
+    "entidad": "PUERTO RICO ASSOCIATION OF REALTORS",
+    "tipo": "Negocio u organización",
+    "monto": 2100,
+    "fecha": "3/oct/2024"
+   },
+   {
+    "entidad": "PUERTO RICO ASSOCIATION OF REALTORS",
+    "tipo": "Negocio u organización",
+    "monto": 1000,
+    "fecha": "21/may/2024"
+   },
+   {
+    "entidad": "Puerto Rico Adelante CFS",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1500,
+    "fecha": "22/mar/2023"
+   },
+   {
+    "entidad": "Puerto Rico Adelante CFS",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1000,
+    "fecha": "7/dic/2023"
+   },
+   {
+    "entidad": "Puerto Rico Adelante CFS",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 3000,
+    "fecha": "10/may/2024"
+   },
+   {
+    "entidad": "Puerto Rico Adelante CFS",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 3100,
+    "fecha": "30/jun/2025"
+   },
+   {
+    "entidad": "Puerto Rico Adelante CFS",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 3300,
+    "fecha": "22/jun/2026"
+   },
+   {
+    "entidad": "Puerto Rico Adelante CFS",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 3100,
+    "fecha": "7/oct/2024"
+   },
+   {
+    "entidad": "WALMART PAC",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1500,
+    "fecha": "20/oct/2020"
+   },
+   {
+    "entidad": "WALMART PAC",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1000,
+    "fecha": "13/sep/2021"
+   },
+   {
+    "entidad": "WALPAC POLITICAL ACTION COMMITTEE",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 2000,
+    "fecha": "6/feb/2026"
+   },
+   {
+    "entidad": "WALMART PAC",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1500,
+    "fecha": "8/nov/2019"
+   },
+   {
+    "entidad": "WALPAC POLITICAL ACTION COMMITTEE",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1000,
+    "fecha": "15/oct/2024"
+   },
+   {
+    "entidad": "CVS HEALTH PAC",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 2000,
+    "fecha": "8/nov/2019"
+   },
+   {
+    "entidad": "ENTERPRISE HOLDINGS INC POLITICAL ACTION COMMITTEE",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 2000,
+    "fecha": "12/sep/2024"
+   },
+   {
+    "entidad": "PFIZER PAC",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1000,
+    "fecha": "29/oct/2020"
+   },
+   {
+    "entidad": "NEW JERSEY STATE LABORERS POLITICAL ACTION COMMITTE",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 3100,
+    "fecha": "10/dic/2024"
+   },
+   {
+    "entidad": "DELOITTE PAC",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1000,
+    "fecha": "8/feb/2024"
+   },
+   {
+    "entidad": "MYPAC MYLAN",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1000,
+    "fecha": "14/dic/2020"
+   },
+   {
+    "entidad": "DELOITTE PAC",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 1000,
+    "fecha": "16/feb/2023"
+   },
+   {
+    "entidad": "DELOITTE PAC",
+    "tipo": "Comité de acción política (PAC)",
+    "monto": 2000,
+    "fecha": "26/nov/2024"
+   }
+  ]
+ },
+ "apellidos": {
+  "mismo": 0,
+  "mismo_m": 0,
+  "dos": 0,
+  "dos_m": 0,
+  "uno": 95,
+  "uno_m": 205956,
+  "resto": 1517,
+  "resto_m": 3064693,
+  "lista": "completa",
+  "corte": "2026-12-18"
+ },
+ "negocios": [
+  {
+   "grupo": "Coincide",
+   "base": "Se juntaron porque el título de la medida trata la misma industria o el mismo lugar que el negocio o ingreso del político (se buscaron palabras de esa industria en los títulos de sus medidas en SUTRA). La medida no nombra su negocio.",
+   "politico": "Rivera Schatz, Thomas",
+   "ids": [
+    "thomas-rivera-schatz"
+   ],
+   "partido": "PNP",
+   "negocio": "Alquiler de caballos como padrotes: $1,800 en 2025; venta de un caballo: $7,500",
+   "tipo": "inversión (bienes propios)",
+   "rol": "Dueño de los caballos",
+   "fuente_tipo": "prensa (CPI / Metro)",
+   "fuentes": [
+    "https://periodismoinvestigativo.com/2026/05/senadores-ingresos-adicionales-puerto-rico/",
+    "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra/"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "PS1306 (04-jun-2026): aumenta fondos recurrentes de la Ley de Juegos de Azar para eventos hípicos y turismo ecuestre — da beneficio al sector de eventos hípicos/ecuestres. PS0025 (02-ene-2025, aprobado por el Senado): nuevo cómputo de fondos de la Ley de la Industria y el Deporte Hípico para el Programa de Ayuda a Jugadores Compulsivos — neutral. Palabras sin resultado: caball, equin, paso fino. https://sutra.oslpr.org/medidas?cuatrienio_id=2025&include_autor=true&autores=896&frase_titulo=h%C3%ADpic",
+   "donativo": "no",
+   "abst": "Acta del 10-nov-2025: pidió abstenerse en P. de la C. 670 y 773 (el acta no da razón; lectura automática, cotejar). Ninguna abstención por interés encontrada en prensa.",
+   "nota": "También reportó venta de dos autos de colección ($11,000 y $10,000) y un reloj ($10,000); la fuente no los describe como negocio. Total extra: $40,300.",
+   "corte": "2026-12-17"
+  }
+ ],
+ "cruces": [
+  {
+   "grupo": "Coincide",
+   "base": "Se juntaron porque el donante es del sector “Farmacias y farmacéuticas” y se buscó en SUTRA si el político radicó medidas con la palabra “farmac” en el título. El título toca ese sector, pero no nombra al donante.",
+   "politico": "Rivera Schatz, Thomas",
+   "ids": [
+    "thomas-rivera-schatz"
+   ],
+   "partido": "PNP",
+   "sector": "Farmacias y farmacéuticas",
+   "donante": "8 donativos de PAC de farmacias y farmacéuticas, $11,000",
+   "tipo": "Medida radicada como autor",
+   "detalle": "PS0028: obliga a los farmacéuticos a rotular los medicamentos con opioides, dar folletos y poner anuncios; penaliza quitar las etiquetas",
+   "fecha": "2025-01-02",
+   "coinciden": "Sí, la medida toca la industria",
+   "titulo": "Impone obligaciones a las farmacias",
+   "fuente": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&include_autor=true&autores=896&frase_titulo=farmac",
+   "nota": null,
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "Coincide",
+   "base": "Se juntaron porque el donante es del sector “Farmacias y farmacéuticas” y se buscó en SUTRA si el político radicó medidas con la palabra “farmac” en el título. El título toca ese sector, pero no nombra al donante.",
+   "politico": "Rivera Schatz, Thomas",
+   "ids": [
+    "thomas-rivera-schatz"
+   ],
+   "partido": "PNP",
+   "sector": "Farmacias y farmacéuticas",
+   "donante": "8 donativos de PAC de farmacias y farmacéuticas, $11,000",
+   "tipo": "Medida radicada como autor",
+   "detalle": "PS0757: añade a los Nurse Practitioners como recetantes en la Ley de Farmacia",
+   "fecha": "2025-10-01",
+   "coinciden": "Sí, la medida toca la industria",
+   "titulo": "Amplía quién puede recetar; el título no da un beneficio directo a las farmacias",
+   "fuente": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&include_autor=true&autores=896&frase_titulo=farmac",
+   "nota": null,
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "Coincide",
+   "base": "Se juntaron porque el donante es del sector “Farmacias y farmacéuticas” y se buscó en SUTRA si el político radicó medidas con la palabra “medicament” en el título. El título toca ese sector, pero no nombra al donante.",
+   "politico": "Rivera Schatz, Thomas",
+   "ids": [
+    "thomas-rivera-schatz"
+   ],
+   "partido": "PNP",
+   "sector": "Farmacias y farmacéuticas",
+   "donante": "8 donativos de PAC de farmacias y farmacéuticas, $11,000",
+   "tipo": "Medida radicada como autor",
+   "detalle": "PS1015: crea un programa de disposición de medicamentos, con o sin receta (Ley 70-1992 de desperdicios sólidos)",
+   "fecha": "2026-01-29",
+   "coinciden": "Sí, la medida toca la industria",
+   "titulo": "El título no dice quién paga el programa",
+   "fuente": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&include_autor=true&autores=896&frase_titulo=medicament",
+   "nota": null,
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "Coincide",
+   "base": "Se juntaron porque la organización donante aparece como cliente de una firma de cabildeo en el Registro de Cabilderos de Justicia. El registro no dice sobre qué asunto se cabildeó ni ante quién.",
+   "politico": "Varios senadores (Rivera Schatz, Ríos Santiago, Dalmau Santiago, Toledo López)",
+   "ids": [
+    "thomas-rivera-schatz",
+    "carmelo-rios-santiago",
+    "jose-luis-dalmau-santiago",
+    "angel-toledo-lopez"
+   ],
+   "partido": "Varios",
+   "sector": "Farmacias y farmacéuticas; consultoría; bienes raíces",
+   "donante": null,
+   "tipo": "Cabildero inscrito",
+   "detalle": "Walmart PR y Viatris (LGA Strategies); Walgreen Co. y Deloitte Consulting (World Professionals Group); Walgreens inscrito como cabildero propio; PR Association of Realtors (Feliciano Legal)",
+   "fecha": "2025-2026",
+   "coinciden": "Sí, son donantes con cabildero inscrito",
+   "titulo": "El registro no muestra el tema del cabildeo",
+   "fuente": "Registro de Cabilderos de Justicia (registrodecabilderos.pr.gov/Lobbyist/Details), copia del 22-nov-2026",
+   "nota": "Aplica a todos los senadores que recibieron donativos de esas entidades",
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "No coincide",
+   "base": "Se juntaron porque el donante es del sector “Alquiler de autos (Enterprise)” y se buscó en SUTRA si el político radicó medidas con la palabra “vehículo” en el título. No salió ninguna medida que toque ese sector.",
+   "politico": "Rivera Schatz, Thomas",
+   "ids": [
+    "thomas-rivera-schatz"
+   ],
+   "partido": "PNP",
+   "sector": "Alquiler de autos (Enterprise)",
+   "donante": "1 donativos, $2,000 (12/sep/2024)",
+   "tipo": "Medida radicada como autor",
+   "detalle": "Ninguna medida sobre alquiler de vehículos (búsqueda \"vehículo\" en el título)",
+   "fecha": null,
+   "coinciden": "No",
+   "titulo": null,
+   "fuente": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&include_autor=true&autores=896&frase_titulo=veh%C3%ADculo",
+   "nota": null,
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "No coincide",
+   "base": "Se juntaron porque el donante es del sector “Bienes raíces” y se buscó en SUTRA si el político radicó medidas con la palabra “corredor” en el título. No salió ninguna medida que toque ese sector.",
+   "politico": "Rivera Schatz, Thomas",
+   "ids": [
+    "thomas-rivera-schatz"
+   ],
+   "partido": "PNP",
+   "sector": "Bienes raíces",
+   "donante": "2 donativos, $3,100 (3/oct/2024, 21/may/2024)",
+   "tipo": "Medida radicada como autor",
+   "detalle": "Ninguna medida sobre corredores de bienes raíces (búsqueda \"corredor\")",
+   "fecha": null,
+   "coinciden": "No",
+   "titulo": null,
+   "fuente": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&include_autor=true&autores=896&frase_titulo=corredor",
+   "nota": null,
+   "corte": "2026-12-16"
+  },
+  {
+   "grupo": "No coincide",
+   "base": "Se juntaron porque el nombre de la organización donante es el mismo que el del contratista en el Registro de Contratos de la Contralora, en contratos otorgados desde el 2 de enero de 2025. No hay contratos con quien recibió el donativo en ese periodo.",
+   "politico": "Rivera Schatz, Thomas",
+   "ids": [
+    "thomas-rivera-schatz"
+   ],
+   "partido": "PNP",
+   "sector": "Consultoría (Deloitte)",
+   "donante": "3 donativos, $4,000 (8/feb/2024, 16/feb/2023, 26/nov/2024)",
+   "tipo": "Contrato con el gobierno",
+   "detalle": "Deloitte: 4 contratos otorgados desde 2025 con AAFAF, ASG y la UPR, $7,011,290 en total; ninguno con el Senado ni la Cámara",
+   "fecha": "2025-08-07 a 2026-08-04",
+   "coinciden": "No con el Senado",
+   "titulo": null,
+   "fuente": "Registro de Contratos de la Contralora (consultacontratos.ocpr.gov.pr), consultado 16-dic-2026",
+   "nota": "Los contratos los firma el Ejecutivo, no el Senado",
+   "corte": "2026-12-16"
+  }
+ ],
+ "vinculos": [
+  {
+   "caso": "C11",
+   "id": "thomas-rivera-schatz",
+   "nombre": "Thomas Rivera Schatz",
+   "n": 3,
+   "total": 24100,
+   "parcial": false,
+   "acto": "Radicó la R. del S. 548 para investigar la controversia (jun-2026, Metro 17-jun-2026)",
+   "fuente_rol": "https://periodismoinvestigativo.com/2026/07/jj-investment-contratos-gobierno-pnp/",
+   "fuente_don": "OCE, Consulta de donantes (donativos de $1,000 o más, 2019 en adelante)",
+   "caso_nombre": "Controversia DDEC–OGPe–Fortaleza: procuración de publicidad con fondos federales, decretos contributivos y contratos de JJ Investment Group"
+  },
+  {
+   "caso": "C04",
+   "id": "thomas-rivera-schatz",
+   "nombre": "Thomas Rivera Schatz",
+   "n": 1,
+   "total": 3100,
+   "parcial": false,
+   "acto": "Sin acto documentado sobre Esencia en lo buscado",
+   "fuente_rol": "https://www.metro.pr/noticias/2026/08/01/desarrolladores-y-opositores-de-proyecto-esencia-reaccionan-a-aprobacion-de-ogp/",
+   "fuente_don": "OCE, Consulta de donantes (donativos de $1,000 o más, 2019 en adelante)",
+   "caso_nombre": "Megaproyecto turístico-residencial Esencia en Cabo Rojo"
+  }
+ ],
+ "noticias": [
+  {
+   "id": "thomas-rivera-schatz",
+   "p": "Thomas Rivera Schatz",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2025-12-06",
+   "m": "Primera Hora",
+   "tm": "local",
+   "t": "Gobernadora firma varias leyes de Rivera Schatz",
+   "h": "El 5-dic-2025 la gobernadora firmó cuatro proyectos del Senado de Rivera Schatz: reconoce como víctimas a personas en trata humana y excluye su responsabilidad penal por actos forzados por esa situación, alinea penas de navegación con el Código Penal, deja a fiscales el levantamiento de cadáveres y tipifica interrumpir actividades religiosas con violencia.",
+   "pq": "Leyes de su autoría ya firmadas con efecto descrito en protección de víctimas y coherencia de la ley penal.",
+   "l": "Artículo leído",
+   "u": "https://www.primerahora.com/noticias/gobierno-politica/notas/gobernadora-firma-varias-leyes-de-rivera-schatz/",
+   "q": "Q5"
+  },
+  {
+   "id": "thomas-rivera-schatz",
+   "p": "Thomas Rivera Schatz",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-01-13",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Thomas Rivera Schatz regresa a la presidencia del Senado",
+   "h": "Asumió de nuevo la presidencia del Senado al iniciar el cuatrienio.",
+   "pq": "Acto de organización legislativa, sin resultado para el pueblo.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.elvocero.com/gobierno/thomas-rivera-schatz-regresa-a-la-presidencia-del-senado/article_d6380624-d1cc-11ef-9b39-1bb5f8f19b28.html",
+   "q": "Q1"
+  },
+  {
+   "id": "thomas-rivera-schatz",
+   "p": "Thomas Rivera Schatz",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2025-04-13",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Rivera Schatz se anota victoria con ley de libertad religiosa",
+   "h": "La gobernadora firmó la Ley 14-2025 (P. del S. 1, de Rivera Schatz) de libertad religiosa; entre otras cosas permite a padres no vacunar a sus hijos por motivos religiosos y da trato igual a organizaciones religiosas en permisos y fondos públicos.",
+   "pq": "Ley de su autoría ya firmada, pero parte de su efecto (exención de vacunas) está en disputa pública; no se clasifica como beneficio sin un resultado medido.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/ultima-hora/20250413/rivera-schatz-se-anota-victoria-con-ley-de-libertad-religiosa-2/",
+   "q": "Q5"
+  },
+  {
+   "id": "thomas-rivera-schatz",
+   "p": "Thomas Rivera Schatz",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-04-07",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Thomas Rivera Schatz presenta querella ética contra Janet Parra ante el Tribunal Supremo",
+   "h": "Rivera Schatz presentó una querella ética ante el Tribunal Supremo contra la exfiscal Janet Parra Mercado; el tribunal la notificó y le dio 10 días para contestar.",
+   "pq": "Querella que él presentó contra otra persona; sin resultado reportado.",
+   "l": "Artículo leído",
+   "u": "https://www.elvocero.com/gobierno/thomas-rivera-schatz-presenta-querella-tica-contra-janet-parra-ante-el-tribunal-supremo/article_c6ee7f7b-a095-4f09-bd90-5bf532d86e25.html",
+   "q": "Q6"
+  },
+  {
+   "id": "thomas-rivera-schatz",
+   "p": "Thomas Rivera Schatz",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-07-14",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Rivera Schatz refiere a Itza García al OPFEI y a Ética por alegadas gestiones indebidas",
+   "h": "Rivera Schatz refirió a Itza García a la OPFEI y a Ética por alegadas gestiones indebidas.",
+   "pq": "Referido que él presentó contra otra persona; sin resultado reportado.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://noticel.com/en/noticias/20260714/rivera-schatz-refiere-a-itza-garcia-al-opfei-y-a-etica-por-alegadas-gestiones-indebidas/",
+   "q": "Q6"
+  },
+  {
+   "id": "thomas-rivera-schatz",
+   "p": "Thomas Rivera Schatz",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-07-21",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Thomas Rivera Schatz reclama un \"nuevo comienzo\" tras anuncio de salida de Francisco Domenech e Itza García",
+   "h": "Reaccionó a la salida del secretario y la subsecretaria de la Gobernación, anunciada en medio de una investigación de la OPFEI.",
+   "pq": "Declaración del senador; la investigación no es sobre él.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.elvocero.com/gobierno/legislatura/thomas-rivera-schatz-reclama-un-nuevo-comienzo-tras-anuncio-de-salida-de-francisco-domenech-e/article_4700a071-7f3e-4b0e-9176-a536e86244e5.html",
+   "q": "Q1"
+  },
+  {
+   "id": "thomas-rivera-schatz",
+   "p": "Thomas Rivera Schatz",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-10-23",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Thomas Rivera Schatz defiende reforma judicial y celebra respaldo cameral tras pedido de veto de Oronoz",
+   "h": "La Legislatura completó el trámite del P. del S. 1096 (nueva ley del Poder Judicial); la jueza presidenta del Supremo pidió el veto. Al corte de la nota no estaba firmada ni vetada.",
+   "pq": "Medida aprobada en la Legislatura pero sin firma ni resultado reportado; la nota no describe beneficio ni perjuicio ya ocurrido.",
+   "l": "Artículo leído",
+   "u": "https://www.elvocero.com/noticia_rotary/article_35752e36-369b-4f82-9741-83ee0ee79fc9.html",
+   "q": "Q1"
+  },
+  {
+   "id": "thomas-rivera-schatz",
+   "p": "Thomas Rivera Schatz",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-11-03",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "La gobernadora convierte en ley la reforma judicial de Rivera Schatz",
+   "h": "La gobernadora firmó el P. del S. 1096 (reforma judicial, de Rivera Schatz): pasa al pleno del Supremo el nombramiento de jueces administradores y convierte gradualmente los puestos de jueces municipales en superiores.",
+   "pq": "Ley de su autoría ya firmada; la nota reporta oposición de la Jueza Presidenta y de 102 profesores de Derecho, así que el efecto está en disputa y no se clasifica Positiva ni Negativa.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/ultima-hora/20261103/la-gobernadora-convierte-en-ley-la-reforma-judicial-de-rivera-schatz/",
+   "q": "Q5"
+  },
+  {
+   "id": "thomas-rivera-schatz",
+   "p": "Thomas Rivera Schatz",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-12-08",
+   "m": "El Nuevo Día",
+   "tm": "local",
+   "t": "Thomas Rivera Schatz tiene reuniones en el Congreso acompañado de Pedro Pierluisi",
+   "h": "Se reunió en el Congreso con un senador y un representante federales, junto al exgobernador Pierluisi.",
+   "pq": "Reuniones sin resultado reportado.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.elnuevodia.com/corresponsalias/washington-dc/notas/thomas-rivera-schatz-tiene-reuniones-en-el-congreso-acompanado-de-pedro-pierluisi/",
+   "q": "Q1"
+  },
+  {
+   "id": "thomas-rivera-schatz",
+   "p": "Thomas Rivera Schatz",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": null,
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Thomas Rivera Schatz: \"Las primarias no son un remedio\"",
+   "h": "Declaraciones sobre primarias internas del PNP.",
+   "pq": "Asunto de partido.",
+   "l": "No abrió; clasificada por el titular",
+   "u": "https://www.elvocero.com/gobierno/thomas-rivera-schatz-las-primarias-no-son-un-problema-son-un-remedio/article_3accfbe8-a8cd-462d-9719-3b097fc21f5e.html",
+   "q": "Q1"
+  },
+  {
+   "id": "thomas-rivera-schatz",
+   "p": "Thomas Rivera Schatz",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": null,
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Rivera Schatz solicita garantías sobre fondos federales ante la salida de LUMA Energy",
+   "h": "Pidió garantías sobre fondos federales ante la salida de LUMA.",
+   "pq": "Petición sin resultado reportado.",
+   "l": "No abrió; clasificada por el titular",
+   "u": "https://www.elvocero.com/noticia_rotary/article_d2fc210b-b095-4c6a-9f7b-08942b3fee81.html",
+   "q": "Q1"
+  },
+  {
+   "id": "thomas-rivera-schatz",
+   "p": "Thomas Rivera Schatz",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": null,
+   "m": "The Hill",
+   "tm": "internacional",
+   "t": "Puerto Rico bans gender-affirming care for trans people younger than 21",
+   "h": "Ley que prohíbe ciertos tratamientos a menores de 21; el titular no dice cuál fue el papel del senador.",
+   "pq": "No abrió; el titular no documenta un acto del senador ni un resultado atribuido a él.",
+   "l": "No abrió; clasificada por el titular",
+   "u": "https://thehill.com/homenews/lgbtq/5407157-puerto-rico-gender-affirming-care-ban-transgender-americans/",
+   "q": "Q4"
+  }
+ ],
+ "rn": {
+  "g": 12,
+  "neg": 0,
+  "negof": 0,
+  "pos": 1,
+  "inf": 11,
+  "loc": 11,
+  "intl": 1
+ },
+ "candidato": {
+  "id": "thomas-rivera-schatz",
+  "nombre": "Thomas Rivera Schatz",
+  "partido": "PNP",
+  "cargo": "Presidente del Senado, senador por acumulación",
+  "decl": "Dijo \"vamos a estar ahí encabezando esa papeleta\" (18-jun-2026); el 19-nov-2026 no confirmó candidatura y dijo que espera que la gobernadora no corra. El comisionado electoral del PNP anticipa primaria el 4-jun-2028 entre ambos (2-dic-2026)",
+  "fdecl": "2026-06-18",
+  "fuente_decl": "https://www.elvocero.com/noticia_rotary/article_a64d0449-b1af-4321-b033-3cb38adcdd9b.html",
+  "r2024": "Electo senador por acumulación en 2024",
+  "f2024": [],
+  "registro": "Senado 2025-2028 al 15-dic-2026: 411 proyectos del Senado como autor, 275 aprobados en votación final, 134 leyes como autor, asistencia 98.7% (153 de 155 días). Como presidente del Senado firma medidas por petición y de la presidencia",
+  "f_reg": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=896&include_autor=true&tipo_medida=5",
+  "corte": "2026-12-16"
+ },
+ "sutra_id": "896",
+ "casos": [
+  {
+   "caso": "C01",
+   "nombre": "Contrato de LUMA Energy (transmisión y distribución eléctrica): disputa y cancelación por el Tribunal Supremo",
+   "t": "Thomas Rivera Schatz (presidente del Senado) — pidió garantías sobre fondos federales ante la salida de LUMA (declaración; fecha no verificada) — 2026",
+   "u": "https://www.elvocero.com/noticia_rotary/article_d2fc210b-b095-4c6a-9f7b-08942b3fee81.html"
+  },
+  {
+   "caso": "C11",
+   "nombre": "Controversia DDEC–OGPe–Fortaleza: procuración de publicidad con fondos federales, decretos contributivos y contratos de JJ Investment Group",
+   "t": "Thomas Rivera Schatz (presidente del Senado) — radicó la R. del S. 548 para investigar la controversia — jun-2026",
+   "u": "https://www.metro.pr/noticias/2026/06/17/querellas-pesquisas-y-decretos-se-intensifica-la-presion-sobre-la-fortaleza/"
+  }
+ ]
+}

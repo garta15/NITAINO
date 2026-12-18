@@ -1,0 +1,360 @@
+{
+ "id": "gregorio-matias-rosario",
+ "nombre": "Gregorio Matías Rosario",
+ "partido": "PNP",
+ "cargo": "Senador",
+ "grupo": "senado",
+ "escano": "Acumulación",
+ "orden": "Matías Rosario, Gregorio B.",
+ "medidor": {
+  "autor": 66,
+  "ps": 41,
+  "otras": 25,
+  "coautor": 128,
+  "aprob": 24,
+  "leyes": 7,
+  "dias": 155,
+  "presente": 153,
+  "ausente": 2,
+  "asist": 98.7,
+  "pct_aprob": 36.4,
+  "pctl": {
+   "asist": 88.9,
+   "ps": 50,
+   "aprob": 68.5,
+   "leyes": 72.2
+  },
+  "punt": 69.9,
+  "rcs": 1,
+  "rs": 24,
+  "informe": 22,
+  "f": {
+   "autor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=904&include_autor=true",
+   "coautor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=904&include_co_autor=true",
+   "ps": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=904&include_autor=true&tipo_medida=5",
+   "aprob": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=904&include_autor=true&evento=163",
+   "leyes": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=904&include_autor=true&evento=210",
+   "asist": "http://senado.pr.gov/document_vault/asistencia_senadores/",
+   "rcs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=904&include_autor=true&tipo_medida=8",
+   "rs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=904&include_autor=true&tipo_medida=11"
+  },
+  "f_asist_txt": "senado.pr.gov, 4 PDF de asistencia de las sesiones ordinarias",
+  "corte": "2026-12-15"
+ },
+ "asistencia": [
+  {
+   "sesion": "1ra Ordinaria",
+   "desde": "2025-01-13",
+   "hasta": "2025-06-30",
+   "dias": 48,
+   "presente": 48,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Primera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "2da Ordinaria",
+   "desde": "2025-08-18",
+   "hasta": "2025-11-18",
+   "dias": 27,
+   "presente": 27,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Segunda-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "3ra Ordinaria",
+   "desde": "2026-01-12",
+   "hasta": "2026-06-30",
+   "dias": 52,
+   "presente": 50,
+   "ausente": 2,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Tercera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "4ta Ordinaria",
+   "desde": "2026-08-17",
+   "hasta": "2026-11-17",
+   "dias": 28,
+   "presente": 28,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Cuarta-Sesin-Ordinaria.pdf"
+  }
+ ],
+ "beneficiarios": {
+  "leyes": 7,
+  "cats": {
+   "Individuos y familias": 5,
+   "Pequeños negocios": 0,
+   "Grandes empresas o inversionistas": 0,
+   "Gobierno y administración": 1,
+   "Mixto o no claro": 1
+  },
+  "fuente": "SUTRA, títulos de leyes PS 2025-2028; clasificación de prueba",
+  "corte": "2026-12-16"
+ },
+ "leyes": [
+  {
+   "medida": "PS0135",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152669",
+   "cat": "Individuos y familias",
+   "razon": "Víctimas de violencia doméstica pueden cambiar a sus hijos de escuela"
+  },
+  {
+   "medida": "PS0619",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/155707",
+   "cat": "Gobierno y administración",
+   "razon": "Declara el Día de las Madres en Duelo"
+  },
+  {
+   "medida": "PS0893",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159573",
+   "cat": "Individuos y familias",
+   "razon": "Becas al 100% para viudos e hijos de policías fallecidos"
+  },
+  {
+   "medida": "PS0896",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159577",
+   "cat": "Individuos y familias",
+   "razon": "Aclara prohibiciones de cannabis medicinal para empleados de transporte"
+  },
+  {
+   "medida": "PS0908",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159614",
+   "cat": "Individuos y familias",
+   "razon": "Regula el deporte al aire libre para menores en escuelas y entidades"
+  },
+  {
+   "medida": "PS1288",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/161336",
+   "cat": "Mixto o no claro",
+   "razon": "Redondeo uniforme en transacciones en efectivo"
+  },
+  {
+   "medida": "PS1323",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/161524",
+   "cat": "Individuos y familias",
+   "razon": "Limita el fideicomiso de retiro de la Policía a fines de retiro"
+  }
+ ],
+ "donativos": {
+  "comite": "Gregorio Matias Rosario (CPEE)",
+  "n19": 68,
+  "m19": 108489.85,
+  "n23": 59,
+  "m23": 97890,
+  "n25": 7,
+  "m25": 15980,
+  "nEnt": 0,
+  "mEnt": 0,
+  "nota": "Solo donativos al comité de candidato con $1,000 o más, incluidas aportaciones y préstamos del propio candidato; no incluye patronos de donantes. Sin relación de causa.",
+  "fuente": "OCE, Consulta de donantes (serviciosenlinea.oce.pr.gov/PublishedDonor/Search), pestaña 2019 en adelante, donativos de $1,000 o más",
+  "corte": "2026-12-16",
+  "entidades": []
+ },
+ "apellidos": {
+  "mismo": 1,
+  "mismo_m": 1100,
+  "dos": 0,
+  "dos_m": 0,
+  "uno": 2,
+  "uno_m": 2000,
+  "resto": 65,
+  "resto_m": 105389.85,
+  "lista": "completa",
+  "corte": "2026-12-18"
+ },
+ "negocios": [
+  {
+   "grupo": "Sin hallazgo",
+   "base": "No se halló negocio ni ingreso propio en las fuentes revisadas, así que no hay nada que cruzar.",
+   "politico": "Matías Rosario, Gregorio B.",
+   "ids": [
+    "gregorio-matias-rosario"
+   ],
+   "partido": "PNP",
+   "negocio": "Ninguno encontrado",
+   "tipo": "sin hallazgo",
+   "rol": null,
+   "fuente_tipo": "prensa (CPI / Metro); OEG; Registro de Corporaciones (bloqueado)",
+   "fuentes": [
+    "https://periodismoinvestigativo.com/2026/05/senadores-ingresos-adicionales-puerto-rico/",
+    "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra/"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "No aplica",
+   "donativo": "No aplica",
+   "abst": "Ninguna con razón de interés encontrada (prensa 2025-2026 y 2 actas leídas).",
+   "nota": "CPI (19-may-2026) dice que 7 de 28 senadores reportaron ingresos extra en 2025; este(a) senador(a) no está entre los 7.",
+   "corte": "2026-12-17"
+  }
+ ],
+ "cruces": [],
+ "vinculos": [
+  {
+   "caso": "C04",
+   "id": "gregorio-matias-rosario",
+   "nombre": "Gregorio Matías Rosario",
+   "n": 1,
+   "total": 2500,
+   "parcial": false,
+   "acto": "Sin acto documentado sobre Esencia en lo buscado",
+   "fuente_rol": "https://www.metro.pr/noticias/2026/08/01/desarrolladores-y-opositores-de-proyecto-esencia-reaccionan-a-aprobacion-de-ogp/",
+   "fuente_don": "OCE, Consulta de donantes (donativos de $1,000 o más, 2019 en adelante)",
+   "caso_nombre": "Megaproyecto turístico-residencial Esencia en Cabo Rojo"
+  }
+ ],
+ "noticias": [
+  {
+   "id": "gregorio-matias-rosario",
+   "p": "Gregorio Matías Rosario",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2025-12-06",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Gobernadora firma cuatro nuevas leyes",
+   "h": "La gobernadora firmó la Ley 143-2025 (P. del S. 503, autor Rivera Schatz; Matías es coautor) que tipifica como delito menos grave interrumpir una actividad religiosa con fuerza o violencia.",
+   "pq": "Ley firmada de su autoría o coautoría con efecto descrito. Regla unificada para los 32: toda ley firmada cuenta como Positiva salvo que sea conmemorativa, un ajuste interno, que la nota no describa su efecto o que la nota recoja cuestionamientos sobre su efecto.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/noticias/gobierno/20251206/gobernadora-firma-cuatro-nuevas-leyes/",
+   "q": "Q5"
+  },
+  {
+   "id": "gregorio-matias-rosario",
+   "p": "Gregorio Matías Rosario",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2026-12-17",
+   "m": "Metro",
+   "tm": "local",
+   "t": "Firman ley para que universitarios ofrezcan tutorías en escuelas públicas",
+   "h": "La gobernadora firmó la Ley 252-2026 (P. del S. 196, autor Ángel Toledo; Matías es coautor) que permite a Educación acordar con la UPR y otras universidades tutorías para atender el rezago académico en escuelas públicas.",
+   "pq": "Ley firmada de la que es coautor, con efecto descrito en servicio a estudiantes.",
+   "l": "Artículo leído",
+   "u": "https://www.metro.pr/noticias/2026/12/17/firman-ley-para-que-universitarios-ofrezcan-tutorias-en-escuelas-publicas",
+   "q": "Q5"
+  },
+  {
+   "id": "gregorio-matias-rosario",
+   "p": "Gregorio Matías Rosario",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-02-21",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Gregorio Matías asegura que \"no hay ninguna pugna\" en el PNP",
+   "h": "Declaración del senador sobre la relación interna del PNP.",
+   "pq": "Asunto de partido y declaración.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.elvocero.com/gobierno/legislatura/gregorio-mat-as-asegura-que-no-hay-ninguna-pugna-en-el-pnp/article_f33f9364-f089-11ef-89d0-9bea0af03b59.html",
+   "q": "Q1"
+  },
+  {
+   "id": "gregorio-matias-rosario",
+   "p": "Gregorio Matías Rosario",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-03-11",
+   "m": "Primera Hora",
+   "tm": "local",
+   "t": "Se agita Gregorio Matías por los fondos del “barrilito”",
+   "h": "El senador defendió mantener el Fondo de Mejoras Municipales (barrilito) y se opuso a una propuesta de pasar esos fondos al retiro de la Policía. La nota menciona hallazgos previos del Contralor sobre el fondo, sin vincularlos al senador.",
+   "pq": "Es una postura en entrevista; no hay acto con resultado ni proceso contra él.",
+   "l": "Artículo leído",
+   "u": "https://www.primerahora.com/noticias/gobierno-politica/notas/se-agita-gregorio-matias-por-los-fondos-del-barrilito/",
+   "q": "Q1"
+  },
+  {
+   "id": "gregorio-matias-rosario",
+   "p": "Gregorio Matías Rosario",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-03-24",
+   "m": "Metro Puerto Rico",
+   "tm": "local",
+   "t": "Gregorio Matías exige que se radiquen cargos contra mujer que grabó incidente entre policía y ciudadana",
+   "h": "Declaración del senador pidiendo cargos contra una persona que grabó un incidente policial.",
+   "pq": "Es una declaración pública; no documenta acto con resultado.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.metro.pr/noticias/2025/03/24/gregorio-matias-exige-que-se-radiquen-cargos-contra-mujer-que-grabo-incidente-entre-policia-y-ciudadana/",
+   "q": "Q2"
+  },
+  {
+   "id": "gregorio-matias-rosario",
+   "p": "Gregorio Matías Rosario",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-01-27",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Senadores Matías y Santiago chocan en el hemiciclo por las acciones de ICE",
+   "h": "Debate en el hemiciclo entre dos senadores sobre las acciones de ICE.",
+   "pq": "Debate y declaraciones; sin resultado reportado.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://noticel.com/en/noticias/legislatura/20260127/senadores-matias-y-santiago-chocan-en-el-hemiciclo-por-las-acciones-de-ice/",
+   "q": "Q1"
+  },
+  {
+   "id": "gregorio-matias-rosario",
+   "p": "Gregorio Matías Rosario",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-03-06",
+   "m": "WAPA TV",
+   "tm": "local",
+   "t": "Senador Gregorio Matías explica cómo trabajarán los marbetes digitales en adultos mayores",
+   "h": "El senador propuso educar a adultos mayores sobre el marbete digital y crear campañas informativas.",
+   "pq": "Declaraciones y planes; la nota no menciona ley aprobada ni resultado.",
+   "l": "Artículo leído",
+   "u": "https://wapa.tv/programas/losetodo/senador-gregorio-mat-as-explica-c-mo-trabajar-n-los-marbetes-digitales-en-adultos-mayores/article_de118404-99bb-434a-8d75-ae6f13b82cc8.html",
+   "q": "Q1"
+  },
+  {
+   "id": "gregorio-matias-rosario",
+   "p": "Gregorio Matías Rosario",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-10-16",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Matías propone bonos de $10,000 para cada policía nuevo",
+   "h": "El senador propone un bono de $10,000 para cada policía nuevo.",
+   "pq": "Propuesta sin resultado reportado.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://noticel.com/en/ultima-hora/20261016/matias-propone-bonos-de-10000-para-cada-policia-nuevo/",
+   "q": "Q3"
+  },
+  {
+   "id": "gregorio-matias-rosario",
+   "p": "Gregorio Matías Rosario",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-12-03",
+   "m": "Primera Hora",
+   "tm": "local",
+   "t": "Gobernadora firma ley que acorta la espera para la licencia de conducir juvenil",
+   "h": "La nota informa que la gobernadora firmó la Ley 242-2026 (P. del S. 1288, de Matías) sobre redondeo en pagos en efectivo.",
+   "pq": "Ley de su autoría ya firmada, pero la nota no describe su efecto.",
+   "l": "Artículo leído",
+   "u": "https://www.primerahora.com/noticias/gobierno-politica/notas/gobernadora-firma-ley-que-acorta-la-espera-para-la-licencia-de-conducir-juvenil/",
+   "q": "Q5"
+  }
+ ],
+ "rn": {
+  "g": 9,
+  "neg": 0,
+  "negof": 0,
+  "pos": 2,
+  "inf": 7,
+  "loc": 9,
+  "intl": 0
+ },
+ "candidato": null,
+ "sutra_id": "904"
+}

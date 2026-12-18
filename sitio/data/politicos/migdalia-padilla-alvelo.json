@@ -1,0 +1,282 @@
+{
+ "id": "migdalia-padilla-alvelo",
+ "nombre": "Migdalia Padilla Alvelo",
+ "partido": "PNP",
+ "cargo": "Senadora",
+ "grupo": "senado",
+ "escano": "Distrito II (Bayamón)",
+ "orden": "Padilla Alvelo, Migdalia",
+ "medidor": {
+  "autor": 32,
+  "ps": 14,
+  "otras": 18,
+  "coautor": 53,
+  "aprob": 8,
+  "leyes": 2,
+  "dias": 155,
+  "presente": 148,
+  "ausente": 7,
+  "asist": 95.5,
+  "pct_aprob": 25,
+  "pctl": {
+   "asist": 55.6,
+   "ps": 7.4,
+   "aprob": 11.1,
+   "leyes": 38.9
+  },
+  "punt": 28.2,
+  "rcs": 1,
+  "rs": 17,
+  "informe": 8,
+  "f": {
+   "autor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=908&include_autor=true",
+   "coautor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=908&include_co_autor=true",
+   "ps": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=908&include_autor=true&tipo_medida=5",
+   "aprob": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=908&include_autor=true&evento=163",
+   "leyes": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=908&include_autor=true&evento=210",
+   "asist": "http://senado.pr.gov/document_vault/asistencia_senadores/",
+   "rcs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=908&include_autor=true&tipo_medida=8",
+   "rs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=908&include_autor=true&tipo_medida=11"
+  },
+  "f_asist_txt": "senado.pr.gov, 4 PDF de asistencia de las sesiones ordinarias",
+  "corte": "2026-12-15"
+ },
+ "asistencia": [
+  {
+   "sesion": "1ra Ordinaria",
+   "desde": "2025-01-13",
+   "hasta": "2025-06-30",
+   "dias": 48,
+   "presente": 48,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Primera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "2da Ordinaria",
+   "desde": "2025-08-18",
+   "hasta": "2025-11-18",
+   "dias": 27,
+   "presente": 27,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Segunda-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "3ra Ordinaria",
+   "desde": "2026-01-12",
+   "hasta": "2026-06-30",
+   "dias": 52,
+   "presente": 50,
+   "ausente": 2,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Tercera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "4ta Ordinaria",
+   "desde": "2026-08-17",
+   "hasta": "2026-11-17",
+   "dias": 28,
+   "presente": 23,
+   "ausente": 5,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Cuarta-Sesin-Ordinaria.pdf"
+  }
+ ],
+ "beneficiarios": {
+  "leyes": 2,
+  "cats": {
+   "Individuos y familias": 1,
+   "Pequeños negocios": 0,
+   "Grandes empresas o inversionistas": 0,
+   "Gobierno y administración": 1,
+   "Mixto o no claro": 0
+  },
+  "fuente": "SUTRA, títulos de leyes PS 2025-2028; clasificación de prueba",
+  "corte": "2026-12-16"
+ },
+ "leyes": [
+  {
+   "medida": "PS0233",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152940",
+   "cat": "Gobierno y administración",
+   "razon": "Permanencia de directores escolares interinos"
+  },
+  {
+   "medida": "PS0244",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/152996",
+   "cat": "Individuos y familias",
+   "razon": "Ajuste técnico al crédito por trabajo para trabajadores de bajos ingresos"
+  }
+ ],
+ "donativos": {
+  "comite": "Comité Amigos de Migdalia Padilla Alvelo",
+  "n19": 14,
+  "m19": 18100,
+  "n23": 14,
+  "m23": 18100,
+  "n25": 0,
+  "m25": 0,
+  "nEnt": 0,
+  "mEnt": 0,
+  "nota": "Solo donativos al comité de candidato con $1,000 o más, incluidas aportaciones y préstamos del propio candidato; no incluye patronos de donantes. Sin relación de causa.",
+  "fuente": "OCE, Consulta de donantes (serviciosenlinea.oce.pr.gov/PublishedDonor/Search), pestaña 2019 en adelante, donativos de $1,000 o más",
+  "corte": "2026-12-16",
+  "entidades": []
+ },
+ "apellidos": {
+  "mismo": 0,
+  "mismo_m": 0,
+  "dos": 0,
+  "dos_m": 0,
+  "uno": 0,
+  "uno_m": 0,
+  "resto": 14,
+  "resto_m": 18100,
+  "lista": "completa",
+  "corte": "2026-12-18"
+ },
+ "negocios": [
+  {
+   "grupo": "Sin hallazgo",
+   "base": "No se halló negocio ni ingreso propio en las fuentes revisadas, así que no hay nada que cruzar.",
+   "politico": "Padilla Alvelo, Migdalia",
+   "ids": [
+    "migdalia-padilla-alvelo"
+   ],
+   "partido": "PNP",
+   "negocio": "Ninguno encontrado",
+   "tipo": "sin hallazgo",
+   "rol": null,
+   "fuente_tipo": "prensa (CPI / Metro); OEG; Registro de Corporaciones (bloqueado)",
+   "fuentes": [
+    "https://periodismoinvestigativo.com/2026/05/senadores-ingresos-adicionales-puerto-rico/",
+    "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra/"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "No aplica",
+   "donativo": "No aplica",
+   "abst": "Acta del 10-nov-2025: pidió abstenerse en P. del S. 680 y 773 (el acta no da razón; lectura automática, cotejar). Ninguna abstención por interés encontrada en prensa.",
+   "nota": "CPI (19-may-2026) dice que 7 de 28 senadores reportaron ingresos extra en 2025; este(a) senador(a) no está entre los 7. La nota de CPI solo lo(a) menciona por dietas (pensionado/a).",
+   "corte": "2026-12-17"
+  }
+ ],
+ "cruces": [],
+ "vinculos": [],
+ "noticias": [
+  {
+   "id": "migdalia-padilla-alvelo",
+   "p": "Migdalia Padilla Alvelo",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-01-27",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Discuten en el Senado las intervenciones federales contra inmigrantes en la Isla",
+   "h": "Discusión en el Senado sobre intervenciones federales con inmigrantes.",
+   "pq": "Debate legislativo sin resultado; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.elvocero.com/gobierno/discuten-en-el-senado-las-intervenciones-federales-contra-inmigrantes-en-la-isla/article_52619acc-dce9-11ef-8de2-0b1326e3ec1e.html",
+   "q": "Q1"
+  },
+  {
+   "id": "migdalia-padilla-alvelo",
+   "p": "Migdalia Padilla Alvelo",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-11-06",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Senado pide comité de conferencia sobre proyecto de escoltas",
+   "h": "El Senado pidió un comité de conferencia sobre un proyecto de escoltas.",
+   "pq": "Trámite legislativo sin resultado; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://noticel.com/en/noticias/legislatura/20251106/senado-pide-comite-de-conferencia-sobre-proyecto-de-escoltas/",
+   "q": "Q2"
+  },
+  {
+   "id": "migdalia-padilla-alvelo",
+   "p": "Migdalia Padilla Alvelo",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-01-28",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Afloran muchas dudas con el proyecto que autoriza circulación libre de vehículos todoterreno",
+   "h": "Vista pública con dudas sobre un proyecto para permitir la circulación de vehículos todoterreno.",
+   "pq": "Proceso legislativo sin resultado; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://noticel.com/en/noticias/legislatura/20260128/afloran-muchas-dudas-con-el-proyecto-que-autoriza-circulacion-libre-de-vehiculos-todoterreno/",
+   "q": "Q1"
+  },
+  {
+   "id": "migdalia-padilla-alvelo",
+   "p": "Migdalia Padilla Alvelo",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-03-12",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Catorce meses después, Migdalia Padilla rechaza asignación de $1 millón a Red de Albergues",
+   "h": "La Comisión de Hacienda del Senado (que ella preside) emitió informe negativo sobre la RCS 11, que asignaba $1 millón a albergues para víctimas de violencia de género, porque no identificaba la fuente de fondos (neutralidad fiscal de PROMESA). La medida no avanza por ahora. El texto de la nota nombra por error a 'Migdalia González'.",
+   "pq": "Informe de comisión sobre una medida, con razón fiscal explicada; la noticia no reporta un perjuicio ya ocurrido (la autora dijo que podría verse en el próximo presupuesto). Criterio igual al de otros votos o informes sobre medidas.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/noticias/legislatura/20260312/catorce-meses-despues-migdalia-padilla-rechaza-asignacion-de-1-millon-a-red-de-albergues/",
+   "q": "Q1"
+  },
+  {
+   "id": "migdalia-padilla-alvelo",
+   "p": "Migdalia Padilla Alvelo",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-03-12",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Proyecto que compromete recaudos libera del pago del IVU a universidades privadas",
+   "h": "Proyecto que exime del IVU a universidades privadas, con efecto en los recaudos.",
+   "pq": "Proyecto sin aprobación final ni efecto reportado; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://noticel.com/en/noticias/legislatura/20260312/proyecto-que-compromete-recaudos-libera-del-pago-del-ivu-a-universidades-privadas/",
+   "q": "Q2"
+  },
+  {
+   "id": "migdalia-padilla-alvelo",
+   "p": "Migdalia Padilla Alvelo",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-05-18",
+   "m": "Metro (en alianza con el CPI)",
+   "tm": "local",
+   "t": "Senadores que cuadran su caja con negocios extra",
+   "h": "Reportaje sobre ingresos de senadores: por estar pensionada no cobra salario del Senado sino dietas de $150 por día; del 2-ene al 30-jun-2025 sumó $13,800. No se le reportan negocios extra. Como presidenta de Hacienda convocó 23 reuniones o vistas en ese periodo.",
+   "pq": "Datos públicos de ingresos; la nota no señala irregularidad.",
+   "l": "Artículo leído",
+   "u": "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra",
+   "q": "Q1"
+  },
+  {
+   "id": "migdalia-padilla-alvelo",
+   "p": "Migdalia Padilla Alvelo",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-10-01",
+   "m": "Metro",
+   "tm": "local",
+   "t": "Gobernadora firma varias leyes sobre propiedad, deportes, autismo y salud",
+   "h": "La gobernadora firmó la Ley 200-2026 (P. del S. 838, autora Marissa Jiménez Santoni), de la que es coautora, que declara la Tuna Puertorriqueña Patrimonio Cultural Intangible.",
+   "pq": "Ley firmada de la que es coautora; es una declaración cultural sin efecto descrito en servicios, derechos o costos para residentes.",
+   "l": "Artículo leído",
+   "u": "https://www.metro.pr/noticias/2026/10/01/gobernadora-firma-varias-leyes-sobre-propiedad-deportes-autismo-y-salud",
+   "q": "Q5"
+  }
+ ],
+ "rn": {
+  "g": 7,
+  "neg": 0,
+  "negof": 0,
+  "pos": 0,
+  "inf": 7,
+  "loc": 7,
+  "intl": 0
+ },
+ "candidato": null,
+ "sutra_id": "908"
+}

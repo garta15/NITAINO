@@ -1,0 +1,333 @@
+{
+ "id": "jamie-barlucea-rodriguez",
+ "nombre": "Jamie Barlucea Rodríguez",
+ "partido": "PNP",
+ "cargo": "Senadora",
+ "grupo": "senado",
+ "escano": "Distrito V (Ponce)",
+ "orden": "Barlucea Rodríguez, Jamie",
+ "medidor": {
+  "autor": 100,
+  "ps": 47,
+  "otras": 53,
+  "coautor": 172,
+  "aprob": 15,
+  "leyes": 4,
+  "dias": 155,
+  "presente": 146,
+  "ausente": 9,
+  "asist": 94.2,
+  "pct_aprob": 15,
+  "pctl": {
+   "asist": 38.9,
+   "ps": 63,
+   "aprob": 46.3,
+   "leyes": 64.8
+  },
+  "punt": 53.2,
+  "rcs": 25,
+  "rs": 28,
+  "informe": 22,
+  "f": {
+   "autor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=914&include_autor=true",
+   "coautor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=914&include_co_autor=true",
+   "ps": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=914&include_autor=true&tipo_medida=5",
+   "aprob": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=914&include_autor=true&evento=163",
+   "leyes": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=914&include_autor=true&evento=210",
+   "asist": "http://senado.pr.gov/document_vault/asistencia_senadores/",
+   "rcs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=914&include_autor=true&tipo_medida=8",
+   "rs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=914&include_autor=true&tipo_medida=11"
+  },
+  "f_asist_txt": "senado.pr.gov, 4 PDF de asistencia de las sesiones ordinarias",
+  "corte": "2026-12-15"
+ },
+ "asistencia": [
+  {
+   "sesion": "1ra Ordinaria",
+   "desde": "2025-01-13",
+   "hasta": "2025-06-30",
+   "dias": 48,
+   "presente": 45,
+   "ausente": 3,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Primera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "2da Ordinaria",
+   "desde": "2025-08-18",
+   "hasta": "2025-11-18",
+   "dias": 27,
+   "presente": 26,
+   "ausente": 1,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Segunda-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "3ra Ordinaria",
+   "desde": "2026-01-12",
+   "hasta": "2026-06-30",
+   "dias": 52,
+   "presente": 47,
+   "ausente": 5,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Tercera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "4ta Ordinaria",
+   "desde": "2026-08-17",
+   "hasta": "2026-11-17",
+   "dias": 28,
+   "presente": 28,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Cuarta-Sesin-Ordinaria.pdf"
+  }
+ ],
+ "beneficiarios": {
+  "leyes": 4,
+  "cats": {
+   "Individuos y familias": 3,
+   "Pequeños negocios": 0,
+   "Grandes empresas o inversionistas": 0,
+   "Gobierno y administración": 1,
+   "Mixto o no claro": 0
+  },
+  "fuente": "SUTRA, títulos de leyes PS 2025-2028; clasificación de prueba",
+  "corte": "2026-12-16"
+ },
+ "leyes": [
+  {
+   "medida": "PS0440",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154642",
+   "cat": "Individuos y familias",
+   "razon": "Documentos gratis para personas sin hogar"
+  },
+  {
+   "medida": "PS0441",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154643",
+   "cat": "Individuos y familias",
+   "razon": "Protege la propia imagen frente a la inteligencia artificial"
+  },
+  {
+   "medida": "PS0442",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/154644",
+   "cat": "Individuos y familias",
+   "razon": "Acompañamiento a adultos mayores víctimas en los tribunales"
+  },
+  {
+   "medida": "PS1147",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/160763",
+   "cat": "Gobierno y administración",
+   "razon": "Actualiza nomenclatura de la ley del Procurador de Personas de Edad Avanzada"
+  }
+ ],
+ "donativos": {
+  "comite": "Comité Jamie Barlucea Rodríguez",
+  "n19": 3,
+  "m19": 3500,
+  "n23": 3,
+  "m23": 3500,
+  "n25": 0,
+  "m25": 0,
+  "nEnt": 1,
+  "mEnt": 1000,
+  "nota": "Solo donativos al comité de candidato con $1,000 o más, incluidas aportaciones y préstamos del propio candidato; no incluye patronos de donantes. Sin relación de causa.",
+  "fuente": "OCE, Consulta de donantes (serviciosenlinea.oce.pr.gov/PublishedDonor/Search), pestaña 2019 en adelante, donativos de $1,000 o más",
+  "corte": "2026-12-16",
+  "entidades": [
+   {
+    "entidad": "DBA Hacienda Negron",
+    "tipo": "Negocio u organización",
+    "monto": 1000,
+    "fecha": "18/sep/2024"
+   }
+  ]
+ },
+ "apellidos": {
+  "mismo": 0,
+  "mismo_m": 0,
+  "dos": 0,
+  "dos_m": 0,
+  "uno": 0,
+  "uno_m": 0,
+  "resto": 3,
+  "resto_m": 3500,
+  "lista": "completa",
+  "corte": "2026-12-18"
+ },
+ "negocios": [
+  {
+   "grupo": "Sin hallazgo",
+   "base": "No se halló negocio ni ingreso propio en las fuentes revisadas, así que no hay nada que cruzar.",
+   "politico": "Barlucea Rodríguez, Jamie",
+   "ids": [
+    "jamie-barlucea-rodriguez"
+   ],
+   "partido": "PNP",
+   "negocio": "Ninguno encontrado",
+   "tipo": "sin hallazgo",
+   "rol": null,
+   "fuente_tipo": "prensa (CPI / Metro); OEG; Registro de Corporaciones (bloqueado)",
+   "fuentes": [
+    "https://periodismoinvestigativo.com/2026/05/senadores-ingresos-adicionales-puerto-rico/",
+    "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra/"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "No aplica",
+   "donativo": "No aplica",
+   "abst": "Acta del 10-nov-2025: pidió abstenerse en P. del S. 777 (el acta no da razón; lectura automática, cotejar). Ninguna abstención por interés encontrada en prensa.",
+   "nota": "CPI (19-may-2026) dice que 7 de 28 senadores reportaron ingresos extra en 2025; este(a) senador(a) no está entre los 7.",
+   "corte": "2026-12-17"
+  }
+ ],
+ "cruces": [],
+ "vinculos": [],
+ "noticias": [
+  {
+   "id": "jamie-barlucea-rodriguez",
+   "p": "Jamie Barlucea Rodríguez",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2025-12-06",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Gobernadora firma cuatro nuevas leyes",
+   "h": "La gobernadora firmó la Ley 140-2025 (P. del S. 37, autor Rivera Schatz; Barlucea es coautora) que fija pena de 3 años por lesiones causadas al operar una embarcación.",
+   "pq": "Ley firmada de su autoría o coautoría con efecto descrito. Regla unificada para los 32: toda ley firmada cuenta como Positiva salvo que sea conmemorativa, un ajuste interno, que la nota no describa su efecto o que la nota recoja cuestionamientos sobre su efecto.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/noticias/gobierno/20251206/gobernadora-firma-cuatro-nuevas-leyes/",
+   "q": "Q5"
+  },
+  {
+   "id": "jamie-barlucea-rodriguez",
+   "p": "Jamie Barlucea Rodríguez",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2026-08-03",
+   "m": "Metro",
+   "tm": "local",
+   "t": "Gobernadora firma ley que amplía la protección del derecho a la propia imagen frente a la inteligencia artificial",
+   "h": "La gobernadora firmó la Ley 163-2026 (P. del S. 441, de Barlucea) que protege contra el uso no autorizado de imágenes y voces, incluidas las creadas o alteradas con inteligencia artificial.",
+   "pq": "Ley de su autoría ya firmada, con efecto descrito en protección de las personas.",
+   "l": "Artículo leído",
+   "u": "https://www.metro.pr/noticias/2026/08/03/gobernadora-firma-ley-que-amplia-la-proteccion-del-derecho-a-la-propia-imagen-frente-a-la-inteligencia-artificial/",
+   "q": "Q5"
+  },
+  {
+   "id": "jamie-barlucea-rodriguez",
+   "p": "Jamie Barlucea Rodríguez",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2026-12-17",
+   "m": "Metro",
+   "tm": "local",
+   "t": "Firman ley para que universitarios ofrezcan tutorías en escuelas públicas",
+   "h": "La gobernadora firmó la Ley 252-2026 (P. del S. 196, autor Ángel Toledo; Barlucea es coautora) que permite a Educación acordar con la UPR y otras universidades tutorías para atender el rezago académico en escuelas públicas.",
+   "pq": "Ley firmada de la que es coautora, con efecto descrito en servicio a estudiantes.",
+   "l": "Artículo leído",
+   "u": "https://www.metro.pr/noticias/2026/12/17/firman-ley-para-que-universitarios-ofrezcan-tutorias-en-escuelas-publicas",
+   "q": "Q5"
+  },
+  {
+   "id": "jamie-barlucea-rodriguez",
+   "p": "Jamie Barlucea Rodríguez",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": null,
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Busca investigar cumplimiento de las regulaciones en el deporte infantil",
+   "h": "Propuesta de investigación legislativa sobre regulaciones en el deporte infantil.",
+   "pq": "Anuncio de investigación sin resultado; clasificado por titular.",
+   "l": "No abrió; clasificada por el titular",
+   "u": "https://www.elvocero.com/gobierno/legislatura/busca-investigar-cumplimiento-de-las-regulaciones-en-el-deporte-infantil/article_4aa50659-06b3-4351-a58e-70a7df6e4576.html",
+   "q": "Q1"
+  },
+  {
+   "id": "jamie-barlucea-rodriguez",
+   "p": "Jamie Barlucea Rodríguez",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-04-08",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Senado evalúa eliminar barreras de acceso a servicios de salud para personas sin hogar",
+   "h": "El Senado evalúa una medida sobre acceso a servicios de salud para personas sin hogar.",
+   "pq": "Medida en evaluación, sin resultado; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://noticel.com/en/noticias/20260408/senado-evalua-eliminar-barreras-de-acceso-a-servicios-de-salud-para-personas-sin-hogar/",
+   "q": "Q1"
+  },
+  {
+   "id": "jamie-barlucea-rodriguez",
+   "p": "Jamie Barlucea Rodríguez",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-07-08",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Senadores denuncian cancelación de destaques",
+   "h": "La senadora denunció que no se autorizó extender el destaque de un empleado de la AAA en su oficina y lo describió como represalia.",
+   "pq": "Disputa interna de partido y declaraciones; no documenta un efecto sobre el público.",
+   "l": "Artículo leído",
+   "u": "https://www.elvocero.com/gobierno/senadores-denuncian-cancelaci-n-de-destaques-y-alegan-represalias/article_f68c736c-6cae-4cb3-9e22-b7e9630b4941.html",
+   "q": "Q1"
+  },
+  {
+   "id": "jamie-barlucea-rodriguez",
+   "p": "Jamie Barlucea Rodríguez",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-08-18",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Otra mirada legislativa a la contaminación en la antigua petroquímica de Peñuelas",
+   "h": "Propuesta de investigación legislativa sobre contaminación en la antigua petroquímica de Peñuelas.",
+   "pq": "Investigación propuesta sin resultado; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://noticel.com/noticias/20260818/otra-mirada-legislativa-a-la-contaminacion-en-la-antigua-petroquimica-de-penuelas/",
+   "q": "Q1"
+  },
+  {
+   "id": "jamie-barlucea-rodriguez",
+   "p": "Jamie Barlucea Rodríguez",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-11-16",
+   "m": "El Vocero",
+   "tm": "local",
+   "t": "Senadora propone crear inventario digital de propiedades declaradas estorbos públicos",
+   "h": "La senadora radicó dos medidas para que los municipios publiquen inventarios de estorbos públicos y evaluar un portal digital.",
+   "pq": "Medidas radicadas sin aprobación ni efecto reportado.",
+   "l": "Artículo leído",
+   "u": "https://www.elvocero.com/gobierno/senadora-propone-crear-inventario-digital-de-propiedades-declaradas-estorbos-p-blicos/article_50c9df60-3b01-4300-8885-727cd7dbbb51.html",
+   "q": "Q1"
+  },
+  {
+   "id": "jamie-barlucea-rodriguez",
+   "p": "Jamie Barlucea Rodríguez",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-12-14",
+   "m": "Metro",
+   "tm": "local",
+   "t": "Proponen regular las recreaciones de personas fallecidas mediante inteligencia artificial",
+   "h": "Propuesta legislativa para regular recreaciones con inteligencia artificial de personas fallecidas.",
+   "pq": "Propuesta sin resultado; clasificado por titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.metro.pr/noticias/2026/12/14/proponen-regular-las-recreaciones-de-personas-fallecidas-mediante-inteligencia-artificial",
+   "q": "Q1"
+  }
+ ],
+ "rn": {
+  "g": 9,
+  "neg": 0,
+  "negof": 0,
+  "pos": 3,
+  "inf": 6,
+  "loc": 9,
+  "intl": 0
+ },
+ "candidato": null,
+ "sutra_id": "914"
+}

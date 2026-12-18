@@ -1,0 +1,356 @@
+{
+ "id": "wilmer-reyes-berrios",
+ "nombre": "Wilmer Reyes Berríos",
+ "partido": "PNP",
+ "cargo": "Senador",
+ "grupo": "senado",
+ "escano": "Distrito VI (Guayama)",
+ "orden": "Reyes Berríos, Wilmer",
+ "medidor": {
+  "autor": 67,
+  "ps": 28,
+  "otras": 39,
+  "coautor": 335,
+  "aprob": 18,
+  "leyes": 2,
+  "dias": 155,
+  "presente": 150,
+  "ausente": 5,
+  "asist": 96.8,
+  "pct_aprob": 26.9,
+  "pctl": {
+   "asist": 74.1,
+   "ps": 31.5,
+   "aprob": 59.3,
+   "leyes": 38.9
+  },
+  "punt": 50.9,
+  "rcs": 23,
+  "rs": 15,
+  "informe": 19,
+  "f": {
+   "autor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=916&include_autor=true",
+   "coautor": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=916&include_co_autor=true",
+   "ps": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=916&include_autor=true&tipo_medida=5",
+   "aprob": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=916&include_autor=true&evento=163",
+   "leyes": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=916&include_autor=true&evento=210",
+   "asist": "http://senado.pr.gov/document_vault/asistencia_senadores/",
+   "rcs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=916&include_autor=true&tipo_medida=8",
+   "rs": "https://sutra.oslpr.org/medidas?cuatrienio_id=2025&autores=916&include_autor=true&tipo_medida=11"
+  },
+  "f_asist_txt": "senado.pr.gov, 4 PDF de asistencia de las sesiones ordinarias",
+  "corte": "2026-12-15"
+ },
+ "asistencia": [
+  {
+   "sesion": "1ra Ordinaria",
+   "desde": "2025-01-13",
+   "hasta": "2025-06-30",
+   "dias": 48,
+   "presente": 46,
+   "ausente": 2,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Primera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "2da Ordinaria",
+   "desde": "2025-08-18",
+   "hasta": "2025-11-18",
+   "dias": 27,
+   "presente": 25,
+   "ausente": 2,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Segunda-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "3ra Ordinaria",
+   "desde": "2026-01-12",
+   "hasta": "2026-06-30",
+   "dias": 52,
+   "presente": 51,
+   "ausente": 1,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Tercera-Sesin-Ordinaria.pdf"
+  },
+  {
+   "sesion": "4ta Ordinaria",
+   "desde": "2026-08-17",
+   "hasta": "2026-11-17",
+   "dias": 28,
+   "presente": 28,
+   "ausente": 0,
+   "fuente": "http://senado.pr.gov/document_vault/asistencia_senadores/Cuarta-Sesin-Ordinaria.pdf"
+  }
+ ],
+ "beneficiarios": {
+  "leyes": 2,
+  "cats": {
+   "Individuos y familias": 2,
+   "Pequeños negocios": 0,
+   "Grandes empresas o inversionistas": 0,
+   "Gobierno y administración": 0,
+   "Mixto o no claro": 0
+  },
+  "fuente": "SUTRA, títulos de leyes PS 2025-2028; clasificación de prueba",
+  "corte": "2026-12-16"
+ },
+ "leyes": [
+  {
+   "medida": "PS0622",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/155710",
+   "cat": "Individuos y familias",
+   "razon": "Derecho a atención humana en servicios públicos con inteligencia artificial"
+  },
+  {
+   "medida": "PS0789",
+   "grupo": "Ley",
+   "enlace": "https://sutra.oslpr.org/medidas/159090",
+   "cat": "Individuos y familias",
+   "razon": "Designa y protege el Bosque Gabia en Coamo"
+  },
+  {
+   "medida": "PS0526",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155130",
+   "cat": "Individuos y familias",
+   "razon": "Programa de reinserción y fortalecimiento familiar de confinados"
+  },
+  {
+   "medida": "PS0530",
+   "grupo": "Aprobado por el Senado (muestra, aún no es ley)",
+   "enlace": "https://sutra.oslpr.org/medidas/155137",
+   "cat": "Gobierno y administración",
+   "razon": "Aumenta penas por reincidencia agravada"
+  }
+ ],
+ "donativos": {
+  "comite": "Comité Wilmer Reyes Berríos",
+  "n19": 18,
+  "m19": 21000,
+  "n23": 18,
+  "m23": 21000,
+  "n25": 4,
+  "m25": 6500,
+  "nEnt": 0,
+  "mEnt": 0,
+  "nota": "Solo donativos al comité de candidato con $1,000 o más, incluidas aportaciones y préstamos del propio candidato; no incluye patronos de donantes. Sin relación de causa.",
+  "fuente": "OCE, Consulta de donantes (serviciosenlinea.oce.pr.gov/PublishedDonor/Search), pestaña 2019 en adelante, donativos de $1,000 o más",
+  "corte": "2026-12-16",
+  "entidades": []
+ },
+ "apellidos": {
+  "mismo": 0,
+  "mismo_m": 0,
+  "dos": 0,
+  "dos_m": 0,
+  "uno": 0,
+  "uno_m": 0,
+  "resto": 18,
+  "resto_m": 21000,
+  "lista": "completa",
+  "corte": "2026-12-18"
+ },
+ "negocios": [
+  {
+   "grupo": "Sin hallazgo",
+   "base": "No se halló negocio ni ingreso propio en las fuentes revisadas, así que no hay nada que cruzar.",
+   "politico": "Reyes Berríos, Wilmer",
+   "ids": [
+    "wilmer-reyes-berrios"
+   ],
+   "partido": "PNP",
+   "negocio": "Ninguno encontrado",
+   "tipo": "sin hallazgo",
+   "rol": null,
+   "fuente_tipo": "prensa (CPI / Metro); OEG; Registro de Corporaciones (bloqueado)",
+   "fuentes": [
+    "https://periodismoinvestigativo.com/2026/05/senadores-ingresos-adicionales-puerto-rico/",
+    "https://www.metro.pr/noticias/2026/05/19/senadores-que-cuadran-su-caja-con-negocios-extra/"
+   ],
+   "leido": "2026-12-17",
+   "medidas": "No aplica",
+   "donativo": "No aplica",
+   "abst": "Ninguna con razón de interés encontrada (prensa 2025-2026 y 2 actas leídas).",
+   "nota": "CPI (19-may-2026) dice que 7 de 28 senadores reportaron ingresos extra en 2025; este(a) senador(a) no está entre los 7.",
+   "corte": "2026-12-17"
+  }
+ ],
+ "cruces": [],
+ "vinculos": [],
+ "noticias": [
+  {
+   "id": "wilmer-reyes-berrios",
+   "p": "Wilmer Reyes Berríos",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2025-12-06",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Gobernadora firma cuatro nuevas leyes",
+   "h": "La gobernadora firmó (5-dic-2025) la Ley 140-2025 (P. del S. 37) y la Ley 143-2025 (P. del S. 503), ambas del presidente del Senado, de las que es coautor: la primera hace delito grave causar lesiones al operar una embarcación; la segunda tipifica como delito menos grave interrumpir una actividad religiosa con fuerza o violencia.",
+   "pq": "Leyes firmadas que salieron de medidas de las que es coautor; la nota describe nuevas protecciones penales para residentes.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/noticias/gobierno/20251206/gobernadora-firma-cuatro-nuevas-leyes/",
+   "q": "Q5"
+  },
+  {
+   "id": "wilmer-reyes-berrios",
+   "p": "Wilmer Reyes Berríos",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2026-02-15",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Gobernadora firma hoy dos nuevas leyes que buscan aclarar procedimientos en los tribunales",
+   "h": "La gobernadora firmó la Ley 21-2026 (P. del S. 106, autor Carmelo Ríos Santiago), de la que es coautor, que cambia el cómputo de la prisión subsidiaria por multas no pagadas de un día por cada dólar a un día por cada $50, en línea con el Código Penal de 2012.",
+   "pq": "Ley firmada que salió de una medida de la que es coautor; la nota describe un efecto concreto en residentes (menos días de cárcel por multas no pagadas).",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/noticias/20260215/gobernadora-firma-hoy-dos-nuevas-leyes-que-buscan-aclarar-procedimientos-en-los-tribunales/",
+   "q": "Q5"
+  },
+  {
+   "id": "wilmer-reyes-berrios",
+   "p": "Wilmer Reyes Berríos",
+   "c": "Positiva",
+   "np": "Acto documentado",
+   "f": "2026-12-17",
+   "m": "Metro",
+   "tm": "local",
+   "t": "Firman ley para que universitarios ofrezcan tutorías en escuelas públicas",
+   "h": "La gobernadora firmó la Ley 252-2026 (P. del S. 196, autor Ángel Toledo López), de la que es coautor, para que estudiantes y profesores de Educación de la UPR den tutorías y mentorías contra el rezago académico en escuelas públicas.",
+   "pq": "Ley firmada que salió de una medida de la que es coautor; la nota describe un efecto en beneficio de estudiantes de escuelas públicas.",
+   "l": "Artículo leído",
+   "u": "https://www.metro.pr/noticias/2026/12/17/firman-ley-para-que-universitarios-ofrezcan-tutorias-en-escuelas-publicas",
+   "q": "Q5"
+  },
+  {
+   "id": "wilmer-reyes-berrios",
+   "p": "Wilmer Reyes Berríos",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-03-09",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Senador rechaza cierre de oficinas comerciales de LUMA en varios pueblos de la Isla",
+   "h": "El senador se expresa en contra del cierre de oficinas comerciales de LUMA en varios pueblos.",
+   "pq": "Declaración pública sin acto ni resultado.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://www.noticel.com/gobierno/ahora/20250309/senador-rechaza-cierre-de-oficinas-comerciales-de-luma-en-varios-pueblos-de-la-isla/",
+   "q": "Q1"
+  },
+  {
+   "id": "wilmer-reyes-berrios",
+   "p": "Wilmer Reyes Berríos",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2025-09-15",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Senador insiste se considere la energía nuclear en Puerto Rico",
+   "h": "El senador reitera su proyecto de agosto 2025 que pide un estudio interagencial sobre la viabilidad de la energía nuclear; dice que no la avala, solo pide evidencia.",
+   "pq": "Declaración sobre un proyecto propio sin resultado.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://noticel.com/en/noticias/legislatura/20250915/senador-insiste-se-considere-la-energia-nuclear-en-puerto-rico/",
+   "q": "Q1"
+  },
+  {
+   "id": "wilmer-reyes-berrios",
+   "p": "Wilmer Reyes Berríos",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-01-21",
+   "m": "News is My Business",
+   "tm": "local",
+   "t": "Senate bill seeks to restore Puerto Rico permit office's autonomy",
+   "h": "Radicó el P. del S. 968 (16-ene-2026) para sacar a la OGPe de la sombrilla del DDEC y devolverle autonomía.",
+   "pq": "Proyecto radicado sin resultado.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://newsismybusiness.com/puerto-rico-bill-seeks-to-restore-permit-offices-autonomy/",
+   "q": "Q1"
+  },
+  {
+   "id": "wilmer-reyes-berrios",
+   "p": "Wilmer Reyes Berríos",
+   "c": "Informativa",
+   "np": "No aplica",
+   "f": "2026-03-06",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Senador Wilmer Reyes gestiona ayuda en Washington sobre programas federales",
+   "h": "Gestiones del senador en Washington sobre programas federales; el titular no reporta un resultado.",
+   "pq": "Gestión o anuncio sin resultado reportado en el titular.",
+   "l": "Clasificada solo por el titular",
+   "u": "https://noticel.com/en/noticias/legislatura/20260306/senador-wilmer-reyes-gestiona-ayuda-en-washington-sobre-programas-federales/",
+   "q": "Q1"
+  },
+  {
+   "id": "wilmer-reyes-berrios",
+   "p": "Wilmer Reyes Berríos",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-03-09",
+   "m": "El Nuevo Día",
+   "tm": "local",
+   "t": "Senado aprueba por segunda ocasión medida que aumenta penas por reincidencia",
+   "h": "El Senado aprobó una medida de su autoría que aumenta las penas por reincidencia; una medida anterior igual quedó detenida en la Cámara.",
+   "pq": "Medida aprobada solo por el Senado; aún no es ley.",
+   "l": "Artículo leído",
+   "u": "https://www.elnuevodia.com/noticias/legislatura/notas/senado-aprueba-por-segunda-ocasion-medida-que-aumenta-penas-por-reincidencia/",
+   "q": "Q6"
+  },
+  {
+   "id": "wilmer-reyes-berrios",
+   "p": "Wilmer Reyes Berríos",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-03-17",
+   "m": "Metro",
+   "tm": "local",
+   "t": "Senador propone investigación legislativa sobre la “crudita”",
+   "h": "Radicó la R. del S. 461 para que la Comisión de Hacienda evalúe el efecto del arbitrio de $15.50 por barril de petróleo (\"crudita\") en el costo de vida, la economía y el financiamiento de carreteras.",
+   "pq": "Medida radicada sin resultado reportado.",
+   "l": "Artículo leído",
+   "u": "https://www.metro.pr/noticias/2026/03/17/senador-propone-investigacion-legislativa-sobre-el-arbitrio-al-petroleo-conocido-como-crudita/",
+   "q": "Q6"
+  },
+  {
+   "id": "wilmer-reyes-berrios",
+   "p": "Wilmer Reyes Berríos",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-04-06",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Impulsan medida para garantizar acceso a representación legal en reclamaciones laborales",
+   "h": "Radicó el P. del S. 1172 (30-mar-2026) para enmendar la Ley 402 de 1950 sobre honorarios de abogado en reclamaciones laborales; inicia trámite.",
+   "pq": "Proyecto radicado sin resultado.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/noticias/20260406/impulsan-medida-para-garantizar-acceso-a-representacion-legal-en-reclamaciones-laborales/",
+   "q": "Q1"
+  },
+  {
+   "id": "wilmer-reyes-berrios",
+   "p": "Wilmer Reyes Berríos",
+   "c": "Informativa",
+   "np": "Acto documentado",
+   "f": "2026-09-16",
+   "m": "NotiCel",
+   "tm": "local",
+   "t": "Regresa al Senado la fragilidad del sistema de agua con pesquisa de conexión que afectaría dos pueblos",
+   "h": "Radicó la R. del S. 598 para investigar si conviene conectar unas 400 viviendas de Santa Isabel al sistema de agua que abastece a Coamo. Sin aprobación ni hallazgos reportados.",
+   "pq": "Resolución radicada sin resultado; no hay hallazgo aún.",
+   "l": "Artículo leído",
+   "u": "https://noticel.com/en/ultima-hora/20260916/regresa-al-senado-la-fragilidad-del-sistema-de-agua-con-pesquisa-de-conexion-que-afectaria-dos-pueblos/",
+   "q": "Q1"
+  }
+ ],
+ "rn": {
+  "g": 11,
+  "neg": 0,
+  "negof": 0,
+  "pos": 3,
+  "inf": 8,
+  "loc": 11,
+  "intl": 0
+ },
+ "candidato": null,
+ "sutra_id": "916"
+}
