@@ -10,6 +10,10 @@ Proyecto independiente: no es sitio oficial de ningún político, partido ni age
   - `app.js` — las secciones de datos (comparador, fichas, compromisos, cruces, casos, noticias).
   - `data/` — los datos en JSON. `data/politicos/` tiene un archivo por político.
   - imágenes y video de la portada y la intro (generados con IA / Higgsfield).
+  - `portada.js` — portada 3D, actos e intro.
+  - `politico/` — una página fija por político, para buscadores y asistentes de IA.
+- `herramientas/preparar_publicacion.py` — genera lo que depende de la dirección pública.
+- `PENDIENTE_CLOUDFLARE.md` — lo que falta para cuando haya dominio propio.
 - `herramientas/construir_datos.py` — convierte los 4 libros de Excel en los JSON de `sitio/data/`.
 
 ## Cómo se actualiza (a mano, cada mes o cada tres meses)
@@ -23,9 +27,11 @@ Proyecto independiente: no es sitio oficial de ningún político, partido ni age
    ```
 
    La fecha final es la de "Última actualización" que sale al pie de la página.
-3. Se revisan los textos fijos de `sitio/index.html` que mencionan cifras o fechas
+3. Se corre `python3 herramientas/preparar_publicacion.py DIRECCION_DE_LA_PAGINA` para rehacer las páginas fijas
+   de cada político, el sitemap, robots, llms y las etiquetas para buscadores.
+4. Se revisan los textos fijos de `sitio/index.html` que mencionan cifras o fechas
    (cantidad de noticias, compromisos, casos, políticos y la fecha de corte de la portada y del menú).
-4. El cambio se sube en una rama aparte y se deja como solicitud de cambio (pull request)
+5. El cambio se sube en una rama aparte y se deja como solicitud de cambio (pull request)
    para aprobarlo antes de que pase a la versión principal.
 
 ## Reglas que no se cambian

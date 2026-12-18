@@ -11,7 +11,7 @@ const nf=n=>n==null?'—':Number(n).toLocaleString('en-US',{maximumFractionDigit
 const usd=n=>n==null?'—':'$'+Number(n).toLocaleString('en-US',{maximumFractionDigits:0});
 const isUrl=u=>/^https?:\/\//.test(u||'');
 const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return 'fuente'}};
-const src=(u,t)=>isUrl(u)?`<a class="srcl" href="${esc(u)}" target="_blank" rel="noopener">${esc(t||('Fuente: '+host(u)))} ↗</a>`:(u?`<span class="stamp">Fuente: ${esc(u)}</span>`:'');
+const src=(u,t)=>isUrl(u)?`<a class="srcl" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t||('Fuente: '+host(u)))} ↗</a>`:(u?`<span class="stamp">Fuente: ${esc(u)}</span>`:'');
 const get=p=>fetch(p).then(r=>{if(!r.ok)throw new Error(p);return r.json()});
 const ls={get:(k,d)=>{try{const v=localStorage.getItem('tp.'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem('tp.'+k,JSON.stringify(v))}catch(e){}}};
 
@@ -86,7 +86,7 @@ function drawCmp(){
   rows.sort((a,b)=>{const x=val(a),y=val(b);return (x<y?-1:x>y?1:nz(a.orden).localeCompare(nz(b.orden)))*st.cdir});
   const cell=(p,k,l,key)=>`<td data-l="${l}" class="${key?'key':''}"><b>${k==='asist'?p.m[k].toFixed(1)+'%':nf(p.m[k])}</b><i class="bar" style="--w:${(k==='asist'||k==='punt'?p.m[k]:p.m[k]/max[k]*100).toFixed(1)}%"></i></td>`;
   $('#cmpb').innerHTML=rows.length?rows.map(p=>`<tr><td><button class="lnk" type="button" data-pol="${p.id}">${esc(p.nombre)}</button><small>${esc(p.escano)}</small></td><td data-l="Partido"><span class="chip">${esc(p.partido)}</span></td>${cell(p,'ps','Proyectos radicados')}${cell(p,'aprob','Aprobados por el Senado')}${cell(p,'leyes','Convertidos en ley',1)}${cell(p,'asist','Asistencia')}${cell(p,'punt','Puntuación 0–100',1)}</tr>`).join(''):'<tr><td class="loading">Ningún senador coincide con esa búsqueda.</td></tr>';
-  $('#cmpStamp').innerHTML=`${rows.length} de ${sen.length} senadores. Fuente: <a href="https://sutra.oslpr.org/medidas?cuatrienio_id=2025" target="_blank" rel="noopener">SUTRA ↗</a> (medidas) y <a href="http://senado.pr.gov/document_vault/asistencia_senadores/" target="_blank" rel="noopener">senado.pr.gov ↗</a> (asistencia). Datos al ${fd(IDX.cortes.senado)}. La barra de cada columna compara con el valor más alto del Senado; en asistencia y puntuación va de 0 a 100.`;
+  $('#cmpStamp').innerHTML=`${rows.length} de ${sen.length} senadores. Fuente: <a href="https://sutra.oslpr.org/medidas?cuatrienio_id=2025" target="_blank" rel="noopener noreferrer">SUTRA ↗</a> (medidas) y <a href="http://senado.pr.gov/document_vault/asistencia_senadores/" target="_blank" rel="noopener noreferrer">senado.pr.gov ↗</a> (asistencia). Datos al ${fd(IDX.cortes.senado)}. La barra de cada columna compara con el valor más alto del Senado; en asistencia y puntuación va de 0 a 100.`;
 }
 $('#cmph').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k,num=COLS.find(c=>c[0]===k)[2];
   if(st.csort===k)st.cdir*=-1;else{st.csort=k;st.cdir=num?-1:1}save();drawCmp()});
