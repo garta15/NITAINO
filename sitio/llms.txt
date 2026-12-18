@@ -1,0 +1,54 @@
+# Tu Político PR
+
+> El trabajo de 32 políticos de Puerto Rico en el cuatrienio 2025–2028, medido con la misma vara y con la fuente al lado. Proyecto independiente de datos públicos.
+
+Proyecto independiente creado por WD3 LLC. No es el sitio oficial de ningún político, partido ni agencia, y no recomienda por quién votar.
+Última actualización de los datos: 2026-12-18. Periodo cubierto: 2025-01-02 a 2026-12-18.
+
+## Qué contiene
+- Medidor del Senado: proyectos radicados, aprobados, convertidos en ley y asistencia de cada senador (fuente: SUTRA y senado.pr.gov).
+- Compromisos de la gobernadora: 45 compromisos de campaña con su estado y evidencia.
+- Posibles candidatos a la gobernación en 2028.
+- Cruces de donativos, negocios y medidas. Ningún cruce es evidencia de relación, favor ni conflicto.
+- 12 casos grandes sobre recursos de Puerto Rico y 290 noticias clasificadas con una regla escrita.
+
+## Cómo citar
+Cada dato lleva su fuente pública y su fecha. Al citar, usa la fuente original enlazada y la fecha de corte. Las clasificaciones de noticias y compromisos son juicios hechos con una regla escrita y se pueden revisar.
+
+## Páginas
+- [Inicio](https://garta15.github.io/NITAINO/sitio/)
+- [Jamie Barlucea Rodríguez (Senadora, PNP)](https://garta15.github.io/NITAINO/sitio/politico/jamie-barlucea-rodriguez/)
+- [Luis Daniel Colón La Santa (Senador, PNP)](https://garta15.github.io/NITAINO/sitio/politico/luis-daniel-colon-la-santa/)
+- [José Luis Dalmau Santiago (Senador, PPD)](https://garta15.github.io/NITAINO/sitio/politico/jose-luis-dalmau-santiago/)
+- [Adrián González Costa (Senador, PIP)](https://garta15.github.io/NITAINO/sitio/politico/adrian-gonzalez-costa/)
+- [Marially González Huertas (Senadora, PPD)](https://garta15.github.io/NITAINO/sitio/politico/marially-gonzalez-huertas/)
+- [Héctor Gabriel González López (Senador, PNP)](https://garta15.github.io/NITAINO/sitio/politico/hector-gabriel-gonzalez-lopez/)
+- [Luis Javier Hernández Ortiz (Senador, PPD)](https://garta15.github.io/NITAINO/sitio/politico/luis-javier-hernandez-ortiz/)
+- [Jenniffer González Colón (Gobernadora (desde 2-ene-2025), PNP)](https://garta15.github.io/NITAINO/sitio/politico/jenniffer-gonzalez-colon/)
+- [Jesús Manuel Ortiz (Sin cargo electivo; abogado y consultor, PPD)](https://garta15.github.io/NITAINO/sitio/politico/jesus-manuel-ortiz/)
+- [Marissa Jiménez Santoni (Senadora, PNP)](https://garta15.github.io/NITAINO/sitio/politico/marissa-jimenez-santoni/)
+- [Juan Dalmau Ramírez (Secretario general del PIP; sin cargo electivo, PIP)](https://garta15.github.io/NITAINO/sitio/politico/juan-dalmau-ramirez/)
+- [Gregorio Matías Rosario (Senador, PNP)](https://garta15.github.io/NITAINO/sitio/politico/gregorio-matias-rosario/)
+- [Eliezer Molina Pérez (Senador, Independiente)](https://garta15.github.io/NITAINO/sitio/politico/eliezer-molina-perez/)
+- [Juan Oscar Morales Rodríguez (Senador, PNP)](https://garta15.github.io/NITAINO/sitio/politico/juan-oscar-morales-rodriguez/)
+- [Nitza Morán Trinidad (Senadora, PNP)](https://garta15.github.io/NITAINO/sitio/politico/nitza-moran-trinidad/)
+- [Pablo José Hernández Rivera (Comisionado Residente en Washington y presidente del PPD, PPD)](https://garta15.github.io/NITAINO/sitio/politico/pablo-jose-hernandez-rivera/)
+- [Migdalia Padilla Alvelo (Senadora, PNP)](https://garta15.github.io/NITAINO/sitio/politico/migdalia-padilla-alvelo/)
+- [Brenda Pérez Soto (Senadora, PNP)](https://garta15.github.io/NITAINO/sitio/politico/brenda-perez-soto/)
+- [Wilmer Reyes Berríos (Senador, PNP)](https://garta15.github.io/NITAINO/sitio/politico/wilmer-reyes-berrios/)
+- [Carmelo Ríos Santiago (Senador, PNP)](https://garta15.github.io/NITAINO/sitio/politico/carmelo-rios-santiago/)
+- [Thomas Rivera Schatz (Senador, presidente del Senado, PNP)](https://garta15.github.io/NITAINO/sitio/politico/thomas-rivera-schatz/)
+- [Joanne Rodríguez Veve (Senadora, Independiente)](https://garta15.github.io/NITAINO/sitio/politico/joanne-rodriguez-veve/)
+- [Karen Román Rodríguez (Senadora, PNP)](https://garta15.github.io/NITAINO/sitio/politico/karen-roman-rodriguez/)
+- [Jeison Rosa Ramos (Senador, PNP)](https://garta15.github.io/NITAINO/sitio/politico/jeison-rosa-ramos/)
+- [María de Lourdes Santiago Negrón (Senadora, PIP)](https://garta15.github.io/NITAINO/sitio/politico/maria-de-lourdes-santiago-negron/)
+- [José A. Santiago Rivera (Senador, PPD)](https://garta15.github.io/NITAINO/sitio/politico/jose-a-santiago-rivera/)
+- [Rafael Santos Ortiz (Senador, PNP)](https://garta15.github.io/NITAINO/sitio/politico/rafael-santos-ortiz/)
+- [Roxanna Soto Aguilú (Senadora, PNP)](https://garta15.github.io/NITAINO/sitio/politico/roxanna-soto-aguilu/)
+- [Wanda Soto Tolentino (Senadora, PNP)](https://garta15.github.io/NITAINO/sitio/politico/wanda-soto-tolentino/)
+- [Héctor Sánchez Álvarez (Senador, PNP)](https://garta15.github.io/NITAINO/sitio/politico/hector-sanchez-alvarez/)
+- [Ángel Toledo López (Senador, PNP)](https://garta15.github.io/NITAINO/sitio/politico/angel-toledo-lopez/)
+- [Ada Álvarez Conde (Senadora, PPD)](https://garta15.github.io/NITAINO/sitio/politico/ada-alvarez-conde/)
+
+## Datos
+- [Índice en JSON](https://garta15.github.io/NITAINO/sitio/data/indice.json)
